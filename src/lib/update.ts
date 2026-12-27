@@ -26,7 +26,7 @@ const save = (path: string, data: unknown) => {
 };
 
 /** The article made from the most recently published video. */
-function newestArticle(dir: string): Article | null {
+export function newestArticle(dir: string): Article | null {
   const root = join(dir, 'articles');
   if (!existsSync(root)) return null;
   const articles = readdirSync(root, { recursive: true, encoding: 'utf8' })

@@ -11,3 +11,15 @@ export const fetchFeed = async () =>
 
 export const fetchBootstrap = async (): Promise<any> =>
   (await get('https://fantasy.premierleague.com/api/bootstrap-static/')).json();
+
+const API = 'https://fantasy.premierleague.com/api';
+export const fetchFixtures = async (): Promise<any[]> => (await get(`${API}/fixtures/`)).json();
+
+/** Player stats of every gameweek in which all matches are over. */
+export async function fetchLives(fixtures: any[]): Promise<Map<number, any[]>> {
+  const gws = [...new Set(fixtures.map((f) => f.event).filter(Boolean))].sort((a, b) => a - b)
+    .filter((g) => fixtures.filter((f) => f.event === g).every((f) => f.finished || f.finished_provisional));
+  const lives = new Map<number, any[]>();
+  for (const g of gws) lives.set(g, (await (await get(`${API}/event/${g}/live/`)).json()).elements);
+  return lives;
+}

@@ -1,0 +1,18 @@
+---
+const { p, kind, max, rivals } = Astro.props;
+const back = p.player.pos === 'GK' || p.player.pos === 'DEF';
+const venue = (m: any) => `${m.opponent} ${m.home ? 'kod kuće' : 'u gostima'}`;
+---
+<li class={`pick ${kind}`} style={`--w:${p.points / max}`}>
+  <span class="pts">{p.points.toFixed(1)}</span>
+  <div>
+    <p class="who"><b>{p.player.name}</b> <span>{p.player.club} · £{p.player.price.toFixed(1)}m</span></p>
+    <p class="fix">{p.matches.map((m: any) => <span class={`f f${m.difficulty}`}>{venue(m)}</span>)}{p.matches.length === 0 && 'Bez utakmice'}</p>
+    <p class="stats">
+      {back && `Čista mreža ${p.cleanSheet}% · `}{p.player.pos !== 'GK' && `xG ${p.xg.toFixed(2)} · xA ${p.xa.toFixed(2)} · `}forma {p.player.form.toFixed(1)}
+    </p>
+    {p.later.length > 0 && <p class="stats">Zatim: {p.later.map((m: any) => `${m.opponent} (${m.home ? 'K' : 'G'}, ${m.difficulty})`).join(', ')}</p>}
+    {kind === 'alt' && <p class="verdict">Bolja prognoza od {p.beats} od {rivals} favorita{p.sold ? `. Pazi: ${p.sold} eksperata ga prodaje` : ''}</p>}
+  </div>
+  <p class="own"><b>{p.player.ownership}%</b> ownership{p.experts !== null && <><b class="ex">{p.experts}%</b> kod eksperata</>}</p>
+</li>

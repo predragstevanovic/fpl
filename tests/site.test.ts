@@ -35,3 +35,14 @@ test('the app can follow new articles', () => {
   expect(latest.positions.map((p: any) => p.position)).toEqual(['GK', 'DEF', 'MID', 'FWD']);
   expect(feed).toContain('Golmani:');
 });
+
+test('the comparison page has five alternatives for every position', () => {
+  const html = page('alternative/index.html');
+  const text = visible(html);
+  for (const s of ['Golmani', 'Odbrana', 'Vezni red', 'Napad', 'Eksperti', 'Alternative']) expect(text).toContain(s);
+  expect(html.match(/class="pick alt"/g)).toHaveLength(20);
+  expect(text).toMatch(/\d% ownership/);
+  expect(text).not.toMatch(/null|undefined|NaN/);
+  expect(page('index.html')).toContain('href="/alternative/"');
+  expect(JSON.parse(page('alternative.json')).positions).toHaveLength(4);
+});

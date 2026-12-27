@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import PickRow from '../components/PickRow.astro';
+import { picks } from '../lib/content.ts';
+import { formatDeadline, POSITIONS } from '../lib/format.ts';
+const max = picks ? Math.max(...picks.positions.flatMap((p) => [...p.experts, ...p.challengers]).map((x) => x.points)) : 1;
+const best = picks?.positions.flatMap((p) => p.challengers.filter((c) => c.beats === p.experts.length)).sort((a, b) => b.points - a.points)[0];
+---
+<Base title={picks ? `GW${picks.gw}: alternative protiv 100 eksperata` : 'Alternative'} description="Pet igrača po poziciji koje eksperti uglavnom nemaju, po prognozi poena za sledeće kolo.">
+  <main class="versus">
+    <div class="stadium" aria-hidden="true"><i class="beam b1"></i><i class="beam b2"></i><i class="beam b3"></i><i class="beam b4"></i><canvas id="crowd"></canvas></div>
+    {!picks ? <div class="wrap"><h1>Čeka se raspored za sledeće kolo.</h1></div> : (
+      <>
+        <header class="wrap vs-head">
+          <h1><span class="gw">GW{picks.gw}</span> Ko može da pobedi izbor eksperata?</h1>
+          <p class="lead">Pet igrača po poziciji koje eksperti uglavnom nemaju, sa najboljom prognozom za sledeće kolo. Deadline: <b>{formatDeadline(picks.deadline)}</b>.</p>
+          {best && <p class="best">Najjača alternativa: <b>{best.player.name}</b> sa {best.points.toFixed(1)} očekivanih poena</p>}
+        </header>
+        {POSITIONS.map(({ pos, label }) => {
+          const row = picks!.positions.find((p) => p.pos === pos)!;
+          return (
+            <section class="wrap vs">
+              <h2 class="title">{label}</h2>
+              <div class="sides">
+                <div class="side alts"><h3>Alternative</h3><ol>{row.challengers.map((p) => <PickRow p={p} kind="alt" max={max} rivals={row.experts.length} />)}</ol></div>
+                <div class="side favs"><h3>Eksperti (GW{picks!.expertsGw})</h3><ol>{row.experts.map((p) => <PickRow p={p} kind="fav" max={max} />)}</ol></div>
+              </div>
+            </section>
+          );
+        })}
+        <section class="wrap how">
+          <h2 class="title">Koliko verovati ovome?</h2>
+          <p>Veliki broj je prognoza FPL poena. Računa se iz xG i xA igrača, očekivanih minuta, snage napada i odbrane oba tima i terena, a skorija kola vrede više. Boja protivnika je zvanična FPL težina, od 1 (lako) do 5 (teško).</p>
+          <p>Na kolima od 7. do 17. ovakve alternative su u proseku donele 4,1 poen, a najpopularniji igrači 4,6. U odbrani su alternative bile bolje (5,0 prema 4,3), u veznom redu izjednačene, a u napadu i na golu slabije.</p>
+          <p>Zato menjaj jednog ili dva igrača, ne ceo tim. Alternativa te diže na rangu kad ubaci poene, a spušta kad favorit eksperata ubaci, a ti ga nemaš.</p>
+        </section>
+      </>
+    )}
+  </main>
+</Base>
