@@ -4,10 +4,10 @@ import Moves from './Moves.astro';
 import TransferFlow from './TransferFlow.astro';
 import Captains from './Captains.astro';
 import Pitch from './Pitch.astro';
-const { a } = Astro.props;
+const { a, current = false } = Astro.props;
 ---
 <main>
-  <Hero a={a} />
+  <Hero a={a} current={current} />
   <Moves a={a} />
   <TransferFlow a={a} />
   <Captains a={a} />

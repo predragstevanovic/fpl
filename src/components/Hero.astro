@@ -1,7 +1,7 @@
 ---
 import { figure, formatDeadline, mainMove, summary } from '../lib/format.ts';
 import { videoUrl } from '../lib/content.ts';
-const { a } = Astro.props;
+const { a, current } = Astro.props;
 const move = mainMove(a);
 const cards = [
   { side: 'out', verb: 'Prodaju', m: move.out, note: 'vlasnika prodaje' },
@@ -29,12 +29,13 @@ const cards = [
       <canvas id="flow" aria-hidden="true"></canvas>
     </div>
     <p class="summary">{summary(a)}</p>
-    <div class="clock" id="clock" data-gw={a.gw} data-deadlines={JSON.stringify(a.deadlines)}>
+    <div class="clock" id="clock" data-gw={a.gw} data-current={current ? '' : undefined} data-deadlines={JSON.stringify(a.deadlines)}>
       <p class="clock-label"><span id="clock-label">Deadline</span> <b id="clock-date">{formatDeadline(a.deadline)}</b></p>
       <p class="digits" id="digits" role="timer" hidden></p>
     </div>
     <p class="tags">
       {a.video.kind === 'short' && <span>skraćena verzija</span>}
+      {a.unconfirmed && <span>brojke nisu dvaput proverene</span>}
       {a.late && <span>posle roka</span>}
       <a class="watch" href={videoUrl(a)}>Pogledaj video</a>
     </p>

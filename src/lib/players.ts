@@ -21,17 +21,13 @@ export function toPlayers(bootstrap: any): Player[] {
 }
 
 const normalise = (s: string) =>
-  s.replace(/ß/g, 'ss').replace(/[øØ]/g, 'o').normalize('NFD').toLowerCase().replace(/[^a-z]/g, '');
+  s.replace(/ß/g, 'ss').replace(/[øØ]/g, 'o').replace(/ı/g, 'i').normalize('NFD').toLowerCase().replace(/[^a-z]/g, '');
 
 /** Exact name match only. A namesake wins only by position or clearly higher ownership. */
 export function matchPlayer(raw: string, players: Player[], pos?: Pos): Player | null {
   const wanted = normalise(raw);
   if (!wanted) return null;
-  let found = players.filter((p) => normalise(p.name) === wanted);
-  if (found.length > 1 && pos) {
-    const samePos = found.filter((p) => p.pos === pos);
-    if (samePos.length) found = samePos;
-  }
+  const found = players.filter((p) => normalise(p.name) === wanted && (!pos || p.pos === pos));
   const [first, second] = [...found].sort((a, b) => b.ownership - a.ownership);
   if (!first) return null;
   if (!second) return first;

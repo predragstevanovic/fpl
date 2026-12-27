@@ -9,6 +9,13 @@ const percent = (n: number | null | undefined) => (typeof n === 'number' && n >=
 const count = (n: number | null | undefined, max: number | null = 100) =>
   typeof n === 'number' && Number.isInteger(n) && n >= 0 && n <= Math.min(100, max ?? 100) ? n : null;
 
+/** "37 of 63 owners" and "59%" must describe the same thing; if not, one of them was misread. */
+const consistent = (t: Raw['transfersOut'][number]) =>
+  t.count === null || !t.ownersBefore || t.percentOfOwnersSelling === null || t.count > t.ownersBefore ||
+  t.count > 100 || percent(t.percentOfOwnersSelling) === null ||
+  Math.abs((100 * t.count) / t.ownersBefore - t.percentOfOwnersSelling) <= 1;
+
+const PRIORITY_ORDER: Priority[] = ['HIGH', 'MEDIUM', 'LOW'];
 const byCount = (a: Move, b: Move) => (b.count ?? -1) - (a.count ?? -1) || (b.percent ?? -1) - (a.percent ?? -1);
 const byPercent = (a: { percent: number | null }, b: { percent: number | null }) => (b.percent ?? -1) - (a.percent ?? -1);
 
@@ -17,22 +24,29 @@ export function buildArticle(raw: Raw, video: Video, bootstrap: any, now: Date):
 
   const players = toPlayers(bootstrap);
   const unmatched = new Set<string>();
-  const find = (name: string, pos?: string): Player | null => {
-    const player = matchPlayer(name, players, pos as Pos | undefined);
+  const find = (name: string, pos?: string | null): Player | null => {
+    const player = matchPlayer(name, players, (pos || undefined) as Pos | undefined);
     if (!player) unmatched.add(name);
     return player;
   };
-  const move = (name: string, n: number | null, p: number | null): Move[] => {
-    const player = find(name);
+  const move = (name: string, pos: string | null | undefined, n: number | null, p: number | null): Move[] => {
+    const player = find(name, pos);
     return player && (n !== null || p !== null) ? [{ player, count: n, percent: p }] : [];
   };
 
   const out = raw.transfersOut
-    .flatMap((t) => move(t.player, count(t.count, t.ownersBefore), percent(t.percentOfOwnersSelling)))
+    .filter(consistent)
+    .flatMap((t) => move(t.player, t.position, count(t.count, t.ownersBefore), percent(t.percentOfOwnersSelling)))
     .sort(byCount);
   const into = raw.transfersIn
-    .flatMap((t) => move(t.player, count(t.count), percent(t.expertOwnershipAfterPercent)))
+    .flatMap((t) => move(t.player, t.position, count(t.count), percent(t.expertOwnershipAfterPercent)))
     .sort(byCount);
+
+  for (const list of [raw.transfersIn, raw.transfersOut]) {
+    const leading = [...list].sort((a, b) => (b.count ?? 0) - (a.count ?? 0)).slice(0, 3);
+    const unknown = leading.find((t) => unmatched.has(t.player));
+    if (unknown) throw new InvalidExtraction(`A leading transfer is not in FPL: ${unknown.player}`);
+  }
 
   const needed = video.kind === 'long' ? 3 : 1;
   if (out.length < needed || into.length < needed) {
@@ -47,7 +61,7 @@ export function buildArticle(raw: Raw, video: Video, bootstrap: any, now: Date):
     season: `${start}-${String(start + 1).slice(2)}`,
     gw: video.gw,
     deadline: event.deadline_time,
-    late: new Date(video.publishedAt) > new Date(event.deadline_time),
+    late: now > new Date(event.deadline_time),
     video,
     createdAt: now.toISOString(),
     in: into,
@@ -72,7 +86,7 @@ export function buildArticle(raw: Raw, video: Video, bootstrap: any, now: Date):
       return from && to && ['HIGH', 'MEDIUM', 'LOW'].includes(priority)
         ? [{ out: from, in: to, priority: priority as Priority }]
         : [];
-    }),
+    }).sort((a, b) => PRIORITY_ORDER.indexOf(a.priority) - PRIORITY_ORDER.indexOf(b.priority)),
     deadlines: bootstrap.events.map((e: any) => ({ gw: e.id, at: e.deadline_time })),
     unmatched: [...unmatched],
   };

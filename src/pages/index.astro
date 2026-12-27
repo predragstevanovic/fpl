@@ -6,7 +6,7 @@ import { headline, summary } from '../lib/format.ts';
 const a = articles[0];
 ---
 {a ? (
-  <Base title={headline(a)} description={summary(a)}><Article a={a} /></Base>
+  <Base title={headline(a)} description={summary(a)}><Article a={a} current /></Base>
 ) : (
   <Base title="100 eksperata" description="Čeka se prvi video."><main class="wrap"><h1>Čeka se prvi video.</h1></main></Base>
 )}

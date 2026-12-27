@@ -42,15 +42,29 @@ test('drops impossible figures', () => {
   r.transfersOut[0].count = 140;
   r.transfersOut[1].percentOfOwnersSelling = -5;
   r.transfersOut[2].count = 28; // Evanilson had 27 owners
+  r.transfersOut[3].count = 6; // Isak: 6 of 26 owners is 23%, not 27%
   r.transfersIn[1] = { player: 'João Pedro', count: null, expertOwnershipAfterPercent: 400 };
   const a = build(r);
   const out = (n: string) => a.out.find((m) => m.player.name === n);
   expect(out('N.Jackson')).toMatchObject({ count: null, percent: 59 });
   expect(out('Tavernier')).toMatchObject({ count: 19, percent: null });
   expect(out('Evanilson')).toMatchObject({ count: null, percent: 37 });
+  expect(out('Isak')).toBeUndefined();
   expect(a.in.find((m) => m.player.name === 'João Pedro')).toBeUndefined();
 });
 
-test('marks a video published after the deadline', () => {
-  expect(build(raw(), { ...video, publishedAt: '2026-12-26T12:00:00Z' }).late).toBe(true);
+test('rejects a reading whose biggest transfer is an unknown player', () => {
+  const r = raw();
+  r.transfersIn[0].player = 'Tiagu';
+  expect(() => build(r)).toThrow(InvalidExtraction);
+});
+
+test('puts the highest priority first', () => {
+  const r = raw();
+  r.recommended.reverse();
+  expect(build(r).recommended[0].priority).toBe('HIGH');
+});
+
+test('marks an article made after the deadline', () => {
+  expect(buildArticle(raw(), video, boot, new Date('2026-12-26T12:00:00Z')).late).toBe(true);
 });

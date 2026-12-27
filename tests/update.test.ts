@@ -14,11 +14,11 @@ let dir: string;
 let calls: string[];
 beforeEach(() => { dir = mkdtempSync(join(tmpdir(), 'fpl-')); calls = []; });
 
-const run = (read: () => any = good, xml = feed) => runUpdate({
+const run = (read: () => any = good, xml = feed, now = new Date('2026-12-24T10:00:00Z')) => runUpdate({
   feed: async () => xml,
   bootstrap: async () => JSON.parse(file('fpl.json')),
   read: async (id) => { calls.push(id); return read(); },
-  now: () => new Date('2026-12-24T10:00:00Z'),
+  now: () => now,
   dir,
 });
 const article = () => JSON.parse(readFileSync(join(dir, 'articles/2026-27/gw17.json'), 'utf8'));
@@ -33,19 +33,28 @@ test('publishes once and then stays quiet', async () => {
 
 test('an unavailable service does not use up attempts', async () => {
   const down = () => { throw new GeminiUnavailable('503'); };
-  expect(await run(down)).toBe('retry-later');
+  expect(await run(down)).toBe('waiting');
   expect(existsSync(join(dir, 'state.json'))).toBe(false);
   expect(await run()).toBe('published');
 });
 
-test('gives up after six bad readings', async () => {
+test('a bad reading is retried later and later, then the short takes over', async () => {
   const bad = () => ({ ...good(), gameweek: 3 });
-  for (let i = 1; i <= 6; i++) {
-    expect(await run(bad)).toBe('retry-later');
-    expect(attempts()).toBe(i);
+  let clock = Date.parse('2026-12-24T10:00:00Z');
+  const at = (read: () => any) => run(read, feed, new Date(clock));
+  expect(await at(bad)).toBe('rejected');
+  expect(attempts().count).toBe(1);
+  clock += 15 * 60_000;
+  expect(await at(good)).toBe('waiting'); // first pause is 30 minutes
+  for (let n = 2; n <= 8; n++) {
+    clock += 5 * 60 * 60_000;
+    expect(await at(bad)).toBe('rejected');
   }
-  expect(await run(good)).toBe('gave-up');
-  expect(calls).toHaveLength(6);
+  expect(calls).toHaveLength(16); // two readings each
+  clock += 5 * 60 * 60_000;
+  await at(good);
+  expect(article().video.kind).toBe('short');
+  expect(await at(good)).toBe('nothing');
 });
 
 test('the long video replaces the article made from the short', async () => {
@@ -69,25 +78,42 @@ test('GW1 of a new season is published after last season\'s GW38', async () => {
 
 const twice = (second: () => any) => () => (calls.length === 1 ? good() : second());
 
-test('a figure the two readings disagree on is not published', async () => {
-  await run(twice(() => {
+test('only what both readings agree on is published', async () => {
+  const invented = { player: 'Ajer', count: 4, expertOwnershipAfterPercent: 16 };
+  expect(await run(twice(() => {
     const r = good();
     r.template.find((t: any) => t.player === 'De Cuyper').ownershipPercent = 88;
-    r.transfersOut[0].count = 31;
-    r.captains[1].percent = 61;
+    r.transfersIn = r.transfersIn.filter((t: any) => t.player !== invented.player);
+    r.transfersOut.find((t: any) => t.player === 'Konsa').count = null;
+    r.captains[3].percent = 9;
+    r.recommended = r.recommended.filter((t: any) => t.in !== 'Ajer');
     return r;
-  }));
+  }))).toBe('published');
   const a = article();
   const of = (list: any[], name: string) => list.find((x) => x.player.name === name);
   expect(of(a.template, 'De Cuyper').percent).toBeNull();
   expect(of(a.template, 'Raya').percent).toBe(50);
-  expect(of(a.out, 'N.Jackson')).toMatchObject({ count: null, percent: 59 });
-  expect(of(a.captains, 'Thiago')).toBeUndefined();
+  expect(of(a.in, 'Ajer')).toBeUndefined();
+  expect(of(a.out, 'Konsa')).toMatchObject({ count: null, percent: 25 });
+  expect(of(a.captains, 'Palmer')).toBeUndefined();
+  expect(a.recommended.some((r: any) => r.in.name === 'Ajer')).toBe(false);
   expect(of(a.in, 'Thiago').count).toBe(44);
 });
 
-test('without a second reading the article is out, but squad percentages are not', async () => {
-  expect(await run(twice(() => { throw new GeminiUnavailable('503'); }))).toBe('published');
-  expect(article().in[0].count).toBe(44);
+test('a disagreement about a leading transfer or the captain rejects the article', async () => {
+  expect(await run(twice(() => { const r = good(); r.transfersIn[0].count = 41; return r; }))).toBe('rejected');
+  calls = [];
+  const later = new Date('2026-12-24T12:00:00Z');
+  expect(await run(twice(() => { const r = good(); r.captains[0].percent = 67; return r; }), feed, later)).toBe('rejected');
+  expect(existsSync(join(dir, 'articles'))).toBe(false);
+});
+
+test('without a second reading it waits, unless the deadline is close', async () => {
+  const down = () => { throw new GeminiUnavailable('503'); };
+  expect(await run(twice(down))).toBe('waiting');
+  expect(existsSync(join(dir, 'articles'))).toBe(false);
+  calls = [];
+  expect(await run(twice(down), feed, new Date('2026-12-26T06:00:00Z'))).toBe('published');
+  expect(article().unconfirmed).toBe(true);
   expect(article().template.every((t: any) => t.percent === null)).toBe(true);
 });

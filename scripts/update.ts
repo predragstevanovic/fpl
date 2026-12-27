@@ -8,9 +8,9 @@ if (!key) throw new Error('GEMINI_API_KEY is not set');
 const result = await runUpdate({
   feed: fetchFeed,
   bootstrap: fetchBootstrap,
-  read: (id, names) => readVideo(id, names, key),
+  read: (id, names, reading) => readVideo(id, names, key, reading),
   now: () => new Date(),
   dir: 'content',
 });
 console.log(`Result: ${result}`);
-if (result === 'retry-later' || result === 'gave-up') process.exitCode = 1;
+if (result === 'rejected') process.exitCode = 1;

@@ -11,8 +11,8 @@ export type Player = {
 /** Exactly what Gemini read from the video, before any checking. */
 export type Raw = {
   gameweek: number | null;
-  transfersOut: { player: string; count: number | null; ownersBefore: number | null; percentOfOwnersSelling: number | null }[];
-  transfersIn: { player: string; count: number | null; expertOwnershipAfterPercent: number | null }[];
+  transfersOut: { player: string; position?: string | null; count: number | null; ownersBefore: number | null; percentOfOwnersSelling: number | null }[];
+  transfersIn: { player: string; position?: string | null; count: number | null; expertOwnershipAfterPercent: number | null }[];
   template: { player: string; position: string; ownershipPercent: number | null }[];
   captains: { player: string; percent: number | null }[];
   chips: { chip: string; percent: number | null }[];
@@ -32,4 +32,6 @@ export type Article = {
   recommended: { out: Player; in: Player; priority: Priority }[];
   deadlines: { gw: number; at: string }[];
   unmatched: string[];
+  /** Only one reading was possible before the deadline. */
+  unconfirmed?: boolean;
 };

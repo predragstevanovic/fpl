@@ -26,7 +26,8 @@ test('the front page and archive are built', () => {
 
 test('the app can follow new articles', () => {
   const feed = page('feed.xml');
-  expect(feed).toContain('<guid isPermaLink="true">https://example.test/gw/2026-27/17/</guid>');
+  expect(feed).toContain('<guid isPermaLink="false">2026-27-gw17-long</guid>');
+  expect(feed).toContain('<link>https://example.test/gw/2026-27/17/</link>');
   const latest = JSON.parse(page('latest.json'));
   expect(latest.url).toMatch(/^https:\/\/example\.test\/gw\//);
   expect(latest.recommended.length).toBeGreaterThan(0);

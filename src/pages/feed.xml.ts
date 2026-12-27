@@ -7,7 +7,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 export const GET: APIRoute = ({ site }) => {
   const items = articles.map((a) => {
     const url = new URL(path(a), site).href;
-    return `<item><title>${esc(headline(a))}</title><link>${url}</link><guid isPermaLink="true">${url}</guid>` +
+    return `<item><title>${esc(headline(a))}</title><link>${url}</link><guid isPermaLink="false">${a.season}-gw${a.gw}-${a.video.kind}</guid>` +
       `<pubDate>${new Date(a.createdAt).toUTCString()}</pubDate>` +
       `<description>${esc(`${summary(a)} Deadline: ${formatDeadline(a.deadline)}.`)}</description></item>`;
   });

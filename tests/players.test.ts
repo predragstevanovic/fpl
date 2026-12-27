@@ -19,6 +19,15 @@ test('separates namesakes by position or clear ownership', () => {
   expect(matchPlayer('Palmer', [p, { ...p, id: 9999 }])).toBeNull();
 });
 
+test('a contradicting position means a misread', () => {
+  expect(id('Haaland', 'GK')).toBeNull();
+});
+
+test('matches Turkish letters', () => {
+  const p = players.find((x) => x.id === 154)!;
+  expect(matchPlayer('F.Kadioglu', [{ ...p, name: 'F.Kadıoğlu' }])).not.toBeNull();
+});
+
 test('never guesses an unknown name', () => {
   expect(id('Gnoli')).toBeNull();
   expect(id('')).toBeNull();

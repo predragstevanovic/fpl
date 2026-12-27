@@ -12,7 +12,7 @@ function countdown() {
     timeZone: 'Europe/Belgrade', weekday: 'long', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit',
   });
   const tick = () => {
-    const next = deadlines.find((d) => d.gw >= gw && Date.parse(d.at) > Date.now());
+    const next = deadlines.find((d) => (d.gw === gw || (d.gw > gw && 'current' in clock.dataset)) && Date.parse(d.at) > Date.now());
     digits.hidden = !next;
     if (!next) return;
     if (next.gw !== gw) {

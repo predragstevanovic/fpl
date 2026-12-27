@@ -1,37 +1,50 @@
-import type { Article, Player } from './types.ts';
+import { InvalidExtraction } from './article.ts';
+import type { Article, Move, Player } from './types.ts';
 
-/**
- * Compares two independent readings of the same video. A figure they disagree on is removed.
- * Squad percentages are the least reliable part of a reading, so they always need a second one.
- */
-export function confirm(first: Article, second: Article | null): Article {
-  const twin = <T extends { player: Player }>(list: T[] | undefined, row: T) =>
-    list?.find((x) => x.player.id === row.player.id);
-  const agree = (where: string, a: number | null, b: number | null | undefined) => {
-    if (a === null || b === null || b === undefined || a === b) return a;
-    console.warn(`Readings disagree, left out: ${where} ${a} / ${b}`);
-    return null;
+const LEADING = 3;
+
+const same = (a: Player, b: Player) => a.id === b.id;
+const agreed = (where: string, a: number | null, b: number | null | undefined) => {
+  if (a !== null && a === b) return a;
+  if (a !== null) console.warn(`Not confirmed, left out: ${where} ${a} / ${b ?? '-'}`);
+  return null;
+};
+
+/** Keeps only what two independent readings of the same video agree on. */
+export function confirm(first: Article, second: Article): Article {
+  const moves = (key: 'in' | 'out'): Move[] => {
+    const confirmed = first[key].flatMap((m): Move[] => {
+      const other = second[key].find((x) => same(x.player, m.player));
+      const count = agreed(`${key} ${m.player.name}`, m.count, other?.count);
+      const percent = agreed(`${key} % ${m.player.name}`, m.percent, other?.percent);
+      return count === null && percent === null ? [] : [{ player: m.player, count, percent }];
+    });
+    // Dropping a leading transfer would make a smaller one look like the most popular.
+    for (const lead of [...first[key].slice(0, LEADING), ...second[key].slice(0, LEADING)]) {
+      if (lead.count !== null && !confirmed.some((m) => same(m.player, lead.player) && m.count !== null)) {
+        throw new InvalidExtraction(`Readings disagree on a leading transfer: ${lead.player.name}`);
+      }
+    }
+    return confirmed;
   };
-  const moves = (key: 'in' | 'out') => first[key].map((m) => {
-    const other = twin(second?.[key], m);
-    return {
-      ...m,
-      count: agree(`${key} ${m.player.name}`, m.count, other?.count),
-      percent: agree(`${key}% ${m.player.name}`, m.percent, other?.percent),
-    };
-  });
+
+  const [a, b] = [first.captains[0], second.captains[0]];
+  if ((a || b) && !(a && b && same(a.player, b.player) && a.percent === b.percent)) {
+    throw new InvalidExtraction('Readings disagree on the captain');
+  }
 
   return {
     ...first,
     in: moves('in'),
     out: moves('out'),
-    template: first.template.map((t) => {
-      const other = twin(second?.template, t)?.percent ?? null;
-      return { ...t, percent: other === null ? null : agree(`squad ${t.player.name}`, t.percent, other) };
+    template: first.template.flatMap((t) => {
+      const other = second.template.find((x) => same(x.player, t.player));
+      return other ? [{ ...t, percent: agreed(`squad ${t.player.name}`, t.percent, other.percent) }] : [];
     }),
     captains: first.captains.filter((c) =>
-      agree(`captain ${c.player.name}`, c.percent, twin(second?.captains, c)?.percent) !== null),
-    chips: first.chips.filter((c) =>
-      agree(c.chip, c.percent, second?.chips.find((x) => x.chip === c.chip)?.percent) !== null),
+      agreed(`captain ${c.player.name}`, c.percent, second.captains.find((x) => same(x.player, c.player))?.percent) !== null),
+    chips: first.chips.filter((c) => second.chips.some((x) => x.chip === c.chip && x.percent === c.percent)),
+    recommended: first.recommended.filter((r) =>
+      second.recommended.some((x) => same(x.in, r.in) && same(x.out, r.out) && x.priority === r.priority)),
   };
 }
