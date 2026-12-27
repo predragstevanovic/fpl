@@ -13,6 +13,9 @@ se računa iz xG, xA, minuta i rasporeda (`src/lib/project.ts`) i osvežava na o
 Sekcija „Čipovi“ daje predlog za čipove koji su ostali: igrači dolaze od eksperata, a kolo iz prognoze
 poena. Potrošeni čipovi se čitaju iz FPL-a preko tajne `FPL_ENTRY_ID`; bez nje se prikazuju svi čipovi.
 
+Dependabot sam ažurira biblioteke: kad testovi prođu, spaja svoj PR i Vercel objavljuje sajt. Ako testovi
+padnu, PR ostaje otvoren.
+
 Za aplikacije: `/feed.xml` (RSS), `/latest.json` i `/alternative.json`.
 
 ## Podešavanje na GitHubu
