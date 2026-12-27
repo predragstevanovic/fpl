@@ -97,7 +97,7 @@ h1 { font-size: clamp(1.75rem, 5vw, 3.25rem); max-width: 24ch; }
 .pitch ul { display: flex; justify-content: space-evenly; }
 .pitch li { flex: 0 1 8.5rem; min-width: 0; display: grid; justify-items: center; gap: .3rem; filter: drop-shadow(0 12px 8px rgb(0 0 0 / .45)); }
 .disc { display: grid; place-items: center; width: clamp(3rem, 11vw, 5rem); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, #071a12 79%, transparent 80%), conic-gradient(var(--in) calc(var(--p) * 1%), #ffffff2e 0); font: 800 clamp(1.05rem, 3.6vw, 1.7rem)/1 var(--num); }
-.tag { max-width: 100%; background: #04100bdd; border-radius: 5px; padding: .1rem .35rem; font: 600 clamp(.82rem, 2.6vw, 1.1rem)/1.25 var(--num); text-align: center; overflow-wrap: anywhere; }
+.tag { background: #04100bdd; border-radius: 5px; padding: .1rem clamp(.15rem, 1vw, .4rem); font: 600 clamp(.76rem, 3.2vw, 1.1rem)/1.25 var(--num); white-space: nowrap; }
 
 .archive { min-height: 80svh; padding-top: 7rem; }
 .archive ul { margin-top: 1.5rem; }
