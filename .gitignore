@@ -4,3 +4,6 @@ dist/
 .superpowers/
 .astro/
 .vercel/
+
+.vercel
+.env*
