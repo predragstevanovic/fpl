@@ -24,6 +24,7 @@ const properties = {
   template: list({ player: text, position, ownershipPercent: number }),
   captains: list({ player: text, percent: number }),
   chips: list({ chip: text, percent: number }),
+  chipPlans: list({ chip: text, gameweek: number, player: { ...text, nullable: true }, percent: number }),
   recommended: list({ out: text, in: text, priority: { type: 'STRING', enum: ['HIGH', 'MEDIUM', 'LOW'] } }),
 };
 const responseSchema = { type: 'OBJECT', properties, required: Object.keys(properties) };
@@ -33,6 +34,8 @@ Extract every figure that is spoken or shown in the on-screen graphics.
 Use null for anything that is not stated or shown. Never estimate or calculate.
 Some numbers count up on screen: read the final value once it stops changing.
 Include every player shown, goalkeepers too. "template" is the experts' most owned squad.
+"chips" is the share of experts playing each chip in this gameweek, zeros too.
+"chipPlans" is what the video says about a chip in one specific gameweek, this or a later one: the gameweek, the player for a Triple Captain, and the share of experts. Leave it empty if the video names none.
 "recommended" is the list of approved transfers with their priority.
 Spell each player as in this list when it is clearly that player; if none fits, write the name as you see it:
 ${names.join(', ')}`;

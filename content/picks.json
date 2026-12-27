@@ -1,9 +1,92 @@
 {
   "gw": 18,
   "deadline": "2026-12-29T18:00:00Z",
-  "createdAt": "2026-12-27T09:53:17.595Z",
+  "createdAt": "2026-12-27T10:13:44.937Z",
   "expertsGw": 17,
   "source": "2026-27-gw17-long",
+  "chips": {
+    "gw": 18,
+    "expertsGw": 17,
+    "personal": true,
+    "now": [
+      {
+        "name": "3xc",
+        "until": 19,
+        "verdict": "play",
+        "gw": 18,
+        "reason": "expires",
+        "experts": 0,
+        "missing": 0,
+        "close": true,
+        "options": [
+          {
+            "gw": 18,
+            "points": 6.2,
+            "player": {
+              "id": 411,
+              "name": "Haaland",
+              "club": "MCI",
+              "pos": "FWD",
+              "price": 15.9,
+              "form": 9,
+              "points": 126,
+              "ownership": 78.9,
+              "status": "a",
+              "news": ""
+            },
+            "matches": [
+              {
+                "gw": 18,
+                "opponent": "EVE",
+                "home": false,
+                "difficulty": 3
+              }
+            ],
+            "captain": 76,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 19,
+            "points": 5.8,
+            "player": {
+              "id": 411,
+              "name": "Haaland",
+              "club": "MCI",
+              "pos": "FWD",
+              "price": 15.9,
+              "form": 9,
+              "points": 126,
+              "ownership": 78.9,
+              "status": "a",
+              "news": ""
+            },
+            "matches": [
+              {
+                "gw": 19,
+                "opponent": "TOT",
+                "home": true,
+                "difficulty": 3
+              }
+            ],
+            "captain": 76,
+            "doubles": 0,
+            "missing": 0
+          }
+        ],
+        "plans": []
+      }
+    ],
+    "next": {
+      "from": 20,
+      "names": [
+        "3xc",
+        "bboost",
+        "freehit",
+        "wildcard"
+      ]
+    }
+  },
   "positions": [
     {
       "pos": "GK",
@@ -1065,7 +1148,7 @@
             "price": 6.6,
             "form": 5.2,
             "points": 73,
-            "ownership": 5.8,
+            "ownership": 5.9,
             "status": "a",
             "news": ""
           },

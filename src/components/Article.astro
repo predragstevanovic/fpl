@@ -3,11 +3,14 @@ import Hero from './Hero.astro';
 import Moves from './Moves.astro';
 import TransferFlow from './TransferFlow.astro';
 import Captains from './Captains.astro';
+import Chips from './Chips.astro';
+import { picks } from '../lib/content.ts';
 import Pitch from './Pitch.astro';
 const { a, current = false } = Astro.props;
 ---
 <main>
   <Hero a={a} current={current} />
+  <Chips advice={(current && picks?.chips) || a.chipAdvice} shares={a.chips} gw={a.gw} />
   <Moves a={a} />
   <TransferFlow a={a} />
   <Captains a={a} />

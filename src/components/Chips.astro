@@ -1,0 +1,62 @@
+---
+import { CHIPS, sameChip, type Chip, type ChipAdvice, type ChipOption } from '../lib/chips.ts';
+type Props = { advice?: ChipAdvice; shares?: { chip: string; percent: number }[]; gw?: number };
+const { advice, shares = [], gw } = Astro.props;
+const names = Object.entries(CHIPS);
+const known = names.flatMap(([id, label]) => shares.filter((s) => sameChip(id, s.chip)).map((s) => ({ label, percent: s.percent })));
+const venue = (o: ChipOption) => o.matches.map((m) => `${m.opponent} ${m.home ? 'kod kuće' : 'u gostima'}`).join(' i ');
+const at = (c: Chip) => c.options.find((o) => o.gw === c.gw);
+const call = (c: Chip) => {
+  const who = at(c)?.player ? `, kapiten ${at(c)!.player!.name}` : '';
+  if (c.verdict === 'play') return `Igraj u GW${c.gw}${who}`;
+  return c.verdict === 'wait' ? `Sačuvaj za GW${c.gw}${who}` : 'Čuvaj ga za sada';
+};
+const KEEP = {
+  '3xc': 'Najviše vredi kad tvoj kapiten ima dve utakmice u istom kolu. Takvo kolo još nije u rasporedu.',
+  bboost: 'Najviše vredi kad i klupa ima po dve utakmice. Takvo kolo još nije u rasporedu.',
+  freehit: 'Najviše vredi u kolu kad mnogo tvojih igrača nema utakmicu. Takvo kolo još nije u rasporedu.',
+  wildcard: 'Najviše vredi kolo pre velikog duplog kola ili kad ti treba više od tri transfera.',
+};
+const why = (c: Chip) => {
+  if (c.reason === 'experts') return `${c.experts}% eksperata ga igra baš u ovom kolu.`;
+  if (c.reason === 'double') return 'To je kolo sa duplim utakmicama, kad ovaj čip donosi najviše.';
+  if (c.reason === 'blank') return `${c.missing} igrača iz najčešćeg tima eksperata tada nema utakmicu.`;
+  if (c.reason !== 'expires') return KEEP[c.name];
+  const last = `Čip važi do kraja GW${c.until}, pa ga ne čuvaj duže.`;
+  return c.close ? `${last} Razlika između kola je manja od pola poena: ako pred rok čuješ za povredu ili odmor, prebaci ga u drugo kolo.` : last;
+};
+---
+{(advice || known.length > 0) && (
+  <section class="wrap" id="cipovi">
+    <h2 class="title">Čipovi</h2>
+    {advice?.now.map((c) => (
+      <article class:list={['chip', c.verdict]}>
+        <h3>{CHIPS[c.name]}{advice.personal && ' (ostao ti je)'}</h3>
+        <p class="call">{call(c)}</p>
+        <p class="why">{why(c)}</p>
+        {c.verdict !== 'keep' && c.options.length > 1 && c.options.some((o) => o.points !== null) && (
+          <ol class="weeks">
+            {c.options.filter((o) => o.points !== null).map((o) => (
+              <li class:list={[o.gw === c.gw && 'target']}>
+                <b>GW{o.gw}</b>
+                <span>{o.player ? `${o.player.name}, ${venue(o)}` : 'Klupa najčešćeg tima eksperata'}{o.captain !== null && `. Kapiten kod ${o.captain}% eksperata u GW${advice.expertsGw}`}</span>
+                <span class="gain">+{o.points!.toFixed(1)}</span>
+              </li>
+            ))}
+          </ol>
+        )}
+        {c.plans.map((p) => <p class="why">U videu: GW{p.gw}{p.player && `, ${p.player}`}{p.percent !== null && `, ${p.percent}% eksperata`}.</p>)}
+        <p class="chip-note">Kod eksperata: {c.experts === null ? 'video ne navodi podatak' : c.experts === 0 ? `niko ga nije igrao u GW${advice.expertsGw}` : `igralo ga je ${c.experts}% u GW${advice.expertsGw}`}.</p>
+      </article>
+    ))}
+    {advice?.personal && advice.now.length === 0 && <p class="lead">Nemaš više čipova u ovom delu sezone.</p>}
+    {known.length > 0 && (
+      <>
+        <p class="lead" style="margin-top:1.5rem">Koliko eksperata igra svaki čip u GW{gw}</p>
+        <ul class="shares">{known.map((s) => <li><b>{s.percent}%</b>{s.label}</li>)}</ul>
+      </>
+    )}
+    {advice?.next && <p class="chip-note">Od GW{advice.next.from} dobijaš novi set: {advice.next.names.map((n) => CHIPS[n]).join(', ')}.</p>}
+    {advice && <p class="chip-note">Igrači dolaze iz izbora 100 eksperata, a kolo se bira po prognozi poena. „+“ je koliko dodatnih poena čip u proseku donosi. U jednom kolu možeš da igraš samo jedan čip.</p>}
+  </section>
+)}

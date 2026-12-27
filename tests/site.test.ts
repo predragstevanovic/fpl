@@ -19,6 +19,15 @@ test('the GW17 article is readable without JavaScript', () => {
   expect(text).not.toMatch(/null|undefined|NaN/);
 });
 
+test('chips have their own section on the front page and next to the alternatives', () => {
+  for (const f of ['index.html', 'alternative/index.html']) {
+    const text = visible(page(f));
+    for (const s of ['Čipovi', 'Triple Captain', 'Kod eksperata']) expect(text).toContain(s);
+    expect(text).not.toMatch(/null|undefined|NaN/);
+  }
+  expect(JSON.parse(page('latest.json')).chipAdvice.now.length).toBeGreaterThan(0);
+});
+
 test('the front page and archive are built', () => {
   expect(visible(page('index.html'))).toContain('Deadline');
   expect(page('arhiva/index.html')).toContain('/gw/2026-27/17/');

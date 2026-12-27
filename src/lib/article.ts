@@ -79,6 +79,10 @@ export function buildArticle(raw: Raw, video: Video, bootstrap: any, now: Date):
       const p = percent(c.percent);
       return p === null ? [] : [{ chip: c.chip, percent: p }];
     }),
+    chipPlans: (raw.chipPlans ?? []).flatMap((p) => {
+      const known = p.gameweek !== null && p.gameweek >= video.gw && bootstrap.events.some((e: any) => e.id === p.gameweek);
+      return known ? [{ chip: p.chip, gw: p.gameweek!, player: p.player ? find(p.player) : null, percent: percent(p.percent) }] : [];
+    }),
     recommended: raw.recommended.flatMap((r) => {
       const from = find(r.out);
       const to = find(r.in);

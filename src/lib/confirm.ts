@@ -44,6 +44,10 @@ export function confirm(first: Article, second: Article): Article {
     captains: first.captains.filter((c) =>
       agreed(`captain ${c.player.name}`, c.percent, second.captains.find((x) => same(x.player, c.player))?.percent) !== null),
     chips: first.chips.filter((c) => second.chips.some((x) => x.chip === c.chip && x.percent === c.percent)),
+    chipPlans: (first.chipPlans ?? []).flatMap((p) => {
+      const other = second.chipPlans?.find((x) => x.chip === p.chip && x.gw === p.gw && x.player?.id === p.player?.id);
+      return other ? [{ ...p, percent: agreed(`${p.chip} GW${p.gw}`, p.percent, other.percent) }] : [];
+    }),
     recommended: first.recommended.filter((r) =>
       second.recommended.some((x) => same(x.in, r.in) && same(x.out, r.out) && x.priority === r.priority)),
   };

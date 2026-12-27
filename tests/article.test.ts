@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
 import { buildArticle, InvalidExtraction } from '../src/lib/article.ts';
+import { confirm } from '../src/lib/confirm.ts';
 import type { Raw, Video } from '../src/lib/types.ts';
 
 const json = (f: string) => JSON.parse(readFileSync(`tests/fixtures/${f}`, 'utf8'));
@@ -67,4 +68,21 @@ test('puts the highest priority first', () => {
 
 test('marks an article made after the deadline', () => {
   expect(buildArticle(raw(), video, boot, new Date('2026-12-26T12:00:00Z')).late).toBe(true);
+});
+
+test('keeps chip plans that name a gameweek still to come', () => {
+  const plan = { chip: 'Triple Captain', gameweek: 19, player: 'Haaland', percent: 41 };
+  const a = build({ ...raw(), chipPlans: [plan, { ...plan, gameweek: null }, { ...plan, gameweek: 12 }, { ...plan, gameweek: 60 }] });
+  expect(a.chipPlans).toHaveLength(1);
+  expect(a.chipPlans![0]).toMatchObject({ chip: 'Triple Captain', gw: 19, player: { name: 'Haaland' }, percent: 41 });
+  expect(build(raw()).chipPlans).toEqual([]);
+});
+
+test('a chip plan is published only when both readings name the same chip, gameweek and player', () => {
+  const plan = { chip: 'Triple Captain', gameweek: 19, player: 'Haaland', percent: 41 };
+  const read = (p: object) => build({ ...raw(), chipPlans: [{ ...plan, ...p }] });
+  expect(confirm(read({}), read({})).chipPlans).toHaveLength(1);
+  expect(confirm(read({}), read({ gameweek: 18 })).chipPlans).toEqual([]);
+  expect(confirm(read({}), read({ player: 'Thiago' })).chipPlans).toEqual([]);
+  expect(confirm(read({}), read({ percent: 14 })).chipPlans![0].percent).toBeNull();
 });

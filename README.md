@@ -10,6 +10,9 @@ Kad kanal FPL Mate objavi video „100 Experts“, ovaj projekat sam objavi čla
 Stranica `/alternative/` poredi favorite eksperata sa igračima koje oni uglavnom nemaju. Prognoza poena
 se računa iz xG, xA, minuta i rasporeda (`src/lib/project.ts`) i osvežava na oko 6 sati.
 
+Sekcija „Čipovi“ daje predlog za čipove koji su ostali: igrači dolaze od eksperata, a kolo iz prognoze
+poena. Potrošeni čipovi se čitaju iz FPL-a preko tajne `FPL_ENTRY_ID`; bez nje se prikazuju svi čipovi.
+
 Za aplikacije: `/feed.xml` (RSS), `/latest.json` i `/alternative.json`.
 
 ## Podešavanje na GitHubu

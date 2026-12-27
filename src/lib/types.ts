@@ -1,3 +1,5 @@
+import type { ChipAdvice } from './chips.ts';
+
 export type Pos = 'GK' | 'DEF' | 'MID' | 'FWD';
 export type VideoKind = 'long' | 'short';
 export type Video = { id: string; title: string; publishedAt: string; gw: number; kind: VideoKind };
@@ -16,6 +18,7 @@ export type Raw = {
   template: { player: string; position: string; ownershipPercent: number | null }[];
   captains: { player: string; percent: number | null }[];
   chips: { chip: string; percent: number | null }[];
+  chipPlans?: { chip: string; gameweek: number | null; player: string | null; percent: number | null }[];
   recommended: { out: string; in: string; priority: string }[];
 };
 
@@ -29,9 +32,13 @@ export type Article = {
   template: { player: Player; percent: number | null }[];
   captains: { player: Player; percent: number }[];
   chips: { chip: string; percent: number }[];
+  /** What the video says about a chip in a named gameweek. Missing in articles made before it was read. */
+  chipPlans?: { chip: string; gw: number; player: Player | null; percent: number | null }[];
   recommended: { out: Player; in: Player; priority: Priority }[];
   deadlines: { gw: number; at: string }[];
   unmatched: string[];
+  /** Kept from the last run before the deadline. */
+  chipAdvice?: ChipAdvice;
   /** Only one reading was possible before the deadline. */
   unconfirmed?: boolean;
 };

@@ -1,6 +1,5 @@
 ---
 const { a } = Astro.props;
-const chips = a.chips.filter((c: any) => c.percent > 0);
 ---
 {a.captains.length > 0 && (
   <section class="wrap">
@@ -13,6 +12,5 @@ const chips = a.chips.filter((c: any) => c.percent > 0);
         </li>
       ))}
     </ol>
-    {chips.length > 0 && <p class="chips">Čipovi ovog kola: {chips.map((c: any) => `${c.chip} ${c.percent}%`).join(', ')}.</p>}
   </section>
 )}

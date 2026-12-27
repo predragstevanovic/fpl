@@ -30,6 +30,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: node scripts/picks.ts
         if: always()
+        env:
+          FPL_ENTRY_ID: ${{ secrets.FPL_ENTRY_ID }}
       - name: Objavi
         if: always()
         env:

@@ -15,6 +15,17 @@ export const fetchBootstrap = async (): Promise<any> =>
 const API = 'https://fantasy.premierleague.com/api';
 export const fetchFixtures = async (): Promise<any[]> => (await get(`${API}/fixtures/`)).json();
 
+/** Chips a team has played; null when no team is set or FPL does not answer, so every chip is shown. */
+export async function fetchUsedChips(entry: string | undefined): Promise<{ name: string; event: number }[] | null> {
+  if (!entry) return null;
+  try {
+    return (await (await get(`${API}/entry/${entry}/history/`)).json()).chips;
+  } catch {
+    console.warn('Used chips are not available'); // the address holds the team id, so it is not logged
+    return null;
+  }
+}
+
 /** Player stats of every gameweek in which all matches are over. */
 export async function fetchLives(fixtures: any[]): Promise<Map<number, any[]>> {
   const gws = [...new Set(fixtures.map((f) => f.event).filter(Boolean))].sort((a, b) => a - b)

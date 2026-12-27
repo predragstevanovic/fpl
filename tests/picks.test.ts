@@ -11,6 +11,7 @@ const player = (id: number) => toPlayers(boot()).find((p) => p.id === id)!;
 const article = {
   season: '2026-27', gw: 6, video: { kind: 'long' },
   template: [{ player: player(24), percent: 90 }, { player: player(12), percent: 60 }],
+  chips: [], captains: [],
   in: [{ player: player(34), count: 5, percent: 45 }, { player: player(44), count: 3, percent: 8 }],
   out: [{ player: player(14), count: 37, percent: 59 }],
 } as unknown as Article;
@@ -38,6 +39,14 @@ test('has nothing to say after the last gameweek', () => {
   expect(buildPicks(data(), fixtures, lives, article, new Date('2027-06-01T00:00:00Z'))).toBeNull();
 });
 
+test('brings chip advice for the same gameweek', () => {
+  const chips = [{ name: '3xc', start_event: 1, stop_event: 8 }, { name: 'bboost', start_event: 1, stop_event: 8 }];
+  const withChips = { ...article, chips: [], captains: [] };
+  const p = buildPicks({ ...data(), chips }, [...fixtures, ...next], lives, withChips, now, [{ name: 'bboost', event: 3 }])!;
+  expect(p.chips).toMatchObject({ gw: 7, expertsGw: 6, personal: true });
+  expect(p.chips.now.map((c) => c.name)).toEqual(['3xc']);
+});
+
 test('is refreshed after six hours, a new article or a new gameweek', () => {
   const p = picks();
   const later = (h: number) => new Date(now.getTime() + h * 3_600_000);
@@ -46,4 +55,5 @@ test('is refreshed after six hours, a new article or a new gameweek', () => {
   expect(isFresh(p, { ...article, gw: 7 }, later(1))).toBe(false);
   expect(isFresh({ ...p, deadline: later(1).toISOString() }, article, later(2))).toBe(false);
   expect(isFresh(null, article, now)).toBe(false);
+  expect(isFresh({ ...p, chips: undefined } as any, article, now)).toBe(false); // made before chips existed
 });

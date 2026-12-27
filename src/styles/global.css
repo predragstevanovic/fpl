@@ -101,7 +101,25 @@ a.tile:hover { border-color: var(--in); }
 .caps li:first-child { font-size: clamp(2.2rem, 9vw, 4.5rem); font-weight: 800; line-height: 1.1; color: var(--light); }
 .caps li::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #6d5a17, #2f2a10); transform: scaleX(var(--w)); transform-origin: 0 50%; transition: transform 1.2s cubic-bezier(.2, .8, .2, 1); }
 .caps b { font-variant-numeric: tabular-nums; }
-.chips { color: var(--dim); }
+
+/* Chips */
+.chip { margin-top: 1.25rem; padding: clamp(1rem, 3vw, 1.75rem); border-radius: 16px; border: 1px solid var(--edge); background: var(--panel); }
+.chip.play { border-color: var(--in); background: linear-gradient(160deg, #123d2a, var(--panel) 60%); }
+.chip.wait { border-color: #8a7430; background: linear-gradient(160deg, #332b12, var(--panel) 60%); }
+.chip h3 { font-size: 1.35rem; color: var(--dim); }
+.chip .call { font: 800 clamp(1.8rem, 6vw, 3.2rem)/1.08 var(--num); color: var(--light); text-wrap: balance; }
+.chip.play .call { color: var(--in); }
+.chip .why { max-width: 65ch; margin-top: .5rem; }
+.weeks { display: grid; gap: .5rem; margin-top: 1rem; }
+.weeks li { display: grid; grid-template-columns: 4.2rem 1fr auto; gap: .75rem; align-items: center; padding: .6rem .8rem; border-radius: 10px; background: rgb(0 0 0 / .28); }
+.weeks .target { outline: 2px solid var(--light); }
+.play .weeks .target { outline-color: var(--in); }
+.weeks > li > b, .weeks .gain { font: 800 1.5rem/1 var(--num); }
+.weeks .gain { font-variant-numeric: tabular-nums; }
+.shares { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; margin-top: 1rem; }
+.shares li { padding: .7rem .9rem; border-radius: 12px; background: var(--panel); border: 1px solid var(--edge); }
+.shares b { display: block; font: 800 2rem/1 var(--num); color: #ffd75e; }
+.chip-note { color: var(--dim); margin-top: 1rem; max-width: 65ch; }
 
 /* Pitch */
 .pitch { --rx: 0deg; --ry: 0deg; position: relative; isolation: isolate; margin-top: 1.5rem; padding: 2.25rem .25rem 1.5rem; display: grid; gap: clamp(1rem, 3vw, 2rem); perspective: 1200px; }
@@ -123,6 +141,7 @@ a.tile:hover { border-color: var(--in); }
   .tile { grid-column: span 2; }
   .tile:nth-child(n + 4) { grid-column: span 3; }
   .sides { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .shares { grid-template-columns: repeat(4, 1fr); }
   .group li { grid-template-columns: 14rem 3rem 1fr; }
   .group.high li { grid-template-columns: minmax(0, 18rem) 3rem 1fr; }
 }

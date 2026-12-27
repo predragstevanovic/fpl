@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Chips from '../components/Chips.astro';
 import PickRow from '../components/PickRow.astro';
 import { picks } from '../lib/content.ts';
 import { formatDeadline, POSITIONS } from '../lib/format.ts';
@@ -16,6 +17,7 @@ const best = picks?.positions.flatMap((p) => p.challengers.filter((c) => c.beats
           <p class="lead">Pet igrača po poziciji koje eksperti uglavnom nemaju, sa najboljom prognozom za sledeće kolo. Deadline: <b>{formatDeadline(picks.deadline)}</b>.</p>
           {best && <p class="best">Najjača alternativa: <b>{best.player.name}</b> sa {best.points.toFixed(1)} očekivanih poena</p>}
         </header>
+        <Chips advice={picks.chips} />
         {POSITIONS.map(({ pos, label }) => {
           const row = picks!.positions.find((p) => p.pos === pos)!;
           return (

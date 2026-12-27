@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { articles, path, videoUrl } from '../lib/content.ts';
+import { articles, path, picks, videoUrl } from '../lib/content.ts';
 import { headline, leaders, positionSummary, summary } from '../lib/format.ts';
 
 export const GET: APIRoute = ({ site }) => {
@@ -21,5 +21,6 @@ export const GET: APIRoute = ({ site }) => {
     url: new URL(path(a), site).href,
     videoUrl: videoUrl(a),
     ...rest,
+    chipAdvice: picks?.chips ?? a.chipAdvice ?? null,
   });
 };

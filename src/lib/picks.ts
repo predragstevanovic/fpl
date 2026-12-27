@@ -1,3 +1,4 @@
+import { chipAdvice, type ChipAdvice, type Used } from './chips.ts';
 import { project, type Match, type Projection } from './project.ts';
 import type { Article, Player, Pos } from './types.ts';
 
@@ -13,6 +14,7 @@ export type Pick = {
 };
 export type Picks = {
   gw: number; deadline: string; createdAt: string; expertsGw: number; source: string;
+  chips: ChipAdvice;
   positions: { pos: Pos; experts: Pick[]; challengers: Pick[] }[];
 };
 
@@ -24,7 +26,7 @@ const REFRESH = 6 * 60 * 60 * 1000;
 const source = (a: Article) => `${a.season}-gw${a.gw}-${a.video.kind}`;
 const round = (n: number, digits: number) => Number(n.toFixed(digits));
 
-export function buildPicks(bootstrap: any, fixtures: any[], lives: Map<number, any[]>, article: Article, now: Date): Picks | null {
+export function buildPicks(bootstrap: any, fixtures: any[], lives: Map<number, any[]>, article: Article, now: Date, used: Used = null): Picks | null {
   const event = bootstrap.events.find((e: any) => new Date(e.deadline_time) > now);
   if (!event) return null;
   const gw: number = event.id;
@@ -68,9 +70,12 @@ export function buildPicks(bootstrap: any, fixtures: any[], lives: Map<number, a
         .slice(0, CHALLENGERS).map(pick),
     };
   });
-  return { gw, deadline: event.deadline_time, createdAt: now.toISOString(), expertsGw: article.gw, source: source(article), positions };
+  return {
+    gw, deadline: event.deadline_time, createdAt: now.toISOString(), expertsGw: article.gw, source: source(article),
+    chips: chipAdvice(bootstrap, fixtures, lives, article, gw, used), positions,
+  };
 }
 
 export const isFresh = (picks: Picks | null, article: Article, now: Date) =>
-  !!picks && picks.source === source(article) && new Date(picks.deadline) > now &&
+  !!picks?.chips && picks.source === source(article) && new Date(picks.deadline) > now &&
   now.getTime() - Date.parse(picks.createdAt) < REFRESH;
