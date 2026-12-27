@@ -8,7 +8,8 @@ import '@fontsource/barlow/latin-ext-400.css';
 import '@fontsource/barlow/latin-600.css';
 import '@fontsource/barlow/latin-ext-600.css';
 import '../styles/global.css';
-const { title, description } = Astro.props;
+const { title, description, part = 'fpl' } = Astro.props;
+const fel = part === 'fel';
 ---
 <!doctype html>
 <html lang="sr-Latn">
@@ -26,13 +27,24 @@ const { title, description } = Astro.props;
   </head>
   <body>
     <header class="bar">
-      <a class="brand" href="/">100 eksperata</a>
-      <nav><a href="/">Najnovije</a><a href="/alternative/">Alternative</a><a href="/arhiva/">Arhiva</a></nav>
+      <nav class="parts" aria-label="Takmičenje"><a href="/" aria-current={fel ? undefined : 'true'}>Premijer liga</a><a href="/evroliga/" aria-current={fel ? 'true' : undefined}>Evroliga</a></nav>
+      {fel
+        ? <nav><a href="/evroliga/">Kolo</a><a href="/evroliga/moj-tim/">Moj tim</a></nav>
+        : <nav><a href="/">Najnovije</a><a href="/alternative/">Alternative</a><a href="/arhiva/">Arhiva</a></nav>}
     </header>
     <slot />
     <footer class="foot">
-      <p>Brojke o ekspertima su iz videa kanala FPL Mate, a cena, forma i poeni iz zvaničnog FPL API-ja u trenutku objave.</p>
+      {fel ? (
+        <>
+          <p>Statistika i cene su iz zvanične igre EuroLeague Fantasy Challenge, povrede iz igre i sa <a href="https://basketnews.com/news-212393-euroleague-injury-report-updated.html">BasketNews</a>, a preporuke sa <a href="https://basketballsphere.com/en/euroleague-fantasy/">Basketball Sphere</a>. Kvote su sa The Odds API i služe samo za prognozu. 18+</p>
+          <p>Nezavisan projekat, nije povezan sa Evroligom. <a href="/evroliga.json">JSON</a></p>
+        </>
+      ) : (
+        <>
+          <p>Brojke o ekspertima su iz videa kanala FPL Mate, a cena, forma i poeni iz zvaničnog FPL API-ja u trenutku objave.</p>
       <p>Nezavisan projekat, nije povezan sa kanalom FPL Mate ni sa Premijer ligom. <a href="/feed.xml">RSS</a> · <a href="/latest.json">JSON</a></p>
+        </>
+      )}
     </footer>
     <script>import '../scripts/effects.ts';</script>
   </body>

@@ -1,0 +1,11 @@
+---
+import type { Injury } from '../fel/types.ts';
+import { chanceText } from '../fel/content.ts';
+interface Props { i: Injury; fresh: boolean }
+const { i, fresh } = Astro.props;
+---
+<li class={i.chance === 0 ? 'out' : 'doubt'}>
+  <p><b>{i.name}</b> <span>{i.club}</span>{fresh && <strong class="new">Novo</strong>}</p>
+  <p class="state">{chanceText(i.chance)}{i.popularity > 0 && ` · ima ga ${i.popularity}% timova`}</p>
+  {i.note && <p class="note">{i.note}</p>}
+</li>

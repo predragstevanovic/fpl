@@ -1,0 +1,100 @@
+---
+import type { FelArticle } from '../fel/types.ts';
+import FelRow from './FelRow.astro';
+import Injury from './Injury.astro';
+import { LABEL, percent } from '../fel/content.ts';
+import { formatDeadline } from '../lib/format.ts';
+interface Props { a: FelArticle }
+const { a } = Astro.props;
+const max = Math.max(...[...a.coaches, ...a.positions.flatMap((p) => p.best)].map((c) => c.points), 1);
+const real = a.matches.filter((m) => m.real).length;
+const day = (iso: string) => new Intl.DateTimeFormat('sr-Latn-RS', { weekday: 'long', day: 'numeric', month: 'numeric', timeZone: 'Europe/Belgrade' }).format(new Date(iso));
+const time = (iso: string) => new Intl.DateTimeFormat('sr-Latn-RS', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Belgrade' }).format(new Date(iso));
+const days = [...new Set(a.matches.map((m) => day(m.start)))];
+const fresh = (since: string | null) => since !== null && Date.parse(a.updated) - Date.parse(since) < 36 * 3_600_000;
+const injuries = [...a.injuries].sort((x, y) => Number(fresh(y.since)) - Number(fresh(x.since)));
+const lists = [['Poslednjih 5 kola', a.form.last5, 'last5'], ['Poslednjih 10 kola', a.form.last10, 'last10'], ['Cela sezona', a.form.season, 'season']] as const;
+---
+<main class="versus fel">
+  <div class="stadium" aria-hidden="true"><i class="beam b1"></i><i class="beam b2"></i><i class="beam b3"></i><i class="beam b4"></i><canvas id="crowd"></canvas></div>
+  <header class="wrap vs-head">
+    <h1><span class="gw">Kolo {a.round}</span> Koga uzeti u Evroligi?</h1>
+    <p class="lead">Izmene se zaključavaju: <b>{formatDeadline(a.deadline)}</b>. {a.trades > 4 ? 'Za ovo kolo izmene su neograničene.' : `Dozvoljene su ${a.trades} izmene.`}</p>
+  </header>
+
+  <section class="wrap alarm">
+    <h2 class="title">Povrede</h2>
+    {injuries.length === 0 ? <p>Nema povređenih među važnijim igračima.</p> : (
+      <>
+        <ul>{injuries.slice(0, 9).map((i) => <Injury i={i} fresh={fresh(i.since)} />)}</ul>
+        {injuries.length > 9 && (
+          <details>
+            <summary>Još {injuries.length - 9} povređenih ili upitnih</summary>
+            <ul>{injuries.slice(9).map((i) => <Injury i={i} fresh={fresh(i.since)} />)}</ul>
+          </details>
+        )}
+      </>
+    )}
+  </section>
+
+  <section class="wrap">
+    <h2 class="title">Kvote za celo kolo</h2>
+    <p class="chip-note">{real === a.matches.length ? 'Kvote su stigle za sve utakmice.' : real ? `Kvote su stigle za ${real} od ${a.matches.length} utakmica. Ostalo je procena iz dosadašnjih rezultata.` : 'Kvote još nisu stigle, pa je ovo procena iz dosadašnjih rezultata.'}</p>
+    {days.map((d) => (
+      <>
+        <h3 class="day">{d}</h3>
+        <ul class="odds">
+          {a.matches.filter((m) => day(m.start) === d).map((m) => (
+            <li style={`--p:${m.homeWin * 100}%`}>
+              <p class={m.homeWin >= 0.5 ? 'fav' : ''}><b>{m.home}</b><span>{percent(m.homeWin)}{m.homePrice && ` · ${m.homePrice.toFixed(2)}`}</span></p>
+              <p class={m.homeWin < 0.5 ? 'fav' : ''}><b>{m.away}</b><span>{percent(1 - m.homeWin)}{m.awayPrice && ` · ${m.awayPrice.toFixed(2)}`}</span></p>
+              <i class="meter"></i>
+              <small>{time(m.start)} · očekivano {Math.round(m.homePoints)}:{Math.round(m.awayPoints)}{!m.real && ' · procena'}</small>
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+  </section>
+
+  <section class="wrap vs"><h2 class="title">Treneri</h2><ol class="side favs">{a.coaches.map((c) => <FelRow c={c} max={max} kind="fav" />)}</ol></section>
+
+  <section class="wrap">
+    <h2 class="title">Igrači u formi</h2>
+    <div class="forms">
+      {lists.map(([label, list, key]) => (
+        <div><h3>{label}</h3><ol>{list.map((c) => <li><span><b>{c.name}</b> {c.club}</span><strong>{c[key]?.toFixed(1) ?? '–'}</strong></li>)}</ol></div>
+      ))}
+    </div>
+  </section>
+
+  {a.positions.map((p) => (
+    <section class="wrap vs">
+      <h2 class="title">{LABEL[p.pos]}</h2>
+      <div class="sides">
+        <div class="side alts"><h3>Najbolja prognoza</h3><ol>{p.best.map((c) => <FelRow c={c} max={max} />)}</ol></div>
+        <div class="side favs"><h3>Jeftini, ispod 8 kredita</h3><ol>{p.cheap.map((c) => <FelRow c={c} max={max} kind="fav" />)}</ol></div>
+      </div>
+    </section>
+  ))}
+
+  <section class="wrap">
+    <h2 class="title">Preporuke sa Basketball Sphere</h2>
+    {!a.sphere ? <p>Članak za kolo {a.round} još nije objavljen. Pojaviće se ovde čim izađe.</p> : (
+      <>
+        <ul class="sphere">
+          {a.sphere.picks.map((p) => (
+            <li><p><b>{p.name}</b> <span>{LABEL[p.pos]}{p.card && ` · ${p.card.club} · ${p.card.price.toFixed(1)} kredita · prognoza ${p.card.points.toFixed(1)}`}</span></p>{p.text && <p class="note">{p.text}</p>}</li>
+          ))}
+        </ul>
+        <p><a href={a.sphere.url}>Ceo članak na Basketball Sphere</a></p>
+      </>
+    )}
+  </section>
+
+  <section class="wrap how">
+    <h2 class="title">Kako nastaje prognoza</h2>
+    <p>Prvo se gledaju kvote: ko je favorit i koliko poena se očekuje. Kod trenera odlučuju samo one, jer trener dobija poene po tome koliko ubedljivo pobedi ili izgubi. Zatim dolazi forma u sezoni, u poslednjih 10 i u poslednjih 5 kola, pa povrede i koliko redovno igrač igra.</p>
+    <p>Prognoza je očekivan prosek. Pojedinačan igrač u jednom kolu lako odstupi za 6 poena.</p>
+  </section>
+</main>

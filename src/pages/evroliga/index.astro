@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import FelRound from '../../components/FelRound.astro';
+import { roundPath, rounds } from '../../fel/content.ts';
+const [a, ...rest] = rounds;
+---
+<Base part="fel" title={a ? `Evroliga, kolo ${a.round}: koga uzeti` : 'Evroliga'} description="Povrede, kvote, forma i najbolji izbor po pozicijama za EuroLeague Fantasy.">
+  {a ? <FelRound a={a} /> : <main class="wrap archive"><h1>Čeka se prvo kolo.</h1></main>}
+  {rest.length > 0 && <section class="wrap"><h2 class="title">Ranija kola</h2><p class="earlier">{rest.map((r) => <a href={roundPath(r)}>Kolo {r.round}</a>)}</p></section>}
+</Base>

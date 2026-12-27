@@ -13,6 +13,22 @@ se računa iz xG, xA, minuta i rasporeda (`src/lib/project.ts`) i osvežava na o
 Sekcija „Čipovi“ daje predlog za čipove koji su ostali: igrači dolaze od eksperata, a kolo iz prognoze
 poena. Potrošeni čipovi se čitaju iz FPL-a preko tajne `FPL_ENTRY_ID`; bez nje se prikazuju svi čipovi.
 
+## Evroliga
+
+`scripts/fel.ts` na 15 minuta osvežava `/evroliga/` iz zvanične igre EuroLeague Fantasy Challenge (samo čita):
+povrede, kvote, formu (sezona, 10 i 5 kola), najbolje po pozicijama i preporuke sa Basketball Sphere.
+
+- Prognoza: prvo kvote, zatim forma, pa povrede i redovnost (`src/fel/rate.ts`). Bez kvota koristi procenu iz rezultata.
+- Broj dozvoljenih izmena se čita iz igre za svako kolo; kad su neograničene, igra vraća `null`.
+- Lični deo (tim, izmene, liga) čuva se šifrovan u `content/fel/private.json`, jer je repozitorijum javan.
+
+Za aplikaciju, uz zaglavlje `Authorization: Bearer <FEL_KEY>` ili `?key=`:
+`/api/fel` (tim i izmene), `/api/fel?view=lineup` (postava i kapiten), `/api/fel?view=league` (tabela i svi timovi).
+Bez ključa: `/evroliga.json`.
+
+Secrets: `FEL_TOKEN` (prijava u igru), `FEL_KEY`, `ODDS_API_KEY` (the-odds-api.com, besplatno). Ako `FEL_TOKEN` istekne,
+proces pada sa porukom da treba nova prijava.
+
 Dependabot sam ažurira biblioteke: kad testovi prođu, spaja svoj PR i Vercel objavljuje sajt. Ako testovi
 padnu, PR ostaje otvoren.
 

@@ -1,0 +1,8 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import FelRound from '../../../../components/FelRound.astro';
+import { rounds } from '../../../../fel/content.ts';
+export const getStaticPaths = () => rounds.map((a) => ({ params: { season: a.season, round: String(a.round) }, props: { a } }));
+const { a } = Astro.props;
+---
+<Base part="fel" title={`Evroliga, kolo ${a.round}: koga uzeti`} description={`Povrede, kvote, forma i najbolji izbor za kolo ${a.round}.`}><FelRound a={a} /></Base>

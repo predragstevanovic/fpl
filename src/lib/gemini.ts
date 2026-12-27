@@ -4,7 +4,7 @@ import type { Raw } from './types.ts';
 /** Gemini did not answer: quota, outage, or a video that cannot be watched yet. */
 export class GeminiUnavailable extends Error {}
 
-const MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash'];
+export const MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash'];
 const ROUNDS = 4;
 const PAUSE = 45_000; // times the round number
 const GIVE_UP = 10 * 60_000;
@@ -77,7 +77,7 @@ export async function readVideo(videoId: string, names: string[], key: string, r
   throw new GeminiUnavailable(failures.join('; '));
 }
 
-async function ask(model: string, body: string, key: string): Promise<{ answer: Raw } | { failure: string; busy: boolean }> {
+export async function ask(model: string, body: string, key: string): Promise<{ answer: Raw } | { failure: string; busy: boolean }> {
   let response: Response;
   let data: any;
   try {
