@@ -7,7 +7,10 @@ Kad kanal FPL Mate objavi video „100 Experts“, ovaj projekat sam objavi čla
 - Imena, cene i statistika dolaze iz zvaničnog FPL API-ja.
 - Članak se čuva u `content/articles`, a Vercel objavljuje sajt.
 
-Za aplikacije: `/feed.xml` (RSS) i `/latest.json`.
+Stranica `/alternative/` poredi favorite eksperata sa igračima koje oni uglavnom nemaju. Prognoza poena
+se računa iz xG, xA, minuta i rasporeda (`src/lib/project.ts`) i osvežava na oko 6 sati.
+
+Za aplikacije: `/feed.xml` (RSS), `/latest.json` i `/alternative.json`.
 
 ## Podešavanje na GitHubu
 
