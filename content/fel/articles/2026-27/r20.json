@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-27T11:49:03.783Z",
+ "updated": "2026-12-27T12:58:12.228Z",
  "trades": 4,
  "injuries": [
   {
@@ -12,7 +12,7 @@
    "pos": "C",
    "chance": 0.6,
    "popularity": 12,
-   "note": "Igrač nije nastupio u 19. kolu zbog oporavka, a propustio je i meč u domaćoj ligi.",
+   "note": null,
    "since": null
   },
   {
@@ -22,7 +22,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 7,
-   "note": "Nije igrao u 18. i 19. kolu zbog bolesti jer je bio pozitivan na COVID-19.",
+   "note": null,
    "since": null
   },
   {
@@ -32,7 +32,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 6,
-   "note": "Nije igrao u 18. i 19. kolu zbog povrede palca na nozi.",
+   "note": null,
    "since": null
   },
   {
@@ -42,7 +42,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 6,
-   "note": "Propustio je 19. kolo zbog bolova u kolenu, kao i utakmicu u domaćoj ligi.",
+   "note": null,
    "since": null
   },
   {
@@ -52,7 +52,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 5,
-   "note": "Doživeo je povredu skočnog zgloba u domaćoj ligi i propustio je 19. kolo.",
+   "note": null,
    "since": null
   },
   {
@@ -62,7 +62,7 @@
    "pos": "F",
    "chance": 0.6,
    "popularity": 4,
-   "note": "Igrao je skoro tri minuta u 19. kolu nakon pauze od tri kola zbog zadnje lože.",
+   "note": null,
    "since": null
   },
   {
@@ -72,7 +72,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 3,
-   "note": "Doživeo je povredu meniskusa levog kolena i očekuje se da pauzira do kraja aprila.",
+   "note": null,
    "since": null
   },
   {
@@ -82,7 +82,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Zadobio je povredu zadnje lože u 16. kolu i odsustvovaće četiri do šest nedelja.",
+   "note": null,
    "since": null
   },
   {
@@ -92,7 +92,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Nije igrao u 18. i 19. kolu zbog grča u mišićima donjeg dela leđa.",
+   "note": null,
    "since": null
   },
   {
@@ -102,7 +102,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Ima edem kosti levog kolena nakon ranijeg izlaska iz igre i nema precizan datum povratka.",
+   "note": null,
    "since": null
   },
   {
@@ -112,7 +112,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Očekuje se da pauzira šest do osam nedelja nakon operacije iščašenog prsta i kidanja.",
+   "note": null,
    "since": null
   },
   {
@@ -132,7 +132,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Nije nastupio u 18. i 19. kolu zbog uganuća desnog skočnog zgloba.",
+   "note": null,
    "since": null
   },
   {
@@ -142,7 +142,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 2,
-   "note": "Zadobio je prelom rebara i nije objavljen tačan datum njegovog povratka na teren.",
+   "note": null,
    "since": null
   },
   {
@@ -152,7 +152,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 2,
-   "note": "Iznešen je sa terena u 19. kolu nakon strašnog pada.",
+   "note": null,
    "since": null
   },
   {
@@ -162,7 +162,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 2,
-   "note": "Zadobio je delimičnu rupturu tetive desnog skočnog zgloba i odsustvovaće šest do osam nedelja.",
+   "note": null,
    "since": null
   },
   {
@@ -172,7 +172,7 @@
    "pos": "C",
    "chance": 0,
    "popularity": 1,
-   "note": "Velimir Perasović je potvrdio da će propustiti najmanje mesec dana zbog povrede zadnje lože.",
+   "note": null,
    "since": null
   },
   {
@@ -182,7 +182,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Nije igrao od 17. do 19. kola zbog nepoznate povrede, a propustio je i domaću ligu.",
+   "note": null,
    "since": null
   },
   {
@@ -192,7 +192,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Nije igrao od 13. do 19. kola odlukom trenera i ponovo je suspendovan.",
+   "note": null,
    "since": null
   },
   {
@@ -202,7 +202,7 @@
    "pos": "C",
    "chance": 0,
    "popularity": 1,
-   "note": "Zadobio je delimičnu avulziju patelarne tetive desnog kolena i pauziraće tri do četiri meseca.",
+   "note": null,
    "since": null
   },
   {
@@ -212,7 +212,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 1,
-   "note": "Propustio je 17. do 19. kolo iz nepoznatih razloga, ali je igrao u domaćoj ligi.",
+   "note": null,
    "since": null
   },
   {
@@ -222,7 +222,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 1,
-   "note": "Nije igrao u 19. kolu radi upravljanja opterećenjem, a propustio je i meč domaće lige.",
+   "note": null,
    "since": null
   },
   {
@@ -242,7 +242,7 @@
    "pos": "C",
    "chance": 0,
    "popularity": 1,
-   "note": "Očekuje se da napusti Makabi.",
+   "note": null,
    "since": null
   },
   {
@@ -252,7 +252,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 1,
-   "note": "Nije igrao u 19. kolu zbog teške kontuzije desne šake, a propustio je i domaću ligu.",
+   "note": null,
    "since": null
   },
   {
@@ -262,7 +262,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 0,
-   "note": "Zadobio je povredu Ahilove tetive u 3. kolu i podvrgnut je operaciji.",
+   "note": null,
    "since": null
   },
   {
@@ -272,7 +272,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 0,
-   "note": "Razišao se sa klubom iz porodičnih razloga.",
+   "note": null,
    "since": null
   },
   {
