@@ -1,7 +1,7 @@
 {
   "gw": 18,
   "deadline": "2026-12-29T18:00:00Z",
-  "createdAt": "2026-12-27T10:19:31.852Z",
+  "createdAt": "2026-12-27T16:29:48.533Z",
   "expertsGw": 17,
   "source": "2026-27-gw17-long",
   "chips": {
@@ -30,7 +30,7 @@
               "price": 15.9,
               "form": 9,
               "points": 126,
-              "ownership": 78.9,
+              "ownership": 79,
               "status": "a",
               "news": ""
             },
@@ -57,7 +57,7 @@
               "price": 15.9,
               "form": 9,
               "points": 126,
-              "ownership": 78.9,
+              "ownership": 79,
               "status": "a",
               "news": ""
             },
@@ -494,7 +494,7 @@
             "price": 5.8,
             "form": 6.5,
             "points": 115,
-            "ownership": 55.9,
+            "ownership": 56,
             "status": "a",
             "news": ""
           },
@@ -580,7 +580,7 @@
             "price": 5.3,
             "form": 3.7,
             "points": 72,
-            "ownership": 9.6,
+            "ownership": 9.5,
             "status": "a",
             "news": ""
           },
@@ -711,7 +711,7 @@
             "price": 4.5,
             "form": 5.2,
             "points": 61,
-            "ownership": 0.8,
+            "ownership": 0.9,
             "status": "a",
             "news": ""
           },
@@ -845,7 +845,7 @@
             "price": 8.1,
             "form": 4.8,
             "points": 89,
-            "ownership": 37.2,
+            "ownership": 36.9,
             "status": "a",
             "news": ""
           },
@@ -888,7 +888,7 @@
             "price": 8,
             "form": 4.7,
             "points": 69,
-            "ownership": 14.1,
+            "ownership": 14,
             "status": "a",
             "news": ""
           },
@@ -931,7 +931,7 @@
             "price": 6.4,
             "form": 4.8,
             "points": 103,
-            "ownership": 50.1,
+            "ownership": 50,
             "status": "a",
             "news": ""
           },
@@ -972,8 +972,8 @@
             "club": "CHE",
             "pos": "MID",
             "price": 8.1,
-            "form": 3.2,
-            "points": 76,
+            "form": 4,
+            "points": 81,
             "ownership": 42.9,
             "status": "a",
             "news": ""
@@ -1017,7 +1017,7 @@
             "price": 6.7,
             "form": 3.3,
             "points": 86,
-            "ownership": 30.9,
+            "ownership": 30.6,
             "status": "a",
             "news": ""
           },
@@ -1062,7 +1062,7 @@
             "price": 11.7,
             "form": 6.5,
             "points": 86,
-            "ownership": 21,
+            "ownership": 21.1,
             "status": "a",
             "news": ""
           },
@@ -1105,7 +1105,7 @@
             "price": 6.6,
             "form": 8.2,
             "points": 100,
-            "ownership": 25.9,
+            "ownership": 26.2,
             "status": "a",
             "news": ""
           },
@@ -1141,14 +1141,57 @@
         },
         {
           "player": {
+            "id": 183,
+            "name": "Rudoni",
+            "club": "COV",
+            "pos": "MID",
+            "price": 5,
+            "form": 4,
+            "points": 73,
+            "ownership": 3.4,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.6,
+          "xg": 0.25,
+          "xa": 0.21,
+          "cleanSheet": 18,
+          "matches": [
+            {
+              "gw": 18,
+              "opponent": "BRE",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 19,
+              "opponent": "LIV",
+              "home": false,
+              "difficulty": 4
+            },
+            {
+              "gw": 20,
+              "opponent": "IPS",
+              "home": false,
+              "difficulty": 2
+            }
+          ],
+          "experts": null,
+          "sold": null,
+          "beats": 5
+        },
+        {
+          "player": {
             "id": 156,
             "name": "Neto",
             "club": "CHE",
             "pos": "MID",
             "price": 6.6,
-            "form": 5.2,
-            "points": 73,
-            "ownership": 5.9,
+            "form": 5.5,
+            "points": 75,
+            "ownership": 5.8,
             "status": "a",
             "news": ""
           },
@@ -1189,8 +1232,8 @@
             "club": "COV",
             "pos": "MID",
             "price": 5.2,
-            "form": 3.2,
-            "points": 33,
+            "form": 3.5,
+            "points": 35,
             "ownership": 0.1,
             "status": "a",
             "news": ""
@@ -1224,49 +1267,6 @@
           "experts": null,
           "sold": null,
           "beats": 2
-        },
-        {
-          "player": {
-            "id": 613,
-            "name": "Ahoka",
-            "club": "SUN",
-            "pos": "MID",
-            "price": 4.4,
-            "form": 3.5,
-            "points": 31,
-            "ownership": 0.4,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4.3,
-          "xg": 0.12,
-          "xa": 0.1,
-          "cleanSheet": 12,
-          "matches": [
-            {
-              "gw": 18,
-              "opponent": "MUN",
-              "home": false,
-              "difficulty": 3
-            }
-          ],
-          "later": [
-            {
-              "gw": 19,
-              "opponent": "HUL",
-              "home": true,
-              "difficulty": 3
-            },
-            {
-              "gw": 20,
-              "opponent": "LIV",
-              "home": true,
-              "difficulty": 4
-            }
-          ],
-          "experts": null,
-          "sold": null,
-          "beats": 2
         }
       ]
     },
@@ -1282,7 +1282,7 @@
             "price": 15.9,
             "form": 9,
             "points": 126,
-            "ownership": 78.9,
+            "ownership": 79,
             "status": "a",
             "news": ""
           },
@@ -1325,7 +1325,7 @@
             "price": 6.5,
             "form": 6.2,
             "points": 85,
-            "ownership": 30.7,
+            "ownership": 30.4,
             "status": "a",
             "news": ""
           },
@@ -1368,7 +1368,7 @@
             "price": 7.9,
             "form": 3,
             "points": 48,
-            "ownership": 12.3,
+            "ownership": 12.2,
             "status": "a",
             "news": ""
           },
@@ -1411,8 +1411,8 @@
             "club": "COV",
             "pos": "FWD",
             "price": 5,
-            "form": 3.3,
-            "points": 47,
+            "form": 4,
+            "points": 51,
             "ownership": 0.9,
             "status": "a",
             "news": ""
@@ -1499,7 +1499,7 @@
             "price": 5.7,
             "form": 3.5,
             "points": 78,
-            "ownership": 11.3,
+            "ownership": 11,
             "status": "a",
             "news": ""
           },
@@ -1585,7 +1585,7 @@
             "price": 6.6,
             "form": 2.7,
             "points": 83,
-            "ownership": 25.1,
+            "ownership": 24.2,
             "status": "a",
             "news": ""
           },
