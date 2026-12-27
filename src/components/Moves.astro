@@ -1,0 +1,20 @@
+---
+import { PRIORITIES } from '../lib/format.ts';
+const { a } = Astro.props;
+const groups = (['HIGH', 'MEDIUM', 'LOW'] as const).map((p) => ({ p, list: a.recommended.filter((r: any) => r.priority === p) })).filter((g) => g.list.length);
+---
+{groups.length > 0 && (
+  <section class="wrap">
+    <h2 class="title">Preporučeni transferi</h2>
+    <div class="groups">
+      {groups.map((g) => (
+        <div class:list={['group', g.p.toLowerCase()]}>
+          <h3>{PRIORITIES[g.p]}</h3>
+          <ul>{g.list.map((r: any) => (
+            <li><span class="o">{r.out.name}</span><i aria-label="u">→</i><span class="i">{r.in.name}</span></li>
+          ))}</ul>
+        </div>
+      ))}
+    </div>
+  </section>
+)}

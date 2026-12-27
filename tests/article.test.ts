@@ -1,0 +1,56 @@
+import { readFileSync } from 'node:fs';
+import { expect, test } from 'vitest';
+import { buildArticle, InvalidExtraction } from '../src/lib/article.ts';
+import type { Raw, Video } from '../src/lib/types.ts';
+
+const json = (f: string) => JSON.parse(readFileSync(`tests/fixtures/${f}`, 'utf8'));
+const boot = json('fpl.json');
+const raw = (): Raw => json('gw17.json');
+const video: Video = { id: 'Mc2aNDVfKMU', title: 't', publishedAt: '2026-12-23T20:27:16+00:00', gw: 17, kind: 'long' };
+const now = new Date('2026-12-23T21:00:00Z');
+const build = (r: Raw, v = video) => buildArticle(r, v, boot, now);
+
+test('builds the GW17 article with the known figures', () => {
+  const a = build(raw());
+  const row = (list: any[], name: string) => list.find((m) => m.player.name === name);
+  expect(a).toMatchObject({ season: '2026-27', gw: 17, late: false, deadline: '2026-12-26T11:00:00Z' });
+  expect(row(a.out, 'N.Jackson')).toMatchObject({ count: 37, percent: 59 });
+  expect(row(a.out, 'Tavernier').count).toBe(19);
+  expect(row(a.out, 'Evanilson').count).toBe(10);
+  expect(a.in.slice(0, 3).map((m) => [m.player.name, m.count])).toEqual([['Thiago', 44], ['João Pedro', 10], ['O.Dango', 8]]);
+  expect(row(a.in, 'Thiago').percent).toBe(53);
+  expect(row(a.in, 'Rogers').count).toBe(6);
+  expect(a.captains.slice(0, 3).map((c) => [c.player.name, c.percent])).toEqual([['Haaland', 76], ['Thiago', 16], ['B.Fernandes', 3]]);
+  expect(a.recommended[0]).toMatchObject({ out: { name: 'N.Jackson' }, in: { name: 'Thiago' }, priority: 'HIGH' });
+  expect(a.unmatched).toEqual(['Gnoli']);
+  expect(a.deadlines).toContainEqual({ gw: 18, at: '2026-12-29T18:00:00Z' });
+});
+
+test('rejects figures from another gameweek', () => {
+  expect(() => build({ ...raw(), gameweek: 16 })).toThrow(InvalidExtraction);
+});
+
+test('rejects a nearly empty reading, but accepts less from a short', () => {
+  const r = raw();
+  const thin = { ...r, transfersIn: r.transfersIn.slice(0, 2), transfersOut: r.transfersOut.slice(0, 2) };
+  expect(() => build(thin)).toThrow(InvalidExtraction);
+  expect(build(thin, { ...video, kind: 'short' }).in).toHaveLength(2);
+});
+
+test('drops impossible figures', () => {
+  const r = raw();
+  r.transfersOut[0].count = 140;
+  r.transfersOut[1].percentOfOwnersSelling = -5;
+  r.transfersOut[2].count = 28; // Evanilson had 27 owners
+  r.transfersIn[1] = { player: 'João Pedro', count: null, expertOwnershipAfterPercent: 400 };
+  const a = build(r);
+  const out = (n: string) => a.out.find((m) => m.player.name === n);
+  expect(out('N.Jackson')).toMatchObject({ count: null, percent: 59 });
+  expect(out('Tavernier')).toMatchObject({ count: 19, percent: null });
+  expect(out('Evanilson')).toMatchObject({ count: null, percent: 37 });
+  expect(a.in.find((m) => m.player.name === 'João Pedro')).toBeUndefined();
+});
+
+test('marks a video published after the deadline', () => {
+  expect(build(raw(), { ...video, publishedAt: '2026-12-26T12:00:00Z' }).late).toBe(true);
+});

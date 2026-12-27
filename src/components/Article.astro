@@ -1,0 +1,15 @@
+---
+import Hero from './Hero.astro';
+import Moves from './Moves.astro';
+import TransferFlow from './TransferFlow.astro';
+import Captains from './Captains.astro';
+import Pitch from './Pitch.astro';
+const { a } = Astro.props;
+---
+<main>
+  <Hero a={a} />
+  <Moves a={a} />
+  <TransferFlow a={a} />
+  <Captains a={a} />
+  <Pitch a={a} />
+</main>

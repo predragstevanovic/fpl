@@ -1,0 +1,34 @@
+import { execSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { beforeAll, expect, test } from 'vitest';
+
+beforeAll(() => {
+  execSync('npx astro build', { stdio: 'pipe', env: { ...process.env, VERCEL_PROJECT_PRODUCTION_URL: 'example.test' } });
+}, 120_000);
+
+const page = (f: string) => readFileSync(`dist/${f}`, 'utf8');
+const visible = (html: string) => html.replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+
+test('the GW17 article is readable without JavaScript', () => {
+  const html = page('gw/2026-27/17/index.html');
+  const text = visible(html);
+  for (const s of ['N.Jackson', '37', '59%', 'Thiago', '44', 'Haaland', '76%', 'Raya', 'Video ne navodi podatke', 'subota 26.12. u 12:00']) {
+    expect(text).toContain(s);
+  }
+  expect(html).toContain('https://www.youtube.com/watch?v=Mc2aNDVfKMU');
+  expect(text).not.toMatch(/null|undefined|NaN/);
+});
+
+test('the front page and archive are built', () => {
+  expect(visible(page('index.html'))).toContain('Deadline');
+  expect(page('arhiva/index.html')).toContain('/gw/2026-27/17/');
+});
+
+test('the app can follow new articles', () => {
+  const feed = page('feed.xml');
+  expect(feed).toContain('<guid isPermaLink="true">https://example.test/gw/2026-27/17/</guid>');
+  const latest = JSON.parse(page('latest.json'));
+  expect(latest.url).toMatch(/^https:\/\/example\.test\/gw\//);
+  expect(latest.recommended.length).toBeGreaterThan(0);
+  expect(latest.summary).toContain('Najviše dovode');
+});

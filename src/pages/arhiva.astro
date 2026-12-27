@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles, path } from '../lib/content.ts';
+import { formatDeadline, headline, summary } from '../lib/format.ts';
+---
+<Base title="Arhiva: 100 eksperata" description="Svi članci po kolima.">
+  <main class="wrap archive">
+    <h1>Arhiva</h1>
+    <ul>
+      {articles.map((a) => (
+        <li><a href={path(a)}><b>{headline(a)}</b><span>{a.season} · deadline {formatDeadline(a.deadline)}</span><p>{summary(a)}</p></a></li>
+      ))}
+    </ul>
+  </main>
+</Base>

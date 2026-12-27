@@ -1,0 +1,26 @@
+---
+import { figure, POSITIONS } from '../lib/format.ts';
+const { a } = Astro.props;
+const lines = POSITIONS.map(({ pos }) => a.template.filter((t: any) => t.player.pos === pos)).filter((l) => l.length);
+---
+{lines.length > 0 && (
+  <section class="wrap">
+    <h2 class="title">Tim eksperata</h2>
+    <p class="lead">Najčešći igrači i koliko eksperata ih ima.</p>
+    <div class="pitch" id="pitch">
+      <svg class="grass" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="#d8ffe9" stroke-opacity=".5" stroke-width=".5" vector-effect="non-scaling-stroke">
+          <rect x="2" y="2" width="96" height="96" /><path d="M2 98H98M25 2V20H75V2M38 2V9H62V2" /><path d="M40 20Q50 28 60 20" /><path d="M36 98Q36 82 50 82T64 98" />
+        </g>
+      </svg>
+      {lines.map((line) => (
+        <ul>{line.map((t: any) => (
+          <li>
+            <span class="disc" style={`--p:${t.percent ?? 0}`}><b data-count={t.percent ?? undefined} data-suffix="%">{figure(t.percent, '%')}</b></span>
+            <span class="tag">{t.player.name}</span>
+          </li>
+        ))}</ul>
+      ))}
+    </div>
+  </section>
+)}

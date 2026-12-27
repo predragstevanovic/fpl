@@ -1,0 +1,10 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Article from '../../../components/Article.astro';
+import { articles } from '../../../lib/content.ts';
+import { headline, summary } from '../../../lib/format.ts';
+export const getStaticPaths = () =>
+  articles.map((a) => ({ params: { season: a.season, gw: String(a.gw) }, props: { a } }));
+const { a } = Astro.props;
+---
+<Base title={headline(a)} description={summary(a)}><Article a={a} /></Base>

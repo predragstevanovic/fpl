@@ -1,0 +1,42 @@
+---
+import { figure, formatDeadline, mainMove, summary } from '../lib/format.ts';
+import { videoUrl } from '../lib/content.ts';
+const { a } = Astro.props;
+const move = mainMove(a);
+const cards = [
+  { side: 'out', verb: 'Prodaju', m: move.out, note: 'vlasnika prodaje' },
+  { side: 'in', verb: 'Dovode', m: move.in, note: 'eksperata će ga imati' },
+];
+---
+<section class="hero">
+  <div class="stadium" aria-hidden="true">
+    <i class="beam b1"></i><i class="beam b2"></i><i class="beam b3"></i><i class="beam b4"></i>
+    <canvas id="crowd"></canvas>
+    <div class="turf"></div>
+  </div>
+  <div class="hero-in">
+    <h1><span class="gw">GW{a.gw}</span> {move.approved ? 'Transfer koji eksperti preporučuju' : 'Najčešći potezi eksperata'}</h1>
+    <div class="duel" id="duel">
+      {cards.map(({ side, verb, m, note }) => (
+        <article class:list={['card', side]}>
+          <p class="verb">{verb}</p>
+          <p class="big" data-count={m.count ?? undefined}>{figure(m.count)}</p>
+          <h2>{m.player.name}</h2>
+          <p class="meta">{m.player.club} · £{m.player.price.toFixed(1)}m · forma {m.player.form.toFixed(1)}</p>
+          {m.percent !== null && <p class="note"><b>{m.percent}%</b> {note}</p>}
+        </article>
+      ))}
+      <canvas id="flow" aria-hidden="true"></canvas>
+    </div>
+    <p class="summary">{summary(a)}</p>
+    <div class="clock" id="clock" data-gw={a.gw} data-deadlines={JSON.stringify(a.deadlines)}>
+      <p class="clock-label"><span id="clock-label">Deadline</span> <b id="clock-date">{formatDeadline(a.deadline)}</b></p>
+      <p class="digits" id="digits" role="timer" hidden></p>
+    </div>
+    <p class="tags">
+      {a.video.kind === 'short' && <span>skraćena verzija</span>}
+      {a.late && <span>posle roka</span>}
+      <a class="watch" href={videoUrl(a)}>Pogledaj video</a>
+    </p>
+  </div>
+</section>

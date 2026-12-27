@@ -1,0 +1,46 @@
+---
+import { figure, POSITIONS } from '../lib/format.ts';
+const { a } = Astro.props;
+const max = Math.max(1, ...[...a.in, ...a.out].map((m) => m.count ?? 0));
+const sides = [
+  { key: 'in', title: 'Dovode', list: a.in, unit: 'eksperata će ga imati' },
+  { key: 'out', title: 'Prodaju', list: a.out, unit: 'vlasnika prodaje' },
+];
+const keepers = a.template.filter((t: any) => t.player.pos === 'GK');
+---
+<section class="wrap">
+  <h2 class="title">Transferi po pozicijama</h2>
+  <p class="lead">Veliki broj je koliko od 100 eksperata pravi taj transfer.</p>
+  {POSITIONS.map(({ pos, label }) => (
+    <div class="line">
+      <h3>{label}</h3>
+      <div class="sides">
+        {sides.map((s) => {
+          const rows = s.list.filter((m: any) => m.player.pos === pos);
+          return (
+            <div class:list={['side', s.key]}>
+              <h4>{s.title}</h4>
+              {rows.length === 0 && <p class="none">Video ne navodi podatke</p>}
+              <ul>
+                {rows.map((m: any) => (
+                  <li class="row" style={`--w:${(m.count ?? 0) / max}`}>
+                    <span class="n" data-count={m.count ?? undefined}>{figure(m.count)}</span>
+                    <div>
+                      <p class="who"><b>{m.player.name}</b> <span>{m.player.club}</span>
+                        {m.player.status !== 'a' && <em title={m.player.news}>{m.player.news || 'Upitan'}</em>}</p>
+                      <p class="pc">{figure(m.percent, '%')} {s.unit}</p>
+                      <p class="stats">£{m.player.price.toFixed(1)}m · forma {m.player.form.toFixed(1)} · {m.player.points} poena · u {m.player.ownership}% timova</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          );
+        })}
+      </div>
+      {pos === 'GK' && keepers.length > 0 && (
+        <p class="keepers">Najčešći golmani kod eksperata: {keepers.map((k: any) => `${k.player.name} ${figure(k.percent, '%')}`).join(', ')}.</p>
+      )}
+    </div>
+  ))}
+</section>

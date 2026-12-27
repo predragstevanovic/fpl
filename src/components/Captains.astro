@@ -1,0 +1,18 @@
+---
+const { a } = Astro.props;
+const chips = a.chips.filter((c: any) => c.percent > 0);
+---
+{a.captains.length > 0 && (
+  <section class="wrap">
+    <h2 class="title">Kapiten</h2>
+    <ol class="caps">
+      {a.captains.map((c: any) => (
+        <li style={`--w:${c.percent / a.captains[0].percent}`}>
+          <span class="cap-name">{c.player.name}</span>
+          <b data-count={c.percent} data-suffix="%">{c.percent}%</b>
+        </li>
+      ))}
+    </ol>
+    {chips.length > 0 && <p class="chips">Čipovi ovog kola: {chips.map((c: any) => `${c.chip} ${c.percent}%`).join(', ')}.</p>}
+  </section>
+)}
