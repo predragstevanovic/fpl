@@ -12,7 +12,7 @@ const keepers = a.template.filter((t: any) => t.player.pos === 'GK');
   <h2 class="title">Transferi po pozicijama</h2>
   <p class="lead">Veliki broj je koliko od 100 eksperata pravi taj transfer.</p>
   {POSITIONS.map(({ pos, label }) => (
-    <div class="line">
+    <div class="line" id={pos.toLowerCase()}>
       <h3>{label}</h3>
       <div class="sides">
         {sides.map((s) => {

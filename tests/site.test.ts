@@ -32,4 +32,6 @@ test('the app can follow new articles', () => {
   expect(latest.url).toMatch(/^https:\/\/example\.test\/gw\//);
   expect(latest.recommended.length).toBeGreaterThan(0);
   expect(latest.summary).toContain('Najviše dovode');
+  expect(latest.positions.map((p: any) => p.position)).toEqual(['GK', 'DEF', 'MID', 'FWD']);
+  expect(feed).toContain('Golmani:');
 });

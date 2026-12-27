@@ -1,0 +1,26 @@
+---
+import { leaders } from '../lib/format.ts';
+const { a } = Astro.props;
+---
+<div class="board">
+  {leaders(a).map((s) => {
+    const Tag = s.pos ? 'a' : 'div';
+    return (
+      <Tag class:list={['tile', !s.pos && 'all']} href={s.pos ? `#${s.pos.toLowerCase()}` : undefined}>
+        <h3>{s.label}</h3>
+        {[{ side: 'buy', title: 'Najviše dovode', list: s.in }, { side: 'sell', title: 'Najviše prodaju', list: s.out }].map((x) => (
+          <div class={x.side}>
+            <h4>{x.title}</h4>
+            {x.list.length ? (
+              <ul>{x.list.map((m) => <li><span>{m.player.name}</span> <b>{m.count}</b></li>)}</ul>
+            ) : <p>Video ne navodi podatke</p>}
+          </div>
+        ))}
+        {!s.in.length && !s.out.length && s.owned.length > 0 && (
+          <p class="owned">Eksperti najviše imaju: {s.owned.map((t) => `${t.player.name} ${t.percent}%`).join(', ')}</p>
+        )}
+      </Tag>
+    );
+  })}
+</div>
+{a.captains[0] && <p class="cap-line">Kapiten: <b>{a.captains[0].player.name} {a.captains[0].percent}%</b></p>}

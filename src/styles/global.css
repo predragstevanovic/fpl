@@ -44,7 +44,19 @@ h1 { font-size: clamp(1.75rem, 5vw, 3.25rem); max-width: 24ch; }
 .card h2 { font-size: clamp(1.45rem, 5.4vw, 3rem); overflow-wrap: anywhere; }
 .meta { color: var(--dim); font-size: clamp(.82rem, 2vw, 1rem); }
 .note { margin-top: .5rem; font-size: clamp(.85rem, 2vw, 1rem); }
-.summary { max-width: 62ch; font-size: clamp(1rem, 2vw, 1.15rem); }
+.board { display: grid; gap: .6rem; }
+.tile { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem 1rem; align-content: start; padding: .8rem .9rem; border-radius: 12px; background: rgb(8 24 19 / .82); border: 1px solid var(--edge); text-decoration: none; }
+a.tile:hover { border-color: var(--in); }
+.tile h3 { grid-column: 1 / -1; font-size: 1.35rem; }
+.tile.all h3 { color: var(--light); }
+.tile h4 { font: 600 .9rem Barlow, sans-serif; color: var(--in); }
+.tile .sell h4 { color: var(--out); }
+.tile li { display: flex; justify-content: space-between; gap: .5rem; font: 600 1.1rem/1.4 var(--num); }
+.tile li b { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--in); }
+.tile .sell li b { color: var(--out); }
+.tile p { color: var(--dim); font-size: .9rem; }
+.tile .owned { grid-column: 1 / -1; color: var(--text); }
+.cap-line { margin-top: .9rem; font-size: 1.1rem; }
 .clock { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.5rem; margin-top: 1.25rem; }
 .digits { font: 800 clamp(2rem, 7vw, 3.25rem)/1 var(--num); font-variant-numeric: tabular-nums; color: var(--light); }
 .digits small { font-size: .5em; font-weight: 600; color: var(--dim); margin: 0 .5em 0 .12em; }
@@ -67,7 +79,7 @@ h1 { font-size: clamp(1.75rem, 5vw, 3.25rem); max-width: 24ch; }
 .o { color: var(--out); overflow-wrap: anywhere; } .i { color: var(--in); overflow-wrap: anywhere; }
 
 /* Transfers by position */
-.line { margin-top: 2.25rem; }
+.line { margin-top: 2.25rem; scroll-margin-top: 1rem; }
 .line h3 { font-size: 1.75rem; padding-bottom: .5rem; border-bottom: 2px solid var(--edge); }
 .sides { display: grid; gap: 1.25rem; margin-top: .9rem; }
 .side { --c: var(--in); min-width: 0; } .side.out { --c: var(--out); }
@@ -107,6 +119,9 @@ h1 { font-size: clamp(1.75rem, 5vw, 3.25rem); max-width: 24ch; }
 .foot { max-width: 68rem; margin: 4rem auto 0; padding: 1.5rem clamp(1rem, 4vw, 3rem) 2.5rem; color: var(--dim); font-size: .9rem; border-top: 1px solid var(--edge); }
 
 @media (min-width: 760px) {
+  .board { grid-template-columns: repeat(6, 1fr); }
+  .tile { grid-column: span 2; }
+  .tile:nth-child(n + 4) { grid-column: span 3; }
   .sides { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .group li { grid-template-columns: 14rem 3rem 1fr; }
   .group.high li { grid-template-columns: minmax(0, 18rem) 3rem 1fr; }

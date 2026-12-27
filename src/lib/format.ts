@@ -47,3 +47,23 @@ export const headline = (a: Article) => {
   const m = mainMove(a);
   return `GW${a.gw}: ${m.out.player.name} → ${m.in.player.name}`;
 };
+
+/** The most popular moves overall and in each position, for the top of the page. */
+export const leaders = (a: Article) =>
+  [{ pos: null, label: 'Ukupno' }, ...POSITIONS].map(({ pos, label }) => {
+    const pick = (moves: Move[]) => moves.filter((m) => m.count !== null && (!pos || m.player.pos === pos)).slice(0, 3);
+    return {
+      pos,
+      label,
+      in: pick(a.in),
+      out: pick(a.out),
+      owned: a.template.filter((t) => t.player.pos === pos && t.percent !== null).slice(0, 3),
+    };
+  });
+
+export const positionSummary = (a: Article) =>
+  leaders(a).slice(1).map((s) => {
+    const moves = [s.in.length && `dovode ${top(s.in)}`, s.out.length && `prodaju ${top(s.out)}`].filter(Boolean).join('; ');
+    const owned = s.owned.map((t) => `${t.player.name} ${t.percent}%`).join(', ');
+    return `${s.label}: ${moves || `video ne navodi transfere${owned && `, najčešći su ${owned}`}`}.`;
+  }).join(' ');
