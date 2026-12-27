@@ -1,0 +1,294 @@
+{
+  "gameweek": 17,
+  "transfersOut": [
+    {
+      "player": "N.Jackson",
+      "count": 37,
+      "ownersBefore": 63,
+      "percentOfOwnersSelling": 59
+    },
+    {
+      "player": "Tavernier",
+      "count": 19,
+      "ownersBefore": 72,
+      "percentOfOwnersSelling": 26
+    },
+    {
+      "player": "Evanilson",
+      "count": 10,
+      "ownersBefore": 27,
+      "percentOfOwnersSelling": 37
+    },
+    {
+      "player": "Isak",
+      "count": 7,
+      "ownersBefore": 26,
+      "percentOfOwnersSelling": 27
+    },
+    {
+      "player": "Calafiori",
+      "count": 6,
+      "ownersBefore": 28,
+      "percentOfOwnersSelling": 21
+    },
+    {
+      "player": "Konsa",
+      "count": 5,
+      "ownersBefore": 20,
+      "percentOfOwnersSelling": 25
+    },
+    {
+      "player": "Virgil",
+      "count": 3,
+      "ownersBefore": 6,
+      "percentOfOwnersSelling": 50
+    },
+    {
+      "player": "Manzambi",
+      "count": 3,
+      "ownersBefore": 14,
+      "percentOfOwnersSelling": 21
+    },
+    {
+      "player": "Van Hecke",
+      "count": 3,
+      "ownersBefore": 37,
+      "percentOfOwnersSelling": 8
+    },
+    {
+      "player": "Calvert-Lewin",
+      "count": 3,
+      "ownersBefore": 57,
+      "percentOfOwnersSelling": 5
+    }
+  ],
+  "transfersIn": [
+    {
+      "player": "Thiago",
+      "count": 44,
+      "expertOwnershipAfterPercent": 53
+    },
+    {
+      "player": "João Pedro",
+      "count": 10,
+      "expertOwnershipAfterPercent": 11
+    },
+    {
+      "player": "O.Dango",
+      "count": 8,
+      "expertOwnershipAfterPercent": 10
+    },
+    {
+      "player": "Jacquet",
+      "count": 7,
+      "expertOwnershipAfterPercent": 45
+    },
+    {
+      "player": "Rogers",
+      "count": 6,
+      "expertOwnershipAfterPercent": 67
+    },
+    {
+      "player": "Gabriel",
+      "count": 5,
+      "expertOwnershipAfterPercent": 26
+    },
+    {
+      "player": "Ajer",
+      "count": 4,
+      "expertOwnershipAfterPercent": 16
+    },
+    {
+      "player": "Wirtz",
+      "count": 3,
+      "expertOwnershipAfterPercent": 74
+    },
+    {
+      "player": "Palmer",
+      "count": 3,
+      "expertOwnershipAfterPercent": 20
+    },
+    {
+      "player": "Calvert-Lewin",
+      "count": 2,
+      "expertOwnershipAfterPercent": 56
+    }
+  ],
+  "template": [
+    {
+      "player": "Raya",
+      "position": "GK",
+      "ownershipPercent": 50
+    },
+    {
+      "player": "Kinsky",
+      "position": "GK",
+      "ownershipPercent": 47
+    },
+    {
+      "player": "De Cuyper",
+      "position": "DEF",
+      "ownershipPercent": 84
+    },
+    {
+      "player": "Muharemovic",
+      "position": "DEF",
+      "ownershipPercent": 68
+    },
+    {
+      "player": "Silva",
+      "position": "DEF",
+      "ownershipPercent": 62
+    },
+    {
+      "player": "Jacquet",
+      "position": "DEF",
+      "ownershipPercent": 45
+    },
+    {
+      "player": "Vuskovic",
+      "position": "DEF",
+      "ownershipPercent": 38
+    },
+    {
+      "player": "Gnoli",
+      "position": "MID",
+      "ownershipPercent": 95
+    },
+    {
+      "player": "Wirtz",
+      "position": "MID",
+      "ownershipPercent": 74
+    },
+    {
+      "player": "Rogers",
+      "position": "MID",
+      "ownershipPercent": 67
+    },
+    {
+      "player": "Tavernier",
+      "position": "MID",
+      "ownershipPercent": 53
+    },
+    {
+      "player": "Gibbs-White",
+      "position": "MID",
+      "ownershipPercent": 50
+    },
+    {
+      "player": "Haaland",
+      "position": "FWD",
+      "ownershipPercent": 97
+    },
+    {
+      "player": "Calvert-Lewin",
+      "position": "FWD",
+      "ownershipPercent": 56
+    },
+    {
+      "player": "Thiago",
+      "position": "FWD",
+      "ownershipPercent": 53
+    }
+  ],
+  "captains": [
+    {
+      "player": "Haaland",
+      "percent": 76
+    },
+    {
+      "player": "Thiago",
+      "percent": 16
+    },
+    {
+      "player": "B.Fernandes",
+      "percent": 3
+    },
+    {
+      "player": "Palmer",
+      "percent": 2
+    },
+    {
+      "player": "João Pedro",
+      "percent": 1
+    },
+    {
+      "player": "Barnes",
+      "percent": 1
+    },
+    {
+      "player": "Gibbs-White",
+      "percent": 1
+    }
+  ],
+  "chips": [
+    {
+      "chip": "Bench Boost",
+      "percent": 0
+    },
+    {
+      "chip": "Triple Captain",
+      "percent": 0
+    },
+    {
+      "chip": "Free Hit",
+      "percent": 3
+    },
+    {
+      "chip": "Wildcard",
+      "percent": 1
+    }
+  ],
+  "recommended": [
+    {
+      "out": "N.Jackson",
+      "in": "Thiago",
+      "priority": "HIGH"
+    },
+    {
+      "out": "Evanilson",
+      "in": "Thiago",
+      "priority": "HIGH"
+    },
+    {
+      "out": "Virgil",
+      "in": "Jacquet",
+      "priority": "HIGH"
+    },
+    {
+      "out": "N.Jackson",
+      "in": "João Pedro",
+      "priority": "MEDIUM"
+    },
+    {
+      "out": "Isak",
+      "in": "Thiago",
+      "priority": "MEDIUM"
+    },
+    {
+      "out": "Tavernier",
+      "in": "Rogers",
+      "priority": "MEDIUM"
+    },
+    {
+      "out": "Tavernier",
+      "in": "Wirtz",
+      "priority": "MEDIUM"
+    },
+    {
+      "out": "Virgil",
+      "in": "Gabriel",
+      "priority": "MEDIUM"
+    },
+    {
+      "out": "Tavernier",
+      "in": "O.Dango",
+      "priority": "LOW"
+    },
+    {
+      "out": "Konsa",
+      "in": "Ajer",
+      "priority": "LOW"
+    }
+  ]
+}
