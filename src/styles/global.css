@@ -224,3 +224,4 @@ a.tile:hover { border-color: var(--in); }
 .alarm summary { padding: .9rem 0 .2rem; font-weight: 600; cursor: pointer; }
 .fel .title + .side, .mine .title + * { margin-top: .9rem; }
 @media (max-width: 420px) { .fel .pick { grid-template-columns: 3.5rem 1fr 4rem; } .fel .pts { font-size: 2rem; } }
+.stamp { color: var(--dim); margin-top: .35rem; }

@@ -20,6 +20,7 @@ const lists = [['Poslednjih 5 kola', a.form.last5, 'last5'], ['Poslednjih 10 kol
   <header class="wrap vs-head">
     <h1><span class="gw">Kolo {a.round}</span> Koga uzeti u Evroligi?</h1>
     <p class="lead">Izmene se zaključavaju: <b>{formatDeadline(a.deadline)}</b>. {a.trades > 4 ? 'Za ovo kolo izmene su neograničene.' : `Dozvoljene su ${a.trades} izmene.`}</p>
+    <p class="stamp">Podaci osveženi: {formatDeadline(a.updated)}</p>
   </header>
 
   <section class="wrap alarm">

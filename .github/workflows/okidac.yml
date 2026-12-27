@@ -1,0 +1,31 @@
+name: Okidač
+
+# GitHub's own schedule proved unreliable here. This run waits half an hour in the environment
+# "pauza" (its wait timer uses no runner), starts the update and then starts itself again.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 5 * * *' # restarts the chain if it ever breaks
+
+permissions:
+  actions: write
+
+concurrency:
+  group: okidac
+  cancel-in-progress: false
+
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: pauza
+      deployment: false
+    steps:
+      - run: |
+          for w in update.yml okidac.yml; do
+            for i in 1 2 3 4 5; do gh workflow run "$w" --ref main && break; sleep 20; done
+          done
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

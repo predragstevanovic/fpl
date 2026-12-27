@@ -39,6 +39,9 @@ Za aplikacije: `/feed.xml` (RSS), `/latest.json` i `/alternative.json`.
 - Secret `GEMINI_API_KEY`
 - Variables `GIT_NAME` i `GIT_EMAIL`
 
+Osvežavanje pokreće `okidac.yml`: čeka 30 minuta u okruženju `pauza`, pokrene `update.yml` i sebe ponovo.
+Ako lanac stane, pokreni „Okidač“ ručno u kartici Actions.
+
 GitHub gasi zakazivanje posle 60 dana bez aktivnosti. Pred novu sezonu ga uključi u kartici Actions.
 
 ## Lokalno

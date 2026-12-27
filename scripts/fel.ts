@@ -161,7 +161,8 @@ if (!started) {
     sphere: article ? { url: article.url, picks: picks.map((p) => ({ name: p.name, pos: p.pos, card: card.get(p.id ?? -1) ?? null, text: sr(p.text) })) }
       : old?.sphere ?? null,
   };
-  if (!same(next, old)) save(file, { ...next, updated: new Date(now).toISOString() }, 1);
+  // Written at least daily, so the time on the page shows that the data was checked.
+  if (!same(next, old) || now - Date.parse(next.updated) > 12 * HOUR) save(file, { ...next, updated: new Date(now).toISOString() }, 1);
 }
 
 // The personal part: the user's team, the trades and the league.

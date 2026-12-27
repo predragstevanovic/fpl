@@ -15,6 +15,7 @@ const best = picks?.positions.flatMap((p) => p.challengers.filter((c) => c.beats
         <header class="wrap vs-head">
           <h1><span class="gw">GW{picks.gw}</span> Ko može da pobedi izbor eksperata?</h1>
           <p class="lead">Pet igrača po poziciji koje eksperti uglavnom nemaju, sa najboljom prognozom za sledeće kolo. Deadline: <b>{formatDeadline(picks.deadline)}</b>.</p>
+          <p class="stamp">Podaci osveženi: {formatDeadline(picks.createdAt)}</p>
           {best && <p class="best">Najjača alternativa: <b>{best.player.name}</b> sa {best.points.toFixed(1)} očekivanih poena</p>}
         </header>
         <Chips advice={picks.chips} />
