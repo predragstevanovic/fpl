@@ -25,6 +25,7 @@ const lists = [['Poslednjih 5 kola', a.form.last5, 'last5'], ['Poslednjih 10 kol
 
   <section class="wrap alarm">
     <h2 class="title">Povrede</h2>
+    {a.reportAt && <p class="stamp">Izveštaj BasketNews: {formatDeadline(a.reportAt)}. Oznake iz igre su novije.</p>}
     {injuries.length === 0 ? <p>Nema povređenih među važnijim igračima.</p> : (
       <>
         <ul>{injuries.slice(0, 9).map((i) => <Injury i={i} fresh={fresh(i.since)} />)}</ul>

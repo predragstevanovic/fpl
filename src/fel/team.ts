@@ -12,6 +12,12 @@ export function tradeLimit(team: { max_num_trades_per_matchday: number | null; t
   return { allowed, left: allowed >= 11 ? 11 : Math.max(0, allowed - team.trades) };
 }
 
+/** What a team costs at today's prices. */
+export function teamValue(team: { name: string; club: string; credits: number }[], market: { name: string; club: string; price: number }[]): number {
+  const now = (p: { name: string; club: string; credits: number }) => market.find((m) => m.name === p.name && m.club === p.club)?.price ?? p.credits;
+  return Math.round(team.reduce((s, p) => s + now(p), 0) * 10) / 10;
+}
+
 /** The best five, sixth man and captain. The bench counts half and the captain twice. */
 export function lineup(squad: Rated[]) {
   const sorted = [...squad].sort((a, b) => b.points - a.points);

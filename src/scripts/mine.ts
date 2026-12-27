@@ -1,32 +1,31 @@
 import type { AppPlan } from '../fel/plan.ts';
 import type { League, RivalPlayer } from '../fel/types.ts';
+import { el, fixed, gate, read } from './dom.ts';
 
-const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-const KEY = 'fel-key';
-const store = { get: () => { try { return localStorage.getItem(KEY); } catch { return null; } }, set: (v: string | null) => { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch { /* private window */ } } };
-
-/** Team names come from other people, so everything is added as text. */
-function el(tag: string, content: string | (Node | string)[] = '', cls = ''): HTMLElement {
-  const node = document.createElement(tag);
-  if (cls) node.className = cls;
-  node.append(...(typeof content === 'string' ? [content] : content));
-  return node;
+function shirt(p: Pick<RivalPlayer, 'jersey' | 'number' | 'color'>) {
+  const img = document.createElement('img');
+  Object.assign(img, { src: p.jersey, alt: '', width: 100, height: 162, loading: 'lazy', referrerPolicy: 'no-referrer' });
+  const box = el('span', p.number ? [img, el('i', p.number)] : [img], 'jersey');
+  box.style.color = p.color;
+  return box;
 }
-const fixed = (n: number) => n.toLocaleString('sr-Latn-RS', { minimumFractionDigits: 1, maximumFractionDigits: 2 });
-
-class WrongKey extends Error {}
-async function read(view: string, key: string) {
-  const r = await fetch(`/api/fel?view=${view}`, { headers: { authorization: `Bearer ${key}` } });
-  if (r.status === 401) throw new WrongKey();
-  if (!r.ok) throw new Error(String(r.status));
-  return r.json();
+type Shown = Omit<RivalPlayer, 'pos'> & { pos: string };
+function man(p: Shown) {
+  const [first, ...rest] = p.name.split(' ');
+  const role = p.captain ? 'Kapiten' : p.sixth ? 'Šesti igrač' : p.pos === 'HC' ? 'Trener' : '';
+  const item = el('li', [shirt(p), el('b', rest.join(' ') || first), el('span', `${fixed(p.points)} poena`), el('small', `${fixed(p.credits)} kr.`)], p.captain ? 'cap' : '');
+  if (role) item.prepend(el('em', role));
+  item.title = `${p.name}, ${p.club}`;
+  return item;
 }
-
-function roster(team: RivalPlayer[]) {
-  return el('ul', team.map((p) => el('li', [
-    el('span', [el('b', p.name), ` ${p.club}${p.captain ? ' · kapiten' : ''}${p.bench ? ' · klupa' : ''}${p.pos === 'HC' ? ' · trener' : ''}`]),
-    el('strong', fixed(p.points)),
-  ], p.bench ? 'off' : '')), 'roster');
+/** The starting five on the court, the others beside it. */
+function court(team: Shown[]) {
+  const five = team.filter((p) => !p.bench && !p.sixth && p.pos !== 'HC');
+  const line = (pos: string) => el('ul', five.filter((p) => p.pos === pos).map(man));
+  return el('div', [
+    el('div', [line('C'), line('F'), line('G')], 'floor'),
+    el('ul', [...team.filter((p) => p.sixth), ...team.filter((p) => p.bench), ...team.filter((p) => p.pos === 'HC')].map(man), 'subs'),
+  ], 'court');
 }
 
 function show(plan: AppPlan | null, lineup: any, league: League | null) {
@@ -41,35 +40,25 @@ function show(plan: AppPlan | null, lineup: any, league: League | null) {
       : el('p', 'Nema izmene koja bi donela poene.'));
     out.push(el('h2', 'Tim posle izmena', 'title'));
     out.push(el('p', `Kapiten: ${lineup.captain}. Očekivano ${fixed(lineup.total)} poena, a bez izmena ${fixed(lineup.before)}.`));
-    const five = [...lineup.starters, lineup.sixth, ...lineup.bench, lineup.coach];
-    out.push(roster(five.map((p: any) => ({ ...p, credits: 0, bench: lineup.bench.some((b: any) => b.name === p.name), captain: p.name === lineup.captain }))));
+    const as = (p: any, role: Partial<Shown> = {}): Shown => ({ ...p, bench: false, sixth: false, captain: p.name === lineup.captain, ...role });
+    out.push(court([...lineup.starters.map((p: any) => as(p)), as(lineup.sixth, { sixth: true }), ...lineup.bench.map((p: any) => as(p, { bench: true })), as(lineup.coach)]));
   }
   if (league) {
     const lead = league.teams[0]?.total ?? 0;
     out.push(el('h2', 'Liga', 'title'), el('p', `Klikni na ime da vidiš tim iz kola ${league.round}.`));
     out.push(el('div', league.teams.map((t) => el('details', [
-      el('summary', [el('span', `${t.position}.`), el('b', t.name), el('span', `${fixed(t.total)}${t.total < lead ? ` (−${fixed(lead - t.total)})` : ''}`)]),
-      t.team ? roster(t.team) : el('p', 'Tim nije vidljiv.'),
+      el('summary', [
+        el('span', `${t.position}.`),
+        el('div', [el('b', t.name), el('small', t.value === null ? 'Vrednost nije poznata' : `Vrednost tima: ${fixed(t.value)} kredita`)]),
+        el('div', [el('strong', fixed(t.total)), el('small', t.total < lead ? `−${fixed(lead - t.total)}` : 'prvo mesto')]),
+      ]),
+      t.team ? court(t.team) : el('p', 'Tim nije vidljiv.'),
     ], t.me ? 'me' : '')), 'league'));
   }
-  const again = el('button', 'Zaboravi ključ', 'forget');
-  again.addEventListener('click', () => { store.set(null); location.reload(); });
-  $('data').replaceChildren(...out, again);
-  $('data').hidden = false;
-  $('gate').hidden = true;
+  return out;
 }
 
-async function enter(key: string) {
-  $('wrong').textContent = '';
-  try {
-    const [plan, lineup, league] = await Promise.all([read('plan', key), read('lineup', key), read('league', key)]);
-    store.set(key);
-    show(plan, lineup, league);
-  } catch (e) {
-    if (e instanceof WrongKey) store.set(null);
-    $('wrong').textContent = e instanceof WrongKey ? 'Ključ nije ispravan. Proveri ga i pokušaj ponovo.' : 'Podaci se trenutno ne učitavaju. Pokušaj ponovo za minut.';
-  }
-}
-$('gate').addEventListener('submit', (e) => { e.preventDefault(); enter($<HTMLInputElement>('key').value.trim()); });
-const saved = store.get();
-if (saved) enter(saved);
+gate(async (key) => {
+  const [plan, lineup, league] = await Promise.all(['plan', 'lineup', 'league'].map((view) => read(`fel?view=${view}`, key)));
+  return show(plan, lineup, league);
+});

@@ -1,16 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Gate from '../../components/Gate.astro';
 ---
 <Base part="fel" title="Moj tim u Evroligi" description="Predlog izmena i timovi u ligi, samo uz ključ.">
   <main class="wrap mine">
     <h1>Moj tim u Evroligi</h1>
-    <form id="gate">
-      <label for="key">Ključ</label>
-      <p>Tvoj tim, izmene i timovi u ligi vide se samo uz ključ. Pamti se na ovom uređaju.</p>
-      <div><input id="key" type="password" autocomplete="current-password" required /><button>Otvori</button></div>
-      <p id="wrong" role="alert"></p>
-    </form>
-    <div id="data" hidden></div>
+    <Gate text="Tvoj tim, izmene i timovi u ligi vide se samo uz ključ." />
   </main>
   <script>import '../../scripts/mine.ts';</script>
 </Base>

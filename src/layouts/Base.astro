@@ -30,7 +30,7 @@ const fel = part === 'fel';
       <nav class="parts" aria-label="Takmičenje"><a href="/" aria-current={fel ? undefined : 'true'}>Premijer liga</a><a href="/evroliga/" aria-current={fel ? 'true' : undefined}>Evroliga</a></nav>
       {fel
         ? <nav><a href="/evroliga/">Kolo</a><a href="/evroliga/moj-tim/">Moj tim</a></nav>
-        : <nav><a href="/">Najnovije</a><a href="/alternative/">Alternative</a><a href="/arhiva/">Arhiva</a></nav>}
+        : <nav><a href="/">Najnovije</a><a href="/alternative/">Alternative</a><a href="/liga/">Lige</a><a href="/arhiva/">Arhiva</a></nav>}
     </header>
     <slot />
     <footer class="foot">

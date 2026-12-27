@@ -1,0 +1,6 @@
+---
+import type { Kit } from '../fel/plan.ts';
+type Props = Pick<Kit, 'number' | 'jersey' | 'color'>;
+const { number, jersey, color } = Astro.props;
+---
+<span class="jersey" style={`color:${color}`}><img src={jersey} alt="" width="100" height="162" loading="lazy" referrerpolicy="no-referrer" />{number && <i aria-hidden="true">{number}</i>}</span>

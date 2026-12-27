@@ -1,12 +1,13 @@
 ---
 import type { Card } from '../fel/plan.ts';
 import { percent } from '../fel/content.ts';
+import Jersey from './Jersey.astro';
 interface Props { c: Card; max: number; kind?: string }
 const { c, max, kind = 'alt' } = Astro.props;
 const n = (x: number | null) => (x === null ? '–' : x.toFixed(1));
 ---
 <li class={`pick ${kind}`} style={`--w:${Math.max(0, c.points) / max}`}>
-  <span class="pts">{c.points.toFixed(1)}</span>
+  <div class="kit"><Jersey {...c} /><span class="pts">{c.points.toFixed(1)}</span></div>
   <div>
     <p class="who"><b>{c.name}</b> <span>{c.club} · {c.price.toFixed(1)} kredita</span></p>
     <p class="fix"><span class={`f ${c.win >= 0.6 ? 'f1' : c.win < 0.4 ? 'f5' : ''}`}>{percent(c.win)} za pobedu</span><span class="f">{c.opponent} {c.home ? 'kod kuće' : 'u gostima'}</span>{c.sphere && <span class="f sph">Basketball Sphere</span>}{c.chance < 1 && <span class="f f4">Upitan</span>}</p>

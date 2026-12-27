@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import Gate from '../components/Gate.astro';
+---
+<Base title="Moje FPL lige: vrednost timova" description="Tabela, vrednost tima i sastav svakog učesnika, samo uz ključ.">
+  <main class="wrap mine pl">
+    <h1>Moje FPL lige</h1>
+    <Gate text="Tabele, vrednost timova i sastavi vide se samo uz ključ, isti kao za Evroligu." />
+    <div id="data" hidden></div>
+  </main>
+  <script>import '../scripts/liga.ts';</script>
+</Base>

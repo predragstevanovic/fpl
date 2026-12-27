@@ -1,13 +1,13 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { game, Hidden, page } from '../src/fel/api.ts';
-import { chance, parseReport } from '../src/fel/injuries.ts';
+import { chance, freshReport, parseReport, type Saved } from '../src/fel/injuries.ts';
 import { finder } from '../src/fel/names.ts';
 import { estimate, readOdds, type Game, type Outlook } from '../src/fel/odds.ts';
 import { makePlan, proven, type Card } from '../src/fel/plan.ts';
 import { form, project, type History } from '../src/fel/rate.ts';
 import { open, seal } from '../src/fel/seal.mjs';
 import { parsePicks } from '../src/fel/sphere.ts';
-import { tradeLimit, type Pos } from '../src/fel/team.ts';
+import { teamValue, tradeLimit, type Pos } from '../src/fel/team.ts';
 import { textId, translate } from '../src/fel/translate.ts';
 import type { FelArticle, League } from '../src/fel/types.ts';
 
@@ -65,11 +65,18 @@ const started = now >= first - 60_000;
 const season = `${new Date(first - 200 * 24 * HOUR).getUTCFullYear()}-${String(new Date(first - 200 * 24 * HOUR).getUTCFullYear() + 1).slice(2)}`;
 const pairs: [string, string][] = fixtures.map((m: any) => [m.home_team.abbreviation, m.away_team.abbreviation]);
 
+const kits = new Map<string, any>(config.teams.map((t: any) => [t.abbreviation, t]));
+const kit = (p: any) => {
+  const club = kits.get(p.team.abbreviation);
+  const coach = p.position.name === 'Head Coach';
+  return { number: coach ? '' : String(p.jersey ?? ''), jersey: (coach ? club?.coach_jersey_url : club?.player_jersey_url) ?? '', color: club?.number_color ?? '#ffffff' };
+};
+
 const listed = await api.pages(`players-lists/${list}/matchdays/${current.id}/players`, (d) => d);
 const players = listed.map((p: any) => ({
   id: p.id as number, name: fullName(p), pos: POS[p.position.name], club: p.team.abbreviation as string,
   price: p.quotation as number, day: p.round?.number ?? 1, popularity: Math.round((p.popularity ?? 0) * 100),
-  flagged: Boolean(p.is_injured) || p.probability_of_playing === 0,
+  ...kit(p), flagged: Boolean(p.is_injured) || p.probability_of_playing === 0,
 }));
 
 mkdirSync(`${DIR}/articles/${season}`, { recursive: true });
@@ -99,10 +106,19 @@ if (ODDS_API_KEY && !started && (!odds || now - Date.parse(odds.at) > (first - n
 }
 const outlook: Record<string, Outlook> = { ...estimate(history.games, round, pairs), ...odds?.outlook };
 
+// The personal part: the user's team, the trades and the league.
+interface Private { plan: ReturnType<typeof makePlan> | null; league: League | null; report?: Saved | null }
+const sealed = load<any>('private.json', null);
+const past: Private = (sealed && open(sealed, FEL_KEY)) ?? { plan: null, league: null };
+const mine: Private = { ...past };
+
 let cards: Card[] = [];
 if (!started) {
-  const report = await attempt('BasketNews', async () =>
+  const { report: saved, problem } = await freshReport(past.report ?? null, now, first - now < 6 * HOUR ? 0.9 : 1.9, async () =>
     parseReport(await page('https://basketnews.com/news-212393-euroleague-injury-report-updated.html')));
+  if (problem) problems.push(`BasketNews: ${problem}`);
+  mine.report = saved;
+  const report = saved?.rows;
   const article = await attempt('Basketball Sphere', async () =>
     parsePicks(await page('https://basketballsphere.com/en/euroleague-fantasy/feed/'), round));
   const find = finder(players);
@@ -120,7 +136,7 @@ if (!started) {
     return {
       ...p, ...f, chance: plays, points: project({ ...p, chance: plays }, history, round, look),
       opponent: (home ? match?.away_team : match?.home_team)?.abbreviation ?? '–', home, win: look?.win ?? 0, real: look?.real ?? false,
-      sphere: picks.some((x) => x.id === p.id),
+      sphere: article ? picks.some((x) => x.id === p.id) : old?.sphere?.picks.some((x) => x.card?.id === p.id) ?? false,
     };
   });
   const card = new Map(cards.map((c) => [c.id, c]));
@@ -135,7 +151,7 @@ if (!started) {
   const field = cards.filter((c) => c.pos !== 'HC' && proven(c));
   const regular = field.filter((c) => Object.keys(history.points[c.id] ?? {}).length >= round / 3);
   const next: FelArticle = {
-    season, round, deadline, updated: old?.updated ?? '', trades: trades.allowed,
+    season, round, deadline, updated: old?.updated ?? '', trades: trades.allowed, reportAt: saved?.at ?? null,
     injuries: hurt.map((c) => {
       const past = before?.injuries.find((i) => i.id === c.id);
       return {
@@ -165,32 +181,26 @@ if (!started) {
   if (!same(next, old) || now - Date.parse(next.updated) > 12 * HOUR) save(file, { ...next, updated: new Date(now).toISOString() }, 1);
 }
 
-// The personal part: the user's team, the trades and the league.
-interface Private { plan: ReturnType<typeof makePlan> | null; league: League | null }
-const sealed = load<any>('private.json', null);
-const past: Private = (sealed && open(sealed, FEL_KEY)) ?? { plan: null, league: null };
-const mine: Private = { ...past };
-
 await attempt('League', async () => {
   const seen = started ? round : finished;
   const standings: any[] = await api.one(`tournaments/${LEAGUE}/standings`);
   const teams: League['teams'] = [];
   for (const t of standings) {
     const kept = past.league?.round === seen && !started ? past.league.teams.find((x) => x.id === t.id)?.team : null;
-    let team = kept ?? null;
+    let team = kept?.[0]?.jersey ? kept : null;
     if (!team) {
       try {
         const own = t.id === me.id;
         const roster = await api.one(`fantasy-teams/${t.id}/matchdays/${matchdayId(seen)}/roster${own ? '' : '/preview'}`);
         team = [...roster.players].sort((a: any, b: any) => a.court_position - b.court_position).map((p: any) => ({
           name: fullName(p), pos: POS[p.position.name], club: p.team.abbreviation, credits: p.quotation, points: p.pts,
-          bench: p.court_position >= 7 && p.court_position <= 10, captain: p.is_captain,
+          bench: p.court_position >= 7 && p.court_position <= 10, sixth: p.court_position === 6, captain: p.is_captain, ...kit(p),
         }));
       } catch (e) {
         if (!(e instanceof Hidden)) throw e;
       }
     }
-    teams.push({ id: t.id, name: t.name, position: t.position, total: t.total_pts, last: t.matchday_pts, me: t.id === me.id, team });
+    teams.push({ id: t.id, name: t.name, position: t.position, total: t.total_pts, last: t.matchday_pts, me: t.id === me.id, value: team && teamValue(team, players), team });
   }
   mine.league = { round: seen, teams };
 });

@@ -1,7 +1,9 @@
 import { bestMoves, lineup, type Move, type Rated } from './team.ts';
 
+/** The club's jersey picture in the official game, and the number to put on it. */
+export interface Kit { number: string; jersey: string; color: string }
 /** Everything the site knows about one player or coach for the next round. */
-export interface Card extends Rated {
+export interface Card extends Rated, Kit {
   opponent: string; home: boolean;
   /** Chance that the club wins, and whether it comes from real odds. */
   win: number; real: boolean;
@@ -57,7 +59,10 @@ export function makePlan(o: {
     moves: moves.map((m) => ({ out: m.out.name, in: m.in.name, reason: reason(m, o.ahead) })),
   };
   const best = lineup(after);
-  const names = (list: Rated[]) => list.map((p) => ({ name: p.name, pos: p.pos, club: p.club, points: p.points }));
+  const names = (list: Rated[]) => list.map((p) => {
+    const { name, pos, club, price, points, number, jersey, color } = cards.get(p.id)!;
+    return { name, pos, club, credits: price, points, number, jersey, color };
+  });
   return {
     app,
     lineup: {

@@ -32,6 +32,12 @@ jobs:
         if: always()
         env:
           FPL_ENTRY_ID: ${{ secrets.FPL_ENTRY_ID }}
+      - run: node scripts/rivals.ts
+        if: always()
+        timeout-minutes: 5
+        env:
+          FPL_ENTRY_ID: ${{ secrets.FPL_ENTRY_ID }}
+          FEL_KEY: ${{ secrets.FEL_KEY }}
       - run: node scripts/fel.ts
         if: always()
         timeout-minutes: 8

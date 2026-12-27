@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { bestMoves, lineup, tradeLimit, type Rated } from '../src/fel/team.ts';
+import { bestMoves, lineup, teamValue, tradeLimit, type Rated } from '../src/fel/team.ts';
 
 let id = 0;
 const make = (pos: Rated['pos'], price: number, points: number, extra: Partial<Rated> = {}): Rated =>
@@ -62,4 +62,9 @@ test('the game decides how many trades a round has', () => {
   // the game sends null when trades are unlimited
   expect(tradeLimit({ max_num_trades_per_matchday: null, trades: 8 })).toEqual({ allowed: 11, left: 11 });
   expect(tradeLimit({ max_num_trades_per_matchday: 4, trades: 8 }).left).toBe(0);
+});
+
+test('a team is worth what its players cost now, or last cost if they left the list', () => {
+  const team = [{ name: 'A B', club: 'X', credits: 10 }, { name: 'C D', club: 'Y', credits: 7.3 }];
+  expect(teamValue(team, [{ name: 'A B', club: 'X', price: 10.4 }])).toBe(17.7);
 });

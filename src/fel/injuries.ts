@@ -28,3 +28,18 @@ export function chance(flagged: boolean, report: Pick<Report, 'status' | 'note'>
     default: return /coach'?s decision/i.test(report.note.replace(/’/g, "'")) ? 1 : 0.6;
   }
 }
+
+export interface Saved { at: string; rows: Report[] }
+
+/** Reads the report when it is `hours` old. A failed read is a problem only once the last good one is a day old. */
+export async function freshReport(last: Saved | null, now: number, hours: number, read: () => Promise<Report[]>): Promise<{ report: Saved | null; problem: string | null }> {
+  const age = last ? (now - Date.parse(last.at)) / 3_600_000 : Infinity;
+  if (age < hours) return { report: last, problem: null };
+  try {
+    return { report: { at: new Date(now).toISOString(), rows: await read() }, problem: null };
+  } catch (e) {
+    const { message } = e as Error;
+    console.warn(`Injury report: ${message}`);
+    return { report: last, problem: age > 24 ? message : null };
+  }
+}

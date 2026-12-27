@@ -1,0 +1,10 @@
+---
+const { text } = Astro.props;
+---
+<form id="gate">
+  <label for="key">Ključ</label>
+  <p>{text} Ključ se pamti na ovom uređaju.</p>
+  <div><input id="key" type="password" autocomplete="current-password" required /><button>Otvori</button></div>
+  <p id="wrong" role="alert"></p>
+</form>
+<div id="data" hidden></div>

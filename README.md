@@ -29,6 +29,9 @@ Bez ključa: `/evroliga.json`.
 Secrets: `FEL_TOKEN` (prijava u igru), `FEL_KEY`, `ODDS_API_KEY` (the-odds-api.com, besplatno). Ako `FEL_TOKEN` istekne,
 proces pada sa porukom da treba nova prijava.
 
+Stranica `/liga/` prikazuje privatne FPL lige do 50 učesnika sa vrednošću timova (`scripts/rivals.ts`), uz isti ključ `FEL_KEY`.
+Za aplikaciju: `/api/fpl` (lige i vrednosti) i `/api/fpl?team=ID` (sastav).
+
 Dependabot sam ažurira biblioteke: kad testovi prođu, spaja svoj PR i Vercel objavljuje sajt. Ako testovi
 padnu, PR ostaje otvoren.
 
