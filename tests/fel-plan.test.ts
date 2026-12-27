@@ -4,7 +4,7 @@ import { makePlan, type Card } from '../src/fel/plan.ts';
 let id = 0;
 const card = (pos: Card['pos'], price: number, points: number, extra: Partial<Card> = {}): Card => ({
   id: ++id, name: `P${id}`, pos, club: `T${id}`, price, points, day: 1, opponent: 'BAR', home: true, win: 0.7, real: true,
-  season: 10, last10: 11, last5: 12, chance: 1, popularity: 5, sphere: false, ...extra,
+  games: 10, season: 10, last10: 11, last5: 12, chance: 1, popularity: 5, sphere: false, ...extra,
 });
 const squad = () => [...[10, 9, 8, 7].map((p) => card('G', 10, p)), ...[12, 11, 6].map((p) => card('F', 10, p)),
   card('F', 10, 0, { chance: 0 }), card('C', 10, 13), card('C', 10, 4), card('HC', 8, 6)];
@@ -35,4 +35,18 @@ test('an estimate is never called odds', () => {
   const star = card('F', 11, 15, { real: false });
   const { reason } = makePlan({ ...at, squad: mine, bench: [], market: [...mine, star], ahead: [] }).app.moves[0];
   expect(reason).not.toMatch(/kvot/);
+});
+
+test('one great game is not form: nobody with fewer than three games is suggested', () => {
+  const mine = squad();
+  const lucky = card('F', 9, 30, { games: 1 });
+  expect(makePlan({ ...at, squad: mine, bench: [], market: [...mine, lucky], ahead: [] }).app.moves).toEqual([]);
+});
+
+test('says when a good player is sold only for the money', () => {
+  const mine = squad();
+  mine[7] = card('F', 10, 5);
+  const [star, cheap] = [card('G', 16, 30), card('F', 5, 10)];
+  const moves = makePlan({ ...at, squad: mine, bench: [], market: [...mine, star, cheap], ahead: [] }).app.moves;
+  expect(moves.find((m) => m.in === cheap.name)!.reason).toMatch(/oslobađa \d+\.\d kredita/);
 });

@@ -3,7 +3,7 @@ import { game, Hidden, page } from '../src/fel/api.ts';
 import { chance, parseReport } from '../src/fel/injuries.ts';
 import { finder } from '../src/fel/names.ts';
 import { estimate, readOdds, type Game, type Outlook } from '../src/fel/odds.ts';
-import { makePlan, type Card } from '../src/fel/plan.ts';
+import { makePlan, proven, type Card } from '../src/fel/plan.ts';
 import { form, project, type History } from '../src/fel/rate.ts';
 import { open, seal } from '../src/fel/seal.mjs';
 import { parsePicks } from '../src/fel/sphere.ts';
@@ -116,7 +116,7 @@ if (!started) {
     const look = match ? outlook[p.club] : null;
     // When the report cannot be read, the last known chance is better than none.
     const plays = report ? chance(flagged, notes.get(p.id) ?? null) : flagged ? 0 : before?.injuries.find((i) => i.id === p.id)?.chance ?? 1;
-    const { games, ...f } = form(history.points[p.id] ?? {}, round - 1);
+    const f = form(history.points[p.id] ?? {}, round - 1);
     return {
       ...p, ...f, chance: plays, points: project({ ...p, chance: plays }, history, round, look),
       opponent: (home ? match?.away_team : match?.home_team)?.abbreviation ?? '–', home, win: look?.win ?? 0, real: look?.real ?? false,
@@ -132,7 +132,7 @@ if (!started) {
   const sr = (text: string | undefined) => (text ? words[textId(text)] ?? null : null);
 
   const top = (a: Card[], n: number, by: (c: Card) => number) => [...a].sort((x, y) => by(y) - by(x)).slice(0, n);
-  const field = cards.filter((c) => c.pos !== 'HC');
+  const field = cards.filter((c) => c.pos !== 'HC' && proven(c));
   const regular = field.filter((c) => Object.keys(history.points[c.id] ?? {}).length >= round / 3);
   const next: FelArticle = {
     season, round, deadline, updated: old?.updated ?? '', trades: trades.allowed,

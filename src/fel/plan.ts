@@ -5,7 +5,7 @@ export interface Card extends Rated {
   opponent: string; home: boolean;
   /** Chance that the club wins, and whether it comes from real odds. */
   win: number; real: boolean;
-  season: number | null; last10: number | null; last5: number | null;
+  games: number; season: number | null; last10: number | null; last5: number | null;
   chance: number; popularity: number; sphere: boolean;
 }
 /** The shape the mobile app reads. */
@@ -15,6 +15,8 @@ export interface AppPlan {
   moves: { out: string; in: string; reason: string }[];
 }
 
+/** The forecast was only checked on players with at least three games. */
+export const proven = (c: Card) => c.pos === 'HC' || c.games >= 3;
 const SPHERE = 1; // points a Basketball Sphere pick is worth when choosing trades
 const RARE = 0.5; // points for a player nobody ahead of you has
 const round1 = (n: number) => Math.round(n * 10) / 10 + 0;
@@ -24,6 +26,7 @@ const odds = (c: Card) => `${c.real ? 'kvote' : 'procena'}: ${c.club} ${Math.rou
 function reason({ out, in: into }: { out: Card; in: Card }, ahead: number[][]): string {
   const why = out.chance === 0 ? 'ne igra (povreda)'
     : out.chance < 1 ? 'upitan zbog povrede'
+    : out.price - into.price >= 3 && out.points > into.points ? 'prodaja plaća jače pojačanje'
     : out.pos === 'HC' || out.win < 0.45 ? odds(out)
     : `forma ${(out.last5 ?? out.season ?? 0).toFixed(1)} u 5 kola`;
   const plus = [odds(into)];
@@ -43,7 +46,7 @@ export function makePlan(o: {
   });
   const money = round1(o.credits - o.squad.reduce((s, c) => s + c.price, 0));
   const cards = new Map([...o.market, ...o.squad].map((c) => [c.id, c]));
-  const moves = bestMoves(o.squad.map(bonus), o.market.map(bonus), money, o.limit)
+  const moves = bestMoves(o.squad.map(bonus), o.market.filter(proven).map(bonus), money, o.limit)
     .map((m: Move) => ({ out: cards.get(m.out.id)!, in: cards.get(m.in.id)! }));
   const after = o.squad.map((c) => moves.find((m) => m.out === c)?.in ?? c);
   const app: AppPlan = {
