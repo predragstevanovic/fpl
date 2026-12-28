@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T02:04:47.762Z",
+ "updated": "2026-12-28T04:06:07.095Z",
  "trades": 4,
  "reportAt": "2026-12-28T02:04:47.762Z",
  "injuries": [
@@ -294,7 +294,7 @@
    "start": "2026-12-29T17:45:00.000Z",
    "real": true,
    "homeWin": 0.53,
-   "homePrice": 1.76,
+   "homePrice": 1.78,
    "awayPrice": 2.02,
    "homePoints": 83.5,
    "awayPoints": 82
@@ -316,8 +316,8 @@
    "start": "2026-12-29T19:30:00.000Z",
    "real": true,
    "homeWin": 0.33,
-   "homePrice": 2.85,
-   "awayPrice": 1.41,
+   "homePrice": 2.88,
+   "awayPrice": 1.42,
    "homePoints": 90,
    "awayPoints": 95.5
   },
@@ -327,7 +327,7 @@
    "start": "2026-12-29T19:45:00.000Z",
    "real": true,
    "homeWin": 0.55,
-   "homePrice": 1.7,
+   "homePrice": 1.72,
    "awayPrice": 2.08,
    "homePoints": 83.5,
    "awayPoints": 81
@@ -338,7 +338,7 @@
    "start": "2026-12-29T20:00:00.000Z",
    "real": true,
    "homeWin": 0.67,
-   "homePrice": 1.41,
+   "homePrice": 1.42,
    "awayPrice": 2.85,
    "homePoints": 92.5,
    "awayPoints": 87
@@ -349,7 +349,7 @@
    "start": "2026-12-30T17:30:00.000Z",
    "real": true,
    "homeWin": 0.6,
-   "homePrice": 1.56,
+   "homePrice": 1.57,
    "awayPrice": 2.37,
    "homePoints": 87.5,
    "awayPoints": 84
@@ -393,7 +393,7 @@
    "start": "2026-12-30T19:45:00.000Z",
    "real": true,
    "homeWin": 0.54,
-   "homePrice": 1.74,
+   "homePrice": 1.75,
    "awayPrice": 2.05,
    "homePoints": 88.5,
    "awayPoints": 87
