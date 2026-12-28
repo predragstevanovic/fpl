@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T09:38:38.540Z",
+ "updated": "2026-12-28T11:08:56.064Z",
  "trades": 4,
- "reportAt": "2026-12-28T09:08:11.063Z",
+ "reportAt": "2026-12-28T11:08:56.064Z",
  "injuries": [
   {
    "id": 3984,
@@ -203,7 +203,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Nije igrao od 17. do 19. kola zbog nepoznate povrede, a propustio je i domaću ligu.",
+   "note": "Proпустио је kola од 17. do 19. zbog neotkrivene povrede, ali se ove nedelje očekuje njegov povratak treninzima.",
    "since": null
   },
   {
