@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T13:10:37.769Z",
+ "updated": "2026-12-28T13:40:26.343Z",
  "trades": 4,
- "reportAt": "2026-12-28T11:08:56.064Z",
+ "reportAt": "2026-12-28T13:40:26.343Z",
  "injuries": [
   {
    "id": 3984,
@@ -51,10 +51,10 @@
    "name": "Vanja Marinkovic",
    "club": "PAR",
    "pos": "G",
-   "chance": 0.6,
+   "chance": 0,
    "popularity": 6,
    "note": "Propustio je 19. kolo zbog bolova u kolenu, kao i utakmicu u domaćoj ligi.",
-   "since": null
+   "since": "2026-12-28T13:40:26.343Z"
   },
   {
    "id": 3930,
