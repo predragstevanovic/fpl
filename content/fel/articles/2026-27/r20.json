@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T12:09:39.545Z",
+ "updated": "2026-12-28T13:10:37.769Z",
  "trades": 4,
  "reportAt": "2026-12-28T11:08:56.064Z",
  "injuries": [
@@ -167,16 +167,6 @@
    "since": null
   },
   {
-   "id": 3881,
-   "name": "Leandro Bolmaro",
-   "club": "MIL",
-   "pos": "G",
-   "chance": 0,
-   "popularity": 2,
-   "note": "Iznet je sa terena posle strašnog pada u 19. kolu i propustio je domaći meč.",
-   "since": null
-  },
-  {
    "id": 3917,
    "name": "Kamar Baldwin",
    "club": "MTA",
@@ -254,6 +244,16 @@
    "chance": 0.6,
    "popularity": 1,
    "note": "Propustio je 17. do 19. kolo iz nepoznatih razloga, ali je igrao u domaćoj ligi.",
+   "since": null
+  },
+  {
+   "id": 3881,
+   "name": "Leandro Bolmaro",
+   "club": "MIL",
+   "pos": "G",
+   "chance": 0,
+   "popularity": 1,
+   "note": "Iznet je sa terena posle strašnog pada u 19. kolu i propustio je domaći meč.",
    "since": null
   },
   {
@@ -906,7 +906,7 @@
      "club": "VBC",
      "price": 12.7,
      "day": 1,
-     "popularity": 4,
+     "popularity": 5,
      "number": "1",
      "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/VBC.png?v=5",
      "color": "#14181B",
