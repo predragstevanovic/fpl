@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T11:08:56.064Z",
+ "updated": "2026-12-28T11:39:25.550Z",
  "trades": 4,
  "reportAt": "2026-12-28T11:08:56.064Z",
  "injuries": [
@@ -471,7 +471,7 @@
    "home": false,
    "win": 0.8,
    "real": true,
-   "sphere": false
+   "sphere": true
   },
   {
    "id": 3872,
@@ -540,7 +540,7 @@
    "home": true,
    "win": 0.67,
    "real": true,
-   "sphere": false
+   "sphere": true
   },
   {
    "id": 4255,
@@ -614,7 +614,7 @@
      "home": true,
      "win": 0.55,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 3850,
@@ -660,7 +660,7 @@
      "home": true,
      "win": 0.67,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 3795,
@@ -729,7 +729,7 @@
      "home": false,
      "win": 0.8,
      "real": true,
-     "sphere": false
+     "sphere": true
     }
    ],
    "cheap": [
@@ -851,7 +851,7 @@
      "home": false,
      "win": 0.8,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 11487,
@@ -874,7 +874,7 @@
      "home": true,
      "win": 0.6,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 3770,
@@ -897,7 +897,7 @@
      "home": false,
      "win": 0.46,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 7218,
@@ -929,7 +929,7 @@
      "club": "FBT",
      "price": 13.8,
      "day": 1,
-     "popularity": 9,
+     "popularity": 8,
      "number": "31",
      "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/FBT.png?v=5",
      "color": "#08243A",
@@ -1088,7 +1088,7 @@
      "home": false,
      "win": 0.47,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 7424,
@@ -1134,7 +1134,7 @@
      "home": true,
      "win": 0.67,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 4233,
@@ -1228,7 +1228,7 @@
      "home": true,
      "win": 0.33,
      "real": true,
-     "sphere": false
+     "sphere": true
     },
     {
      "id": 4009,
@@ -1325,7 +1325,7 @@
     "home": false,
     "win": 0.47,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 4247,
@@ -1371,7 +1371,7 @@
     "home": true,
     "win": 0.55,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3850,
@@ -1463,7 +1463,7 @@
     "home": true,
     "win": 0.67,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3857,
@@ -1486,7 +1486,7 @@
     "home": true,
     "win": 0.67,
     "real": true,
-    "sphere": false
+    "sphere": true
    }
   ],
   "last10": [
@@ -1511,7 +1511,7 @@
     "home": false,
     "win": 0.47,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3766,
@@ -1534,7 +1534,7 @@
     "home": false,
     "win": 0.8,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3850,
@@ -1580,7 +1580,7 @@
     "home": true,
     "win": 0.55,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 7424,
@@ -1649,7 +1649,7 @@
     "home": true,
     "win": 0.67,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 11549,
@@ -1697,7 +1697,7 @@
     "home": false,
     "win": 0.8,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3850,
@@ -1766,7 +1766,7 @@
     "home": true,
     "win": 0.67,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3843,
@@ -1789,7 +1789,7 @@
     "home": false,
     "win": 0.47,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3791,
@@ -1812,7 +1812,7 @@
     "home": true,
     "win": 0.55,
     "real": true,
-    "sphere": false
+    "sphere": true
    },
    {
     "id": 3795,
@@ -1862,5 +1862,547 @@
    }
   ]
  },
- "sphere": null
+ "sphere": {
+  "url": "https://basketballsphere.com/en/euroleague-fantasy-26-27-round-20-best-picks/",
+  "picks": [
+   {
+    "name": "Elijah Bryant",
+    "pos": "G",
+    "card": {
+     "id": 3903,
+     "name": "Elijah Bryant",
+     "pos": "G",
+     "club": "HTA",
+     "price": 17.6,
+     "day": 1,
+     "popularity": 7,
+     "number": "3",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/HTA.png?v=6",
+     "color": "#FFFFFF",
+     "season": 21.1,
+     "last10": 19.9,
+     "last5": 21.5,
+     "games": 19,
+     "chance": 1,
+     "points": 20.2,
+     "opponent": "MTA",
+     "home": true,
+     "win": 0.67,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Elijah Bryant prosečno igra oko 30 minuta po utakmici, pa se očekuje da zadrži veliku minutažu u izraelskom derbiju."
+   },
+   {
+    "name": "Carlik Jones",
+    "pos": "G",
+    "card": {
+     "id": 3791,
+     "name": "Carlik Jones",
+     "pos": "G",
+     "club": "PAR",
+     "price": 17,
+     "day": 1,
+     "popularity": 26,
+     "number": "1",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/PAR.png?v=5",
+     "color": "#FFFFFF",
+     "season": 20.5,
+     "last10": 23.6,
+     "last5": 26.2,
+     "games": 19,
+     "chance": 1,
+     "points": 23,
+     "opponent": "ZAL",
+     "home": true,
+     "win": 0.55,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Carlik Jones je zabeležio preko 15 fantazi poena na poslednjih devet utakmica, pa se očekuje njegova dominacija protiv kluba Zalgiris."
+   },
+   {
+    "name": "Evan Fournier",
+    "pos": "G",
+    "card": {
+     "id": 4360,
+     "name": "Evan Fournier",
+     "pos": "G",
+     "club": "OLY",
+     "price": 11.6,
+     "day": 2,
+     "popularity": 19,
+     "number": "94",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/OLY.png?v=5",
+     "color": "#FFFFFF",
+     "season": 14.3,
+     "last10": 17.9,
+     "last5": 17.7,
+     "games": 16,
+     "chance": 1,
+     "points": 16.1,
+     "opponent": "ASV",
+     "home": false,
+     "win": 0.8,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Nakon lošeg izdanja protiv tima Bayern, Evan Fournier ima priliku za oporavak protiv ekipe ASVEL koja ima slabu odbranu."
+   },
+   {
+    "name": "Tyson Carter",
+    "pos": "G",
+    "card": {
+     "id": 7217,
+     "name": "Tyson Carter",
+     "pos": "G",
+     "club": "CZV",
+     "price": 9.3,
+     "day": 2,
+     "popularity": 13,
+     "number": "11",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/CZV.png?v=5",
+     "color": "#997838",
+     "season": 11.6,
+     "last10": 13.5,
+     "last5": 13.6,
+     "games": 19,
+     "chance": 1,
+     "points": 11.7,
+     "opponent": "PBB",
+     "home": false,
+     "win": 0.46,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Tyson Carter je podbacio u prošlom kolu, ali se protiv ekipe Paris očekuje brza utakmica i njegova znatno bolja fantazi partija."
+   },
+   {
+    "name": "Devon Hall",
+    "pos": "G",
+    "card": {
+     "id": 3925,
+     "name": "Devon Hall",
+     "pos": "G",
+     "club": "MIL",
+     "price": 9.3,
+     "day": 2,
+     "popularity": 2,
+     "number": "22",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/MIL.png?v=5",
+     "color": "#F0F0F0",
+     "season": 11.1,
+     "last10": 11.1,
+     "last5": 13.2,
+     "games": 19,
+     "chance": 1,
+     "points": 11.7,
+     "opponent": "VIR",
+     "home": false,
+     "win": 0.47,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Zbog povreda igrača u ekipi Milano, Devon Hall bi mogao iskoristiti veću minutažu i ostvariti dobar učinak protiv tima Virtus."
+   },
+   {
+    "name": "PJ Dozier",
+    "pos": "G",
+    "card": null,
+    "text": "Povreda igrača Collin Malcolm i odlazak košarkaša Jordan Loyd doneli su veću minutažu za PJ Dozier u poslednjim utakmicama."
+   },
+   {
+    "name": "Sasha Vezenkov",
+    "pos": "F",
+    "card": {
+     "id": 3766,
+     "name": "Sasha Vezenkov",
+     "pos": "F",
+     "club": "OLY",
+     "price": 19.8,
+     "day": 2,
+     "popularity": 37,
+     "number": "14",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/OLY.png?v=5",
+     "color": "#FFFFFF",
+     "season": 24.8,
+     "last10": 25.5,
+     "last5": 20.2,
+     "games": 17,
+     "chance": 1,
+     "points": 22.9,
+     "opponent": "ASV",
+     "home": false,
+     "win": 0.8,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Sasha Vezenkov je zabeležio 23 fantazi poena protiv tima Bayern, pa je odličan izbor za meč protiv ekipe ASVEL."
+   },
+   {
+    "name": "Chima Moneke",
+    "pos": "F",
+    "card": {
+     "id": 3770,
+     "name": "Chima Moneke",
+     "pos": "F",
+     "club": "CZV",
+     "price": 15.1,
+     "day": 2,
+     "popularity": 8,
+     "number": "95",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/CZV.png?v=5",
+     "color": "#997838",
+     "season": 15.9,
+     "last10": 16.2,
+     "last5": 20.6,
+     "games": 17,
+     "chance": 1,
+     "points": 15.9,
+     "opponent": "PBB",
+     "home": false,
+     "win": 0.46,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Chima Moneke pruža sjajne partije u timu Crvena Zvezda, a predstojeći mečevi protiv ekipa Paris i ASVEL savršeno odgovaraju njegovom stilu."
+   },
+   {
+    "name": "Dario Saric",
+    "pos": "F",
+    "card": {
+     "id": 11487,
+     "name": "Dario Saric",
+     "pos": "F",
+     "club": "EFS",
+     "price": 14.7,
+     "day": 2,
+     "popularity": 7,
+     "number": "5",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/EFS.png?v=5",
+     "color": "#FFFFFF",
+     "season": 15.9,
+     "last10": 16.3,
+     "last5": 16.7,
+     "games": 19,
+     "chance": 1,
+     "points": 16.3,
+     "opponent": "BAR",
+     "home": true,
+     "win": 0.6,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Zbog skraćene rotacije u ekipi Anadolu Efes, Dario Saric provodi dosta minuta na terenu i predstavlja dobru opciju protiv tima Barcelona."
+   },
+   {
+    "name": "Eugene Omoruyi",
+    "pos": "F",
+    "card": {
+     "id": 8808,
+     "name": "Eugene Omoruyi",
+     "pos": "F",
+     "club": "BJK",
+     "price": 8.9,
+     "day": 2,
+     "popularity": 1,
+     "number": "20",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/BJK.png?v=5",
+     "color": "#040503",
+     "season": 8.5,
+     "last10": 9.3,
+     "last5": 4.6,
+     "games": 18,
+     "chance": 1,
+     "points": 7.7,
+     "opponent": "BAY",
+     "home": false,
+     "win": 0.33,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Eugene Omoruyi ima povoljan raspored u ekipi Besiktas protiv timova Bayern i Barcelona, pa može biti zanimljiv diferencijalni fantazi izbor."
+   },
+   {
+    "name": "Reggie Perry",
+    "pos": "F",
+    "card": {
+     "id": 11583,
+     "name": "Reggie Perry",
+     "pos": "F",
+     "club": "BJK",
+     "price": 7.5,
+     "day": 2,
+     "popularity": 3,
+     "number": "3",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/BJK.png?v=5",
+     "color": "#040503",
+     "season": 8,
+     "last10": 8,
+     "last5": 8,
+     "games": 1,
+     "chance": 1,
+     "points": 7.6,
+     "opponent": "BAY",
+     "home": false,
+     "win": 0.33,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Novi igrač ekipe Besiktas, Reggie Perry, može iskoristiti slabu odbranu tima Bayern na poziciji centra i doneti dobru vrednost."
+   },
+   {
+    "name": "Awudu Abass",
+    "pos": "F",
+    "card": {
+     "id": 7230,
+     "name": "Awudu Abass",
+     "pos": "F",
+     "club": "VIR",
+     "price": 5,
+     "day": 2,
+     "popularity": 8,
+     "number": "50",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/VIR.png?v=5",
+     "color": "#FFFFFF",
+     "season": 7.9,
+     "last10": 7.9,
+     "last5": 8.8,
+     "games": 6,
+     "chance": 1,
+     "points": 7.4,
+     "opponent": "MIL",
+     "home": true,
+     "win": 0.53,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Nakon dolaska u klub Virtus, Awudu Abass igra preko 16 minuta i predstavlja dobru opciju zbog povoljnog rasporeda utakmica."
+   },
+   {
+    "name": "Moses Wright",
+    "pos": "C",
+    "card": {
+     "id": 3843,
+     "name": "Moses Wright",
+     "pos": "C",
+     "club": "MIL",
+     "price": 17.7,
+     "day": 2,
+     "popularity": 29,
+     "number": "5",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/MIL.png?v=5",
+     "color": "#F0F0F0",
+     "season": 20.9,
+     "last10": 25.6,
+     "last5": 30.8,
+     "games": 19,
+     "chance": 1,
+     "points": 24.4,
+     "opponent": "VIR",
+     "home": false,
+     "win": 0.47,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Moses Wright pruža sjajne partije za Milano i prosečno beleži 30,8 fantazi poena na poslednjih pet mečeva."
+   },
+   {
+    "name": "Dan Oturu",
+    "pos": "C",
+    "card": {
+     "id": 3857,
+     "name": "Dan Oturu",
+     "pos": "C",
+     "club": "HTA",
+     "price": 14.4,
+     "day": 1,
+     "popularity": 5,
+     "number": "25",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/HTA.png?v=6",
+     "color": "#FFFFFF",
+     "season": 15.8,
+     "last10": 17.3,
+     "last5": 20.9,
+     "games": 19,
+     "chance": 1,
+     "points": 17.3,
+     "opponent": "MTA",
+     "home": true,
+     "win": 0.67,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Dan Oturu je zabeležio dabl-dabl protiv tima Partizan i očekuje se nastavak njegove sjajne forme protiv kluba Maccabi Tel Aviv."
+   },
+   {
+    "name": "Bruno Fernando",
+    "pos": "C",
+    "card": {
+     "id": 4808,
+     "name": "Bruno Fernando",
+     "pos": "C",
+     "club": "EFS",
+     "price": 11.3,
+     "day": 2,
+     "popularity": 4,
+     "number": "20",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/EFS.png?v=5",
+     "color": "#FFFFFF",
+     "season": 12.9,
+     "last10": 17.7,
+     "last5": 14.9,
+     "games": 16,
+     "chance": 1,
+     "points": 14.3,
+     "opponent": "BAR",
+     "home": true,
+     "win": 0.6,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Bruno Fernando igra odlično, a zbog povrede centra Josh Nebo ima priliku da pruži sjajnu partiju protiv tima Barcelona."
+   },
+   {
+    "name": "Kenan Kamenjas",
+    "pos": "C",
+    "card": {
+     "id": 4094,
+     "name": "Kenan Kamenjas",
+     "pos": "C",
+     "club": "KBA",
+     "price": 7.3,
+     "day": 1,
+     "popularity": 11,
+     "number": "34",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/KBA.png?v=5",
+     "color": "#FFFFFF",
+     "season": 13.7,
+     "last10": 13.7,
+     "last5": 12,
+     "games": 8,
+     "chance": 1,
+     "points": 13.6,
+     "opponent": "VBC",
+     "home": true,
+     "win": 0.33,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Kenan Kamenjas iz tima Baskonia ostaje privlačna fantazi opcija za naredne utakmice protiv ekipa Valencia i Virtus."
+   },
+   {
+    "name": "Tai Odiase",
+    "pos": "C",
+    "card": {
+     "id": 4073,
+     "name": "Tai Odiase",
+     "pos": "C",
+     "club": "HTA",
+     "price": 6.6,
+     "day": 1,
+     "popularity": 2,
+     "number": "21",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/HTA.png?v=6",
+     "color": "#FFFFFF",
+     "season": 7.2,
+     "last10": 7.4,
+     "last5": 5.1,
+     "games": 18,
+     "chance": 1,
+     "points": 6.9,
+     "opponent": "MTA",
+     "home": true,
+     "win": 0.67,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Tai Odiase bi mogao iskoristiti slabu odbranu tima Maccabi Tel Aviv na poziciji centra i ostvariti dobar fantazi učinak."
+   },
+   {
+    "name": "Armando Bacot",
+    "pos": "C",
+    "card": {
+     "id": 7867,
+     "name": "Armando Bacot",
+     "pos": "C",
+     "club": "MTA",
+     "price": 4.9,
+     "day": 1,
+     "popularity": 1,
+     "number": "5",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/MTA.png?v=5",
+     "color": "#313799",
+     "season": 3.9,
+     "last10": 2.5,
+     "last5": 1.3,
+     "games": 16,
+     "chance": 1,
+     "points": 3.5,
+     "opponent": "HTA",
+     "home": false,
+     "win": 0.33,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Ako Roman Sorkin i Daniel Theis ponovo budu odsutni, Armando Bacot iz ekipe Maccabi Tel Aviv biće odličan diferencijalni izbor."
+   },
+   {
+    "name": "Georgios Bartzokas",
+    "pos": "HC",
+    "card": {
+     "id": 3885,
+     "name": "Georgios Bartzokas",
+     "pos": "HC",
+     "club": "OLY",
+     "price": 10.8,
+     "day": 2,
+     "popularity": 8,
+     "number": "",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/coaches/euroleague/OLY.png",
+     "color": "#FFFFFF",
+     "season": 11.6,
+     "last10": 13.5,
+     "last5": 12,
+     "games": 19,
+     "chance": 1,
+     "points": 12.9,
+     "opponent": "ASV",
+     "home": false,
+     "win": 0.8,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Georgios Bartzokas je najsigurnija trenerska opcija za ovo kolo pošto njegov Olympiacos igra protiv ekipe ASVEL koja ima deset uzastopnih poraza."
+   },
+   {
+    "name": "Sergio Scariolo",
+    "pos": "HC",
+    "card": {
+     "id": 4172,
+     "name": "Sergio Scariolo",
+     "pos": "HC",
+     "club": "HTA",
+     "price": 6.6,
+     "day": 1,
+     "popularity": 9,
+     "number": "",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/coaches/euroleague/HTA.png",
+     "color": "#FFFFFF",
+     "season": 3.4,
+     "last10": 0.5,
+     "last5": 6,
+     "games": 19,
+     "chance": 1,
+     "points": 8.5,
+     "opponent": "MTA",
+     "home": true,
+     "win": 0.67,
+     "real": true,
+     "sphere": true
+    },
+    "text": "Novi trener ekipe Hapoel Tel Aviv, Sergio Scariolo, ima priliku da nastavi pobednički niz u efikasnom derbiju protiv tima Maccabi Tel Aviv."
+   }
+  ]
+ }
 }
