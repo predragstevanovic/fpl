@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T09:08:11.063Z",
+ "updated": "2026-12-28T09:38:38.540Z",
  "trades": 4,
  "reportAt": "2026-12-28T09:08:11.063Z",
  "injuries": [
@@ -167,16 +167,6 @@
    "since": null
   },
   {
-   "id": 3772,
-   "name": "Facundo Campazzo",
-   "club": "RMB",
-   "pos": "G",
-   "chance": 0,
-   "popularity": 2,
-   "note": "Zadobio je prelom rebara i nije objavljen tačan datum njegovog povratka na teren.",
-   "since": null
-  },
-  {
    "id": 3881,
    "name": "Leandro Bolmaro",
    "club": "MIL",
@@ -234,6 +224,16 @@
    "chance": 0,
    "popularity": 1,
    "note": "Zadobio je delimičnu avulziju patelarne tetive desnog kolena i pauziraće tri do četiri meseca.",
+   "since": null
+  },
+  {
+   "id": 3772,
+   "name": "Facundo Campazzo",
+   "club": "RMB",
+   "pos": "G",
+   "chance": 0,
+   "popularity": 1,
+   "note": "Zadobio je prelom rebara i nije objavljen tačan datum njegovog povratka na teren.",
    "since": null
   },
   {
