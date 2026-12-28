@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T08:37:44.946Z",
+ "updated": "2026-12-28T09:08:11.063Z",
  "trades": 4,
- "reportAt": "2026-12-28T07:07:07.899Z",
+ "reportAt": "2026-12-28T09:08:11.063Z",
  "injuries": [
   {
    "id": 3984,
@@ -15,6 +15,16 @@
    "popularity": 12,
    "note": "Igrač nije nastupio u 19. kolu zbog oporavka, a propustio je i meč u domaćoj ligi.",
    "since": null
+  },
+  {
+   "id": 3834,
+   "name": "Nadir Hifi",
+   "club": "PBB",
+   "pos": "G",
+   "chance": 0.6,
+   "popularity": 9,
+   "note": "Igrač je odmarao protiv ekipe Saint-Quentin 26. decembra.",
+   "since": "2026-12-28T09:08:11.063Z"
   },
   {
    "id": 3867,
@@ -51,10 +61,10 @@
    "name": "Yam Madar",
    "club": "MTA",
    "pos": "G",
-   "chance": 0.6,
+   "chance": 0.25,
    "popularity": 5,
-   "note": "Doživeo je povredu skočnog zgloba u domaćoj ligi i propustio je 19. kolo.",
-   "since": null
+   "note": "Doživeo je povredu skočnog zgloba u domaćem prvenstvu i propustio je 19. kolo.",
+   "since": "2026-12-28T09:08:11.063Z"
   },
   {
    "id": 3836,
@@ -65,6 +75,16 @@
    "popularity": 4,
    "note": "Igrač je odigrao skoro tri minuta u 19. kolu nakon pauze zbog zadnje lože.",
    "since": null
+  },
+  {
+   "id": 3947,
+   "name": "Bryant Dunston",
+   "club": "OLY",
+   "pos": "C",
+   "chance": 0.6,
+   "popularity": 4,
+   "note": "Propustio je utakmicu domaćeg prvenstva 27. decembra.",
+   "since": "2026-12-28T09:08:11.063Z"
   },
   {
    "id": 4252,
@@ -85,6 +105,16 @@
    "popularity": 3,
    "note": "Zadobio je povredu zadnje lože u 16. kolu i odsustvovaće četiri do šest nedelja.",
    "since": null
+  },
+  {
+   "id": 7193,
+   "name": "Vasilije Micic",
+   "club": "HTA",
+   "pos": "G",
+   "chance": 0.6,
+   "popularity": 3,
+   "note": "Propustio je meč domaćeg šampionata protiv ekipe Galil Elyon iz privatnih razloga.",
+   "since": "2026-12-28T09:08:11.063Z"
   },
   {
    "id": 3787,
@@ -113,7 +143,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Očekuje se da pauzira šest do osam nedelja nakon operacije iščašenog prsta i kidanja.",
+   "note": "Očekuje se pauza od 6 do 8 nedelja nakon operacije prsta, a povratak je procenjen za 19-21. kolo.",
    "since": null
   },
   {
@@ -153,7 +183,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 2,
-   "note": "Iznešen je sa terena u 19. kolu nakon strašnog pada.",
+   "note": "Iznet je sa terena posle strašnog pada u 19. kolu i propustio je domaći meč.",
    "since": null
   },
   {
@@ -207,6 +237,16 @@
    "since": null
   },
   {
+   "id": 3792,
+   "name": "Jordan Loyd",
+   "club": "OLY",
+   "pos": "G",
+   "chance": 0,
+   "popularity": 1,
+   "note": "Propustiće 20. kolo zbog uklapanja u tim, dok se povratak očekuje u 21. kolu.",
+   "since": "2026-12-28T09:08:11.063Z"
+  },
+  {
    "id": 8762,
    "name": "Jared Rhoden",
    "club": "PBB",
@@ -255,6 +295,16 @@
    "popularity": 1,
    "note": "Nije igrao u 19. kolu zbog teške kontuzije desne šake, a propustio je i domaću ligu.",
    "since": null
+  },
+  {
+   "id": 3862,
+   "name": "Jasiel Rivero",
+   "club": "VBC",
+   "pos": "C",
+   "chance": 0.6,
+   "popularity": 1,
+   "note": "Nije igrao u domaćem prvenstvu zbog nelagodnosti u mišiću desne noge.",
+   "since": "2026-12-28T09:08:11.063Z"
   },
   {
    "id": 3765,
@@ -613,29 +663,6 @@
      "sphere": false
     },
     {
-     "id": 3834,
-     "name": "Nadir Hifi",
-     "pos": "G",
-     "club": "PBB",
-     "price": 16.7,
-     "day": 2,
-     "popularity": 9,
-     "number": "2",
-     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/PBB.png?v=5",
-     "color": "#FFFFFF",
-     "season": 20.4,
-     "last10": 21.5,
-     "last5": 18.6,
-     "games": 16,
-     "chance": 1,
-     "points": 18.7,
-     "opponent": "CZV",
-     "home": true,
-     "win": 0.54,
-     "real": true,
-     "sphere": false
-    },
-    {
      "id": 3795,
      "name": "TJ Shorts",
      "pos": "G",
@@ -678,6 +705,29 @@
      "opponent": "PBB",
      "home": false,
      "win": 0.46,
+     "real": true,
+     "sphere": false
+    },
+    {
+     "id": 4360,
+     "name": "Evan Fournier",
+     "pos": "G",
+     "club": "OLY",
+     "price": 11.6,
+     "day": 2,
+     "popularity": 19,
+     "number": "94",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/OLY.png?v=5",
+     "color": "#FFFFFF",
+     "season": 14.3,
+     "last10": 17.9,
+     "last5": 17.7,
+     "games": 16,
+     "chance": 1,
+     "points": 16.1,
+     "opponent": "ASV",
+     "home": false,
+     "win": 0.8,
      "real": true,
      "sphere": false
     }
@@ -1181,29 +1231,6 @@
      "sphere": false
     },
     {
-     "id": 3862,
-     "name": "Jasiel Rivero",
-     "pos": "C",
-     "club": "VBC",
-     "price": 7.7,
-     "day": 1,
-     "popularity": 1,
-     "number": "41",
-     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/VBC.png?v=5",
-     "color": "#14181B",
-     "season": 8.5,
-     "last10": 9.6,
-     "last5": 8.5,
-     "games": 18,
-     "chance": 1,
-     "points": 9.1,
-     "opponent": "KBA",
-     "home": false,
-     "win": 0.67,
-     "real": true,
-     "sphere": false
-    },
-    {
      "id": 4009,
      "name": "Ousmane Diop",
      "pos": "C",
@@ -1246,6 +1273,29 @@
      "opponent": "EFS",
      "home": false,
      "win": 0.4,
+     "real": true,
+     "sphere": false
+    },
+    {
+     "id": 8463,
+     "name": "Kai Jones",
+     "pos": "C",
+     "club": "EFS",
+     "price": 7.6,
+     "day": 2,
+     "popularity": 1,
+     "number": "88",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/EFS.png?v=5",
+     "color": "#FFFFFF",
+     "season": 7.4,
+     "last10": 6,
+     "last5": 5.8,
+     "games": 19,
+     "chance": 1,
+     "points": 7,
+     "opponent": "BAR",
+     "home": true,
+     "win": 0.6,
      "real": true,
      "sphere": false
     }
@@ -1570,8 +1620,8 @@
     "last10": 21.5,
     "last5": 18.6,
     "games": 16,
-    "chance": 1,
-    "points": 18.7,
+    "chance": 0.6,
+    "points": 11.2,
     "opponent": "CZV",
     "home": true,
     "win": 0.54,
@@ -1802,8 +1852,8 @@
     "last10": 21.5,
     "last5": 18.6,
     "games": 16,
-    "chance": 1,
-    "points": 18.7,
+    "chance": 0.6,
+    "points": 11.2,
     "opponent": "CZV",
     "home": true,
     "win": 0.54,
