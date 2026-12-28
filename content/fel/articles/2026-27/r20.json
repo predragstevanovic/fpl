@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T16:41:45.790Z",
+ "updated": "2026-12-28T17:42:15.400Z",
  "trades": 4,
- "reportAt": "2026-12-28T15:41:14.763Z",
+ "reportAt": "2026-12-28T17:42:15.400Z",
  "injuries": [
   {
    "id": 3984,
@@ -153,7 +153,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 3,
-   "note": null,
+   "note": "Novo pojačanje je stiglo dvadeset prvog decembra.",
    "since": null
   },
   {
@@ -977,7 +977,7 @@
      "club": "RMB",
      "price": 6.7,
      "day": 1,
-     "popularity": 12,
+     "popularity": 13,
      "number": "9",
      "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/RMB.png?v=5",
      "color": "#213B36",
