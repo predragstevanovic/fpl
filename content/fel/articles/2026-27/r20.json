@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-27T23:03:23.892Z",
+ "updated": "2026-12-28T00:03:50.337Z",
  "trades": 4,
- "reportAt": "2026-12-27T22:02:51.214Z",
+ "reportAt": "2026-12-28T00:03:50.337Z",
  "injuries": [
   {
    "id": 3984,
@@ -23,7 +23,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 7,
-   "note": "Nije igrao u 18. i 19. kolu zbog bolesti jer je bio pozitivan na COVID-19.",
+   "note": "Igrač je propustio 18. i 19. kolo zbog bolesti i pozitivnog testa na koronavirus.",
    "since": null
   },
   {
@@ -33,7 +33,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 6,
-   "note": "Nije igrao u 18. i 19. kolu zbog povrede palca na nozi.",
+   "note": "Igrač nije igrao u 18. i 19. kolu zbog povrede palca na nozi.",
    "since": null
   },
   {
@@ -63,7 +63,7 @@
    "pos": "F",
    "chance": 0.6,
    "popularity": 4,
-   "note": "Igrao je skoro tri minuta u 19. kolu nakon pauze od tri kola zbog zadnje lože.",
+   "note": "Igrač je odigrao skoro tri minuta u 19. kolu nakon pauze zbog zadnje lože.",
    "since": null
   },
   {
@@ -93,7 +93,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Nije igrao u 18. i 19. kolu zbog grča u mišićima donjeg dela leđa.",
+   "note": "Igrač je propustio 18. i 19. kolo zbog spazma mišića donjeg dela leđa.",
    "since": null
   },
   {
@@ -103,7 +103,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Ima edem kosti levog kolena nakon ranijeg izlaska iz igre i nema precizan datum povratka.",
+   "note": "Igrač ima edem kosti levog kolena i nema preciznog datuma za njegov povratak.",
    "since": null
   },
   {
@@ -133,7 +133,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Nije nastupio u 18. i 19. kolu zbog uganuća desnog skočnog zgloba.",
+   "note": "Igrač nije nastupao u 18. i 19. kolu zbog uganuća desnog skočnog zgloba.",
    "since": null
   },
   {
