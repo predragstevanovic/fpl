@@ -2,7 +2,8 @@
 
 Kad kanal FPL Mate objavi video „100 Experts“, ovaj projekat sam objavi članak o transferima za to kolo.
 
-- GitHub Actions proverava kanal na 15 minuta (`.github/workflows/update.yml`).
+- GitHub Actions proverava kanal na oko 30 minuta (`.github/workflows/update.yml`).
+- Kad YouTube RSS ne radi, proba još 3 puta, pa čita stranicu kanala (`src/lib/youtube.ts`).
 - Gemini čita video dva puta. Brojka oko koje se čitanja ne slažu se izostavlja.
 - Imena, cene i statistika dolaze iz zvaničnog FPL API-ja.
 - Članak se čuva u `content/articles`, a Vercel objavljuje sajt.
@@ -15,7 +16,7 @@ poena. Potrošeni čipovi se čitaju iz FPL-a preko tajne `FPL_ENTRY_ID`; bez nj
 
 ## Evroliga
 
-`scripts/fel.ts` na 15 minuta osvežava `/evroliga/` iz zvanične igre EuroLeague Fantasy Challenge (samo čita):
+`scripts/fel.ts` na oko 30 minuta osvežava `/evroliga/` iz zvanične igre EuroLeague Fantasy Challenge (samo čita):
 povrede, kvote, formu (sezona, 10 i 5 kola), najbolje po pozicijama i preporuke sa Basketball Sphere.
 
 - Prognoza: prvo kvote, zatim forma, pa povrede i redovnost (`src/fel/rate.ts`). Bez kvota koristi procenu iz rezultata.
