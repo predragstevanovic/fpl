@@ -1,12 +1,12 @@
 {
   "gw": 18,
   "deadline": "2026-12-29T18:00:00Z",
-  "createdAt": "2026-12-28T04:36:04.327Z",
-  "expertsGw": 17,
-  "source": "2026-27-gw17-long",
+  "createdAt": "2026-12-28T07:38:58.849Z",
+  "expertsGw": 18,
+  "source": "2026-27-gw18-long",
   "chips": {
     "gw": 18,
-    "expertsGw": 17,
+    "expertsGw": 18,
     "personal": true,
     "now": [
       {
@@ -42,7 +42,7 @@
                 "difficulty": 3
               }
             ],
-            "captain": 76,
+            "captain": 84,
             "doubles": 0,
             "missing": 0
           },
@@ -69,7 +69,7 @@
                 "difficulty": 3
               }
             ],
-            "captain": 76,
+            "captain": 84,
             "doubles": 0,
             "missing": 0
           }
@@ -262,7 +262,7 @@
             }
           ],
           "experts": null,
-          "sold": null,
+          "sold": 2,
           "beats": 2
         },
         {
@@ -525,7 +525,7 @@
             }
           ],
           "experts": 38,
-          "sold": null,
+          "sold": 1,
           "beats": 2
         },
         {
@@ -876,6 +876,49 @@
             }
           ],
           "experts": 50,
+          "sold": 1,
+          "beats": 5
+        },
+        {
+          "player": {
+            "id": 453,
+            "name": "Barnes",
+            "club": "NEW",
+            "pos": "MID",
+            "price": 6.7,
+            "form": 8.2,
+            "points": 100,
+            "ownership": 26.9,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.8,
+          "xg": 0.28,
+          "xa": 0.19,
+          "cleanSheet": 22,
+          "matches": [
+            {
+              "gw": 18,
+              "opponent": "NFO",
+              "home": true,
+              "difficulty": 2
+            }
+          ],
+          "later": [
+            {
+              "gw": 19,
+              "opponent": "CHE",
+              "home": false,
+              "difficulty": 4
+            },
+            {
+              "gw": 20,
+              "opponent": "MUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "experts": 32,
           "sold": null,
           "beats": 4
         },
@@ -888,7 +931,7 @@
             "price": 6.4,
             "form": 4.8,
             "points": 103,
-            "ownership": 49.9,
+            "ownership": 49.8,
             "status": "a",
             "news": ""
           },
@@ -974,7 +1017,7 @@
             "price": 6.7,
             "form": 3.3,
             "points": 86,
-            "ownership": 30.2,
+            "ownership": 30.1,
             "status": "a",
             "news": ""
           },
@@ -1005,7 +1048,7 @@
             }
           ],
           "experts": 53,
-          "sold": 19,
+          "sold": 3,
           "beats": 1
         },
         {
@@ -1048,7 +1091,7 @@
             }
           ],
           "experts": 74,
-          "sold": null,
+          "sold": 1,
           "beats": 0
         }
       ],
@@ -1094,50 +1137,7 @@
           ],
           "experts": null,
           "sold": null,
-          "beats": 5
-        },
-        {
-          "player": {
-            "id": 453,
-            "name": "Barnes",
-            "club": "NEW",
-            "pos": "MID",
-            "price": 6.7,
-            "form": 8.2,
-            "points": 100,
-            "ownership": 26.8,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4.8,
-          "xg": 0.28,
-          "xa": 0.19,
-          "cleanSheet": 22,
-          "matches": [
-            {
-              "gw": 18,
-              "opponent": "NFO",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
-            {
-              "gw": 19,
-              "opponent": "CHE",
-              "home": false,
-              "difficulty": 4
-            },
-            {
-              "gw": 20,
-              "opponent": "MUN",
-              "home": false,
-              "difficulty": 3
-            }
-          ],
-          "experts": null,
-          "sold": null,
-          "beats": 4
+          "beats": 6
         },
         {
           "player": {
@@ -1148,7 +1148,7 @@
             "price": 6.8,
             "form": 4.7,
             "points": 83,
-            "ownership": 20.8,
+            "ownership": 20.9,
             "status": "a",
             "news": ""
           },
@@ -1178,7 +1178,7 @@
               "difficulty": 3
             }
           ],
-          "experts": null,
+          "experts": 14,
           "sold": null,
           "beats": 4
         },
@@ -1262,6 +1262,49 @@
               "opponent": "CRY",
               "home": false,
               "difficulty": 2
+            }
+          ],
+          "experts": null,
+          "sold": null,
+          "beats": 3
+        },
+        {
+          "player": {
+            "id": 53,
+            "name": "Manzambi",
+            "club": "AVL",
+            "pos": "MID",
+            "price": 6.3,
+            "form": 7,
+            "points": 83,
+            "ownership": 10.6,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.4,
+          "xg": 0.18,
+          "xa": 0.18,
+          "cleanSheet": 22,
+          "matches": [
+            {
+              "gw": 18,
+              "opponent": "LIV",
+              "home": true,
+              "difficulty": 4
+            }
+          ],
+          "later": [
+            {
+              "gw": 19,
+              "opponent": "BOU",
+              "home": false,
+              "difficulty": 3
+            },
+            {
+              "gw": 20,
+              "opponent": "EVE",
+              "home": false,
+              "difficulty": 3
             }
           ],
           "experts": null,
@@ -1356,7 +1399,7 @@
             }
           ],
           "experts": 56,
-          "sold": 3,
+          "sold": null,
           "beats": 1
         },
         {
@@ -1399,7 +1442,7 @@
             }
           ],
           "experts": 53,
-          "sold": null,
+          "sold": 1,
           "beats": 0
         }
       ],
@@ -1444,7 +1487,7 @@
             }
           ],
           "experts": null,
-          "sold": 37,
+          "sold": 3,
           "beats": 1
         },
         {
@@ -1487,7 +1530,7 @@
             }
           ],
           "experts": null,
-          "sold": null,
+          "sold": 5,
           "beats": 1
         },
         {
@@ -1530,7 +1573,7 @@
             }
           ],
           "experts": null,
-          "sold": 6,
+          "sold": null,
           "beats": 1
         },
         {
