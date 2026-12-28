@@ -2,19 +2,19 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T17:42:15.400Z",
+ "updated": "2026-12-28T19:43:11.997Z",
  "trades": 4,
- "reportAt": "2026-12-28T17:42:15.400Z",
+ "reportAt": "2026-12-28T19:43:11.997Z",
  "injuries": [
   {
    "id": 3984,
    "name": "Sertac Sanli",
    "club": "FBT",
    "pos": "C",
-   "chance": 0.6,
+   "chance": 0.25,
    "popularity": 12,
    "note": "Igrač nije nastupio u 19. kolu zbog oporavka, a propustio je i meč u domaćoj ligi.",
-   "since": null
+   "since": "2026-12-28T19:43:11.997Z"
   },
   {
    "id": 3834,
@@ -261,10 +261,10 @@
    "name": "Shane Larkin",
    "club": "FBT",
    "pos": "G",
-   "chance": 0.6,
+   "chance": 0.25,
    "popularity": 1,
    "note": "Nije igrao u 19. kolu radi upravljanja opterećenjem, a propustio je i meč domaće lige.",
-   "since": null
+   "since": "2026-12-28T19:43:11.997Z"
   },
   {
    "id": 4096,
