@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T10:22:36.710Z",
+ "updated": "2026-12-29T10:52:35.884Z",
  "trades": 4,
  "reportAt": "2026-12-29T10:22:36.710Z",
  "injuries": [
@@ -33,7 +33,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 7,
-   "note": null,
+   "note": "Nije otputovao sa ekipom iz ličnih razloga, ali mu je let rezervisan za dan utakmice.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -73,7 +73,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 6,
-   "note": null,
+   "note": "Propušta 20. kolo zbog povrede prepone, nakon što nije igrao u kolima od 13 do 19.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -83,7 +83,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 5,
-   "note": null,
+   "note": "Očekuje se da zaigra u 20. kolu uprkos povredi skočnog zgloba u domaćoj ligi.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -93,7 +93,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 5,
-   "note": null,
+   "note": "Nema ga u sastavu za 20. kolo posle pauze od 9. do 19. kola po odluci trenera.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -103,7 +103,7 @@
    "pos": "F",
    "chance": 0.6,
    "popularity": 4,
-   "note": null,
+   "note": "Igrao je tri minuta u 19. kolu posle povrede zadnje lože i nastupio je u domaćoj ligi.",
    "since": null
   },
   {
@@ -143,7 +143,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 3,
-   "note": null,
+   "note": "Očekuje se njegov povratak na terene nakon propuštene utakmice u domaćoj ligi zbog rođenja deteta.",
    "since": "2026-12-28T09:08:11.063Z"
   },
   {
@@ -183,7 +183,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 3,
-   "note": null,
+   "note": "Nije igrao u 19. kolu pošto se radi o novom pojačanju kluba.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -333,7 +333,7 @@
    "pos": "C",
    "chance": 0.25,
    "popularity": 1,
-   "note": null,
+   "note": "Pod znakom pitanja je za 20. kolo zbog istegnuća mišića desne noge u domaćem prvenstvu.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -353,7 +353,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 0,
-   "note": null,
+   "note": "Sporazumno se rastao sa klubom iz porodičnih razloga.",
    "since": null
   },
   {
