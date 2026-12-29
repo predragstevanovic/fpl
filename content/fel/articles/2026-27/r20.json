@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T00:45:16.009Z",
+ "updated": "2026-12-29T02:15:56.445Z",
  "trades": 4,
- "reportAt": "2026-12-29T00:15:03.536Z",
+ "reportAt": "2026-12-29T02:15:56.445Z",
  "injuries": [
   {
    "id": 3984,
@@ -25,6 +25,16 @@
    "popularity": 9,
    "note": "Igrač je odmarao protiv ekipe Saint-Quentin 26. decembra.",
    "since": "2026-12-28T09:08:11.063Z"
+  },
+  {
+   "id": 3887,
+   "name": "Sylvain Francisco",
+   "club": "PAO",
+   "pos": "G",
+   "chance": 0.5,
+   "popularity": 7,
+   "note": "Nije otputovao sa ekipom iz privatnih razloga, a njegov let je rezervisan za dan utakmice.",
+   "since": "2026-12-29T02:15:56.445Z"
   },
   {
    "id": 3867,
@@ -165,6 +175,16 @@
    "popularity": 3,
    "note": "Igrač nije nastupao u 18. i 19. kolu zbog uganuća desnog skočnog zgloba.",
    "since": null
+  },
+  {
+   "id": 7209,
+   "name": "Lamar Stevens",
+   "club": "PAR",
+   "pos": "F",
+   "chance": 0.6,
+   "popularity": 2,
+   "note": "Nije igrao u domaćem šampionatu zbog problema sa kolenom.",
+   "since": "2026-12-29T02:15:56.445Z"
   },
   {
    "id": 3917,
@@ -480,7 +500,7 @@
    "club": "HTA",
    "price": 6.6,
    "day": 1,
-   "popularity": 10,
+   "popularity": 11,
    "number": "",
    "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/coaches/euroleague/HTA.png",
    "color": "#FFFFFF",
@@ -994,29 +1014,6 @@
      "sphere": false
     },
     {
-     "id": 7209,
-     "name": "Lamar Stevens",
-     "pos": "F",
-     "club": "PAR",
-     "price": 7.9,
-     "day": 1,
-     "popularity": 2,
-     "number": "8",
-     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/PAR.png?v=5",
-     "color": "#FFFFFF",
-     "season": 10.2,
-     "last10": 8.4,
-     "last5": 4.3,
-     "games": 12,
-     "chance": 1,
-     "points": 10,
-     "opponent": "ZAL",
-     "home": true,
-     "win": 0.54,
-     "real": true,
-     "sphere": false
-    },
-    {
      "id": 3869,
      "name": "Mikael Jantunen",
      "pos": "F",
@@ -1059,6 +1056,29 @@
      "opponent": "MTA",
      "home": true,
      "win": 0.71,
+     "real": true,
+     "sphere": false
+    },
+    {
+     "id": 3957,
+     "name": "Oscar Da Silva",
+     "pos": "F",
+     "club": "BAY",
+     "price": 7.3,
+     "day": 2,
+     "popularity": 1,
+     "number": "1",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/BAY.png?v=5",
+     "color": "#FFFFFF",
+     "season": 8.5,
+     "last10": 7.7,
+     "last5": 3.8,
+     "games": 17,
+     "chance": 1,
+     "points": 7.9,
+     "opponent": "BJK",
+     "home": true,
+     "win": 0.67,
      "real": true,
      "sphere": false
     }
@@ -2385,7 +2405,7 @@
      "club": "HTA",
      "price": 6.6,
      "day": 1,
-     "popularity": 10,
+     "popularity": 11,
      "number": "",
      "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/coaches/euroleague/HTA.png",
      "color": "#FFFFFF",
