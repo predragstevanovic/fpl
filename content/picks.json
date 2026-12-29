@@ -1,7 +1,7 @@
 {
   "gw": 18,
   "deadline": "2026-12-29T18:00:00Z",
-  "createdAt": "2026-12-29T07:48:59.983Z",
+  "createdAt": "2026-12-29T13:51:11.015Z",
   "expertsGw": 18,
   "source": "2026-27-gw18-long",
   "chips": {
@@ -30,7 +30,7 @@
               "price": 15.9,
               "form": 9,
               "points": 126,
-              "ownership": 79.2,
+              "ownership": 79.3,
               "status": "a",
               "news": ""
             },
@@ -57,7 +57,7 @@
               "price": 15.9,
               "form": 9,
               "points": 126,
-              "ownership": 79.2,
+              "ownership": 79.3,
               "status": "a",
               "news": ""
             },
@@ -100,7 +100,7 @@
             "price": 4.5,
             "form": 4,
             "points": 71,
-            "ownership": 16.1,
+            "ownership": 16,
             "status": "a",
             "news": ""
           },
@@ -188,7 +188,7 @@
             "price": 4.7,
             "form": 4.8,
             "points": 88,
-            "ownership": 15.4,
+            "ownership": 15.5,
             "status": "a",
             "news": ""
           },
@@ -231,7 +231,7 @@
             "price": 5.2,
             "form": 4.4,
             "points": 85,
-            "ownership": 11.6,
+            "ownership": 11.7,
             "status": "a",
             "news": ""
           },
@@ -274,7 +274,7 @@
             "price": 5,
             "form": 6.3,
             "points": 97,
-            "ownership": 29,
+            "ownership": 28.9,
             "status": "a",
             "news": ""
           },
@@ -408,7 +408,7 @@
             "price": 5.3,
             "form": 4.7,
             "points": 76,
-            "ownership": 7.8,
+            "ownership": 7.9,
             "status": "a",
             "news": ""
           },
@@ -494,7 +494,7 @@
             "price": 5.6,
             "form": 5.5,
             "points": 103,
-            "ownership": 15.3,
+            "ownership": 15.2,
             "status": "a",
             "news": ""
           },
@@ -537,7 +537,7 @@
             "price": 5.8,
             "form": 6.5,
             "points": 115,
-            "ownership": 56.3,
+            "ownership": 56.4,
             "status": "a",
             "news": ""
           },
@@ -578,9 +578,9 @@
             "club": "LIV",
             "pos": "DEF",
             "price": 5.3,
-            "form": 3.7,
+            "form": 3.6,
             "points": 72,
-            "ownership": 9.3,
+            "ownership": 9.1,
             "status": "a",
             "news": ""
           },
@@ -668,7 +668,7 @@
             "price": 4.5,
             "form": 4.6,
             "points": 61,
-            "ownership": 1,
+            "ownership": 1.1,
             "status": "a",
             "news": ""
           },
@@ -795,7 +795,7 @@
             "club": "EVE",
             "pos": "DEF",
             "price": 5.5,
-            "form": 3.7,
+            "form": 3.6,
             "points": 67,
             "ownership": 2.3,
             "status": "a",
@@ -845,7 +845,7 @@
             "price": 7.9,
             "form": 3.4,
             "points": 71,
-            "ownership": 12.8,
+            "ownership": 12.4,
             "status": "a",
             "news": ""
           },
@@ -888,7 +888,7 @@
             "price": 6.7,
             "form": 8.2,
             "points": 100,
-            "ownership": 28.1,
+            "ownership": 28.8,
             "status": "a",
             "news": ""
           },
@@ -931,7 +931,7 @@
             "price": 6.4,
             "form": 4.8,
             "points": 103,
-            "ownership": 49.2,
+            "ownership": 48.8,
             "status": "a",
             "news": ""
           },
@@ -974,7 +974,7 @@
             "price": 8.1,
             "form": 4.4,
             "points": 81,
-            "ownership": 43.6,
+            "ownership": 43.9,
             "status": "a",
             "news": ""
           },
@@ -1017,7 +1017,7 @@
             "price": 6.7,
             "form": 3.3,
             "points": 86,
-            "ownership": 28.9,
+            "ownership": 28.2,
             "status": "a",
             "news": ""
           },
@@ -1058,9 +1058,9 @@
             "club": "LIV",
             "pos": "MID",
             "price": 8.1,
-            "form": 4.8,
+            "form": 4.4,
             "points": 89,
-            "ownership": 35,
+            "ownership": 34.1,
             "status": "a",
             "news": ""
           },
@@ -1105,7 +1105,7 @@
             "price": 11.7,
             "form": 8.2,
             "points": 92,
-            "ownership": 22.4,
+            "ownership": 23,
             "status": "a",
             "news": ""
           },
@@ -1148,7 +1148,7 @@
             "price": 6.8,
             "form": 4.7,
             "points": 83,
-            "ownership": 21.3,
+            "ownership": 21.6,
             "status": "a",
             "news": ""
           },
@@ -1189,7 +1189,7 @@
             "club": "LIV",
             "pos": "MID",
             "price": 6.9,
-            "form": 4.8,
+            "form": 3.8,
             "points": 67,
             "ownership": 16.1,
             "status": "a",
@@ -1234,7 +1234,7 @@
             "price": 6.6,
             "form": 4.8,
             "points": 75,
-            "ownership": 6,
+            "ownership": 6.1,
             "status": "a",
             "news": ""
           },
@@ -1277,7 +1277,7 @@
             "price": 6.3,
             "form": 6.6,
             "points": 83,
-            "ownership": 11.2,
+            "ownership": 11.5,
             "status": "a",
             "news": ""
           },
@@ -1325,7 +1325,7 @@
             "price": 15.9,
             "form": 9,
             "points": 126,
-            "ownership": 79.2,
+            "ownership": 79.3,
             "status": "a",
             "news": ""
           },
@@ -1368,7 +1368,7 @@
             "price": 6.5,
             "form": 6,
             "points": 85,
-            "ownership": 30.6,
+            "ownership": 30.8,
             "status": "a",
             "news": ""
           },
@@ -1411,7 +1411,7 @@
             "price": 7.9,
             "form": 3.6,
             "points": 48,
-            "ownership": 12.8,
+            "ownership": 13.2,
             "status": "a",
             "news": ""
           },
@@ -1456,7 +1456,7 @@
             "price": 7,
             "form": 6.8,
             "points": 92,
-            "ownership": 29.7,
+            "ownership": 29.6,
             "status": "a",
             "news": ""
           },
@@ -1497,9 +1497,9 @@
             "club": "EVE",
             "pos": "FWD",
             "price": 5.7,
-            "form": 3.5,
+            "form": 3.8,
             "points": 78,
-            "ownership": 10.1,
+            "ownership": 9.8,
             "status": "a",
             "news": ""
           },
@@ -1542,7 +1542,7 @@
             "price": 9.1,
             "form": 2,
             "points": 78,
-            "ownership": 18.5,
+            "ownership": 18,
             "status": "a",
             "news": ""
           },
@@ -1585,7 +1585,7 @@
             "price": 7.5,
             "form": 5.7,
             "points": 74,
-            "ownership": 8.2,
+            "ownership": 8.5,
             "status": "a",
             "news": ""
           },
