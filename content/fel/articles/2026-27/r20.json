@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T12:20:31.799Z",
+ "updated": "2026-12-29T12:50:43.210Z",
  "trades": 4,
- "reportAt": "2026-12-29T11:50:18.818Z",
+ "reportAt": "2026-12-29T12:50:43.210Z",
  "injuries": [
   {
    "id": 3984,
@@ -386,7 +386,7 @@
    "real": true,
    "homeWin": 0.71,
    "homePrice": 1.33,
-   "awayPrice": 3.25,
+   "awayPrice": 3.24,
    "homePoints": 91.5,
    "awayPoints": 85
   },
@@ -407,7 +407,7 @@
    "start": "2026-12-29T19:45:00.000Z",
    "real": true,
    "homeWin": 0.55,
-   "homePrice": 1.72,
+   "homePrice": 1.73,
    "awayPrice": 2.1,
    "homePoints": 85.5,
    "awayPoints": 83
@@ -428,9 +428,9 @@
    "away": "FC Barcelona",
    "start": "2026-12-30T17:30:00.000Z",
    "real": true,
-   "homeWin": 0.6,
-   "homePrice": 1.57,
-   "awayPrice": 2.35,
+   "homeWin": 0.61,
+   "homePrice": 1.53,
+   "awayPrice": 2.42,
    "homePoints": 88,
    "awayPoints": 84.5
   },
@@ -462,7 +462,7 @@
    "start": "2026-12-30T19:30:00.000Z",
    "real": true,
    "homeWin": 0.55,
-   "homePrice": 1.73,
+   "homePrice": 1.72,
    "awayPrice": 2.1,
    "homePoints": 87.5,
    "awayPoints": 86
@@ -473,7 +473,7 @@
    "start": "2026-12-30T19:45:00.000Z",
    "real": true,
    "homeWin": 0.52,
-   "homePrice": 1.81,
+   "homePrice": 1.8,
    "awayPrice": 1.95,
    "homePoints": 89,
    "awayPoints": 87.5
@@ -902,7 +902,7 @@
      "points": 16.5,
      "opponent": "BAR",
      "home": true,
-     "win": 0.6,
+     "win": 0.61,
      "real": true,
      "sphere": true
     },
@@ -1290,7 +1290,7 @@
      "club": "BAR",
      "price": 7.9,
      "day": 2,
-     "popularity": 3,
+     "popularity": 2,
      "number": "22",
      "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/BAR.png?v=5",
      "color": "#F4AA00",
@@ -1302,7 +1302,7 @@
      "points": 8.2,
      "opponent": "EFS",
      "home": false,
-     "win": 0.4,
+     "win": 0.39,
      "real": true,
      "sphere": false
     },
@@ -2119,7 +2119,7 @@
      "points": 16.5,
      "opponent": "BAR",
      "home": true,
-     "win": 0.6,
+     "win": 0.61,
      "real": true,
      "sphere": true
     },
@@ -2287,7 +2287,7 @@
      "points": 14.5,
      "opponent": "BAR",
      "home": true,
-     "win": 0.6,
+     "win": 0.61,
      "real": true,
      "sphere": true
     },
