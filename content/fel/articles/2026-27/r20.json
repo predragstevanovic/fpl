@@ -2,19 +2,19 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T09:49:28.688Z",
+ "updated": "2026-12-29T10:22:36.710Z",
  "trades": 4,
- "reportAt": "2026-12-29T08:18:57.790Z",
+ "reportAt": "2026-12-29T10:22:36.710Z",
  "injuries": [
   {
    "id": 3984,
    "name": "Sertac Sanli",
    "club": "FBT",
    "pos": "C",
-   "chance": 0.25,
+   "chance": 0.6,
    "popularity": 12,
    "note": "Igrač nije nastupio u 19. kolu zbog oporavka, a propustio je i meč u domaćoj ligi.",
-   "since": "2026-12-28T19:43:11.997Z"
+   "since": "2026-12-29T10:22:36.710Z"
   },
   {
    "id": 3834,
@@ -31,10 +31,10 @@
    "name": "Sylvain Francisco",
    "club": "PAO",
    "pos": "G",
-   "chance": 0.5,
+   "chance": 0.6,
    "popularity": 7,
-   "note": "Nije otputovao sa ekipom iz privatnih razloga, a njegov let je rezervisan za dan utakmice.",
-   "since": "2026-12-29T02:15:56.445Z"
+   "note": null,
+   "since": "2026-12-29T10:22:36.710Z"
   },
   {
    "id": 3867,
@@ -67,14 +67,34 @@
    "since": "2026-12-28T13:40:26.343Z"
   },
   {
+   "id": 4019,
+   "name": "Panagiotis Kalaitzakis",
+   "club": "PAO",
+   "pos": "G",
+   "chance": 0,
+   "popularity": 6,
+   "note": null,
+   "since": "2026-12-29T10:22:36.710Z"
+  },
+  {
    "id": 3930,
    "name": "Yam Madar",
    "club": "MTA",
    "pos": "G",
-   "chance": 0.25,
+   "chance": 0.6,
    "popularity": 5,
-   "note": "Doživeo je povredu skočnog zgloba u domaćem prvenstvu i propustio je 19. kolo.",
-   "since": "2026-12-28T09:08:11.063Z"
+   "note": null,
+   "since": "2026-12-29T10:22:36.710Z"
+  },
+  {
+   "id": 4061,
+   "name": "Eleftherios Mantzoukas",
+   "club": "PAO",
+   "pos": "F",
+   "chance": 0,
+   "popularity": 5,
+   "note": null,
+   "since": "2026-12-29T10:22:36.710Z"
   },
   {
    "id": 3836,
@@ -83,7 +103,7 @@
    "pos": "F",
    "chance": 0.6,
    "popularity": 4,
-   "note": "Igrač je odigrao skoro tri minuta u 19. kolu nakon pauze zbog zadnje lože.",
+   "note": null,
    "since": null
   },
   {
@@ -123,7 +143,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 3,
-   "note": "Propustio je meč domaćeg šampionata protiv ekipe Galil Elyon iz privatnih razloga.",
+   "note": null,
    "since": "2026-12-28T09:08:11.063Z"
   },
   {
@@ -161,10 +181,10 @@
    "name": "Jared Butler",
    "club": "HTA",
    "pos": "G",
-   "chance": 0,
+   "chance": 0.6,
    "popularity": 3,
-   "note": "Novo pojačanje je stiglo dvadeset prvog decembra.",
-   "since": null
+   "note": null,
+   "since": "2026-12-29T10:22:36.710Z"
   },
   {
    "id": 3864,
@@ -281,10 +301,10 @@
    "name": "Shane Larkin",
    "club": "FBT",
    "pos": "G",
-   "chance": 0.25,
+   "chance": 0.6,
    "popularity": 1,
    "note": "Nije igrao u 19. kolu radi upravljanja opterećenjem, a propustio je i meč domaće lige.",
-   "since": "2026-12-28T19:43:11.997Z"
+   "since": "2026-12-29T10:22:36.710Z"
   },
   {
    "id": 4882,
@@ -311,10 +331,10 @@
    "name": "Jasiel Rivero",
    "club": "VBC",
    "pos": "C",
-   "chance": 0.6,
+   "chance": 0.25,
    "popularity": 1,
-   "note": "Nije igrao u domaćem prvenstvu zbog nelagodnosti u mišiću desne noge.",
-   "since": "2026-12-28T09:08:11.063Z"
+   "note": null,
+   "since": "2026-12-29T10:22:36.710Z"
   },
   {
    "id": 3765,
@@ -333,7 +353,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 0,
-   "note": "Razišao se sa klubom iz porodičnih razloga.",
+   "note": null,
    "since": null
   },
   {
