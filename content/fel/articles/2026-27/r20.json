@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-28T23:44:50.751Z",
+ "updated": "2026-12-29T00:15:03.536Z",
  "trades": 4,
- "reportAt": "2026-12-28T22:14:19.067Z",
+ "reportAt": "2026-12-29T00:15:03.536Z",
  "injuries": [
   {
    "id": 3984,
@@ -283,7 +283,7 @@
    "pos": "C",
    "chance": 0,
    "popularity": 1,
-   "note": "Očekuje se da napusti Makabi.",
+   "note": "Igrač je skinut sa spiska evroligaškog tima.",
    "since": null
   },
   {
