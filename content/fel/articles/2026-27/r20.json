@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T10:52:35.884Z",
+ "updated": "2026-12-29T11:20:10.939Z",
  "trades": 4,
  "reportAt": "2026-12-29T10:22:36.710Z",
  "injuries": [
@@ -77,16 +77,6 @@
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
-   "id": 3930,
-   "name": "Yam Madar",
-   "club": "MTA",
-   "pos": "G",
-   "chance": 0.6,
-   "popularity": 5,
-   "note": "Očekuje se da zaigra u 20. kolu uprkos povredi skočnog zgloba u domaćoj ligi.",
-   "since": "2026-12-29T10:22:36.710Z"
-  },
-  {
    "id": 4061,
    "name": "Eleftherios Mantzoukas",
    "club": "PAO",
@@ -94,6 +84,16 @@
    "chance": 0,
    "popularity": 5,
    "note": "Nema ga u sastavu za 20. kolo posle pauze od 9. do 19. kola po odluci trenera.",
+   "since": "2026-12-29T10:22:36.710Z"
+  },
+  {
+   "id": 3930,
+   "name": "Yam Madar",
+   "club": "MTA",
+   "pos": "G",
+   "chance": 0.6,
+   "popularity": 4,
+   "note": "Očekuje se da zaigra u 20. kolu uprkos povredi skočnog zgloba u domaćoj ligi.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -533,7 +533,7 @@
    "club": "HTA",
    "price": 6.6,
    "day": 1,
-   "popularity": 11,
+   "popularity": 12,
    "number": "",
    "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/coaches/euroleague/HTA.png",
    "color": "#FFFFFF",
@@ -2415,7 +2415,7 @@
      "club": "HTA",
      "price": 6.6,
      "day": 1,
-     "popularity": 11,
+     "popularity": 12,
      "number": "",
      "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/coaches/euroleague/HTA.png",
      "color": "#FFFFFF",
