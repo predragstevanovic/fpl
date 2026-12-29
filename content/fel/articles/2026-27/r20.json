@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T02:46:00.512Z",
+ "updated": "2026-12-29T02:55:36.705Z",
  "trades": 4,
  "reportAt": "2026-12-29T02:15:56.445Z",
  "injuries": [
@@ -41,20 +41,20 @@
    "name": "Kostas Papanikolaou",
    "club": "OLY",
    "pos": "F",
-   "chance": 0,
+   "chance": 0.6,
    "popularity": 7,
    "note": "Igrač je propustio 18. i 19. kolo zbog bolesti i pozitivnog testa na koronavirus.",
-   "since": null
+   "since": "2026-12-29T02:55:36.705Z"
   },
   {
    "id": 3793,
    "name": "Jordan Nwora",
    "club": "CZV",
    "pos": "F",
-   "chance": 0,
+   "chance": 0.6,
    "popularity": 6,
    "note": "Igrač nije igrao u 18. i 19. kolu zbog povrede palca na nozi.",
-   "since": null
+   "since": "2026-12-29T02:55:36.705Z"
   },
   {
    "id": 3971,
@@ -211,10 +211,10 @@
    "name": "Lonnie Walker IV",
    "club": "BJK",
    "pos": "G",
-   "chance": 0,
+   "chance": 0.6,
    "popularity": 1,
    "note": "Proпустио је kola од 17. do 19. zbog neotkrivene povrede, ali se ove nedelje očekuje njegov povratak treninzima.",
-   "since": null
+   "since": "2026-12-29T02:55:36.705Z"
   },
   {
    "id": 3874,
@@ -287,16 +287,6 @@
    "since": "2026-12-28T19:43:11.997Z"
   },
   {
-   "id": 4096,
-   "name": "Mckinley Wright",
-   "club": "DUB",
-   "pos": "G",
-   "chance": 0,
-   "popularity": 1,
-   "note": null,
-   "since": null
-  },
-  {
    "id": 4882,
    "name": "Daniel Theis",
    "club": "MTA",
@@ -311,10 +301,10 @@
    "name": "Derrick Alston Jr.",
    "club": "VIR",
    "pos": "F",
-   "chance": 0,
+   "chance": 0.6,
    "popularity": 1,
    "note": "Nije igrao u 19. kolu zbog teške kontuzije desne šake, a propustio je i domaću ligu.",
-   "since": null
+   "since": "2026-12-29T02:55:36.705Z"
   },
   {
    "id": 3862,
