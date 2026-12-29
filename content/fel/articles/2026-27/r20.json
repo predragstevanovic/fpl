@@ -2,7 +2,7 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T02:15:56.445Z",
+ "updated": "2026-12-29T02:46:00.512Z",
  "trades": 4,
  "reportAt": "2026-12-29T02:15:56.445Z",
  "injuries": [
@@ -271,10 +271,10 @@
    "name": "Leandro Bolmaro",
    "club": "MIL",
    "pos": "G",
-   "chance": 0,
+   "chance": 0.25,
    "popularity": 1,
    "note": "Iznet je sa terena posle strašnog pada u 19. kolu i propustio je domaći meč.",
-   "since": null
+   "since": "2026-12-29T02:46:00.512Z"
   },
   {
    "id": 3767,
