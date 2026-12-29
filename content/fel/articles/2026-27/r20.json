@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 20,
  "deadline": "2026-12-29T17:44:00.000Z",
- "updated": "2026-12-29T14:51:59.160Z",
+ "updated": "2026-12-29T15:21:48.418Z",
  "trades": 4,
- "reportAt": "2026-12-29T13:51:13.261Z",
+ "reportAt": "2026-12-29T15:21:48.418Z",
  "injuries": [
   {
    "id": 3984,
@@ -33,7 +33,7 @@
    "pos": "G",
    "chance": 0.6,
    "popularity": 7,
-   "note": "Nije otputovao sa ekipom iz ličnih razloga, ali mu je let rezervisan za dan utakmice.",
+   "note": "Igrač je stigao u Istanbul na dan utakmice pošto nije putovao sa ekipom iz ličnih razloga.",
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
@@ -41,20 +41,20 @@
    "name": "Kostas Papanikolaou",
    "club": "OLY",
    "pos": "F",
-   "chance": 0.6,
+   "chance": 0,
    "popularity": 7,
-   "note": "Igrač je propustio 18. i 19. kolo zbog bolesti i pozitivnog testa na koronavirus.",
-   "since": "2026-12-29T02:55:36.705Z"
+   "note": "Nije putovao za 20. kolo nakon što je propustio prethodne mečeve zbog bolesti i pozitivnog testa na koronavirus.",
+   "since": "2026-12-29T15:21:48.418Z"
   },
   {
    "id": 3793,
    "name": "Jordan Nwora",
    "club": "CZV",
    "pos": "F",
-   "chance": 0.6,
+   "chance": 0,
    "popularity": 6,
    "note": "Igrač nije igrao u 18. i 19. kolu zbog povrede palca na nozi.",
-   "since": "2026-12-29T02:55:36.705Z"
+   "since": "2026-12-29T15:21:48.418Z"
   },
   {
    "id": 3971,
@@ -243,7 +243,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Nije igrao od 13. do 19. kola odlukom trenera i ponovo je suspendovan.",
+   "note": "Nije putovao za 20. kolo nakon što je zbog suspenzije i odluke trenera propustio mečeve od 13. do 19. kola.",
    "since": null
   },
   {
@@ -273,7 +273,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Propustiće 20. kolo zbog uklapanja u tim, dok se povratak očekuje u 21. kolu.",
+   "note": "Kao novo pojačanje se uklapa u tim i nije putovao, ali se prema rečima Barcokasa očekuje u 20. kolu.",
    "since": "2026-12-28T09:08:11.063Z"
   },
   {
@@ -323,7 +323,7 @@
    "pos": "F",
    "chance": 0.6,
    "popularity": 1,
-   "note": "Nije igrao u 19. kolu zbog teške kontuzije desne šake, a propustio je i domaću ligu.",
+   "note": "Očekuje se njegov povratak nakon propuštenog 19. kola i meča u domaćoj ligi zbog jače kontuzije desne šake.",
    "since": "2026-12-29T02:55:36.705Z"
   },
   {
@@ -1914,7 +1914,7 @@
      "last5": 21.5,
      "games": 19,
      "chance": 1,
-     "points": 20.4,
+     "points": 20.3,
      "opponent": "MTA",
      "home": true,
      "win": 0.71,
@@ -1942,7 +1942,7 @@
      "last5": 26.2,
      "games": 19,
      "chance": 1,
-     "points": 24.1,
+     "points": 24.2,
      "opponent": "ZAL",
      "home": true,
      "win": 0.55,
@@ -2026,7 +2026,7 @@
      "last5": 13.2,
      "games": 19,
      "chance": 1,
-     "points": 11.8,
+     "points": 11.7,
      "opponent": "VIR",
      "home": false,
      "win": 0.45,
@@ -2119,7 +2119,7 @@
      "points": 16.5,
      "opponent": "BAR",
      "home": true,
-     "win": 0.61,
+     "win": 0.6,
      "real": true,
      "sphere": true
     },
@@ -2228,7 +2228,7 @@
      "last5": 30.8,
      "games": 19,
      "chance": 1,
-     "points": 24.5,
+     "points": 24.4,
      "opponent": "VIR",
      "home": false,
      "win": 0.45,
@@ -2256,7 +2256,7 @@
      "last5": 20.9,
      "games": 19,
      "chance": 1,
-     "points": 17.5,
+     "points": 17.4,
      "opponent": "MTA",
      "home": true,
      "win": 0.71,
@@ -2287,7 +2287,7 @@
      "points": 14.5,
      "opponent": "BAR",
      "home": true,
-     "win": 0.61,
+     "win": 0.6,
      "real": true,
      "sphere": true
     },
@@ -2312,10 +2312,10 @@
      "last5": 12,
      "games": 8,
      "chance": 1,
-     "points": 13.3,
+     "points": 13.4,
      "opponent": "VBC",
      "home": true,
-     "win": 0.34,
+     "win": 0.35,
      "real": true,
      "sphere": true
     },
@@ -2340,7 +2340,7 @@
      "last5": 5.1,
      "games": 18,
      "chance": 1,
-     "points": 7,
+     "points": 6.9,
      "opponent": "MTA",
      "home": true,
      "win": 0.71,
@@ -2368,7 +2368,7 @@
      "last5": 1.3,
      "games": 16,
      "chance": 1,
-     "points": 3.5,
+     "points": 3.4,
      "opponent": "HTA",
      "home": false,
      "win": 0.29,
@@ -2424,7 +2424,7 @@
      "last5": 6,
      "games": 19,
      "chance": 1,
-     "points": 9.4,
+     "points": 9.8,
      "opponent": "MTA",
      "home": true,
      "win": 0.71,
