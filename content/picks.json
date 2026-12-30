@@ -1,7 +1,7 @@
 {
   "gw": 19,
   "deadline": "2027-01-01T18:30:00Z",
-  "createdAt": "2026-12-30T06:32:00.316Z",
+  "createdAt": "2026-12-30T12:32:45.908Z",
   "expertsGw": 18,
   "source": "2026-27-gw18-long",
   "chips": {
@@ -598,7 +598,7 @@
             "price": 4.9,
             "form": 4,
             "points": 91,
-            "ownership": 12.7,
+            "ownership": 12.8,
             "status": "a",
             "news": ""
           },
@@ -727,7 +727,7 @@
             "price": 3.9,
             "form": 5,
             "points": 59,
-            "ownership": 3.3,
+            "ownership": 3.4,
             "status": "a",
             "news": ""
           },
@@ -818,7 +818,7 @@
             "price": 7.9,
             "form": 2.8,
             "points": 71,
-            "ownership": 12.4,
+            "ownership": 12.5,
             "status": "a",
             "news": ""
           },
@@ -990,7 +990,7 @@
             "price": 8.1,
             "form": 3.7,
             "points": 81,
-            "ownership": 43.8,
+            "ownership": 43.7,
             "status": "a",
             "news": ""
           },
@@ -1033,7 +1033,7 @@
             "price": 6.7,
             "form": 1.7,
             "points": 86,
-            "ownership": 28,
+            "ownership": 27.9,
             "status": "a",
             "news": ""
           },
@@ -1078,7 +1078,7 @@
             "price": 6.9,
             "form": 3.2,
             "points": 67,
-            "ownership": 16.2,
+            "ownership": 16.3,
             "status": "a",
             "news": ""
           },
@@ -1164,7 +1164,7 @@
             "price": 6.9,
             "form": 4.5,
             "points": 83,
-            "ownership": 22.1,
+            "ownership": 22.2,
             "status": "a",
             "news": ""
           },
@@ -1298,7 +1298,7 @@
             "price": 6.6,
             "form": 6,
             "points": 91,
-            "ownership": 31.5,
+            "ownership": 31.6,
             "status": "a",
             "news": ""
           },
@@ -1472,7 +1472,7 @@
             "price": 7.6,
             "form": 4.3,
             "points": 74,
-            "ownership": 8.6,
+            "ownership": 8.7,
             "status": "a",
             "news": ""
           },
