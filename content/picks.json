@@ -1,7 +1,7 @@
 {
   "gw": 19,
   "deadline": "2027-01-01T18:30:00Z",
-  "createdAt": "2026-12-30T00:26:33.822Z",
+  "createdAt": "2026-12-30T06:32:00.316Z",
   "expertsGw": 18,
   "source": "2026-27-gw18-long",
   "chips": {
@@ -73,7 +73,7 @@
             "price": 6.2,
             "form": 1.8,
             "points": 74,
-            "ownership": 42.6,
+            "ownership": 42.7,
             "status": "a",
             "news": ""
           },
@@ -1033,7 +1033,7 @@
             "price": 6.7,
             "form": 1.7,
             "points": 86,
-            "ownership": 28.1,
+            "ownership": 28,
             "status": "a",
             "news": ""
           },
@@ -1429,7 +1429,7 @@
             "price": 9.1,
             "form": 1.7,
             "points": 78,
-            "ownership": 17.9,
+            "ownership": 18,
             "status": "a",
             "news": ""
           },
