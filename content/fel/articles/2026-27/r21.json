@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 21,
  "deadline": "2027-01-06T19:29:00.000Z",
- "updated": "2026-12-31T08:34:50.619Z",
+ "updated": "2026-12-31T08:43:03.095Z",
  "trades": 4,
- "reportAt": "2026-12-31T06:44:43.359Z",
+ "reportAt": "2026-12-31T08:43:03.095Z",
  "injuries": [
   {
    "id": 3984,
@@ -17,23 +17,13 @@
    "since": "2026-12-29T10:22:36.710Z"
   },
   {
-   "id": 3834,
-   "name": "Nadir Hifi",
-   "club": "PBB",
-   "pos": "G",
-   "chance": 0.6,
-   "popularity": 9,
-   "note": "Igrač je odmarao protiv ekipe Saint-Quentin 26. decembra.",
-   "since": "2026-12-28T09:08:11.063Z"
-  },
-  {
    "id": 3867,
    "name": "Kostas Papanikolaou",
    "club": "OLY",
    "pos": "F",
    "chance": 0,
    "popularity": 7,
-   "note": "Nije putovao za 20. kolo nakon što je propustio prethodne mečeve zbog bolesti i pozitivnog testa na koronavirus.",
+   "note": "Nije igrao u 18-20. kolu zbog bolesti i pozitivnog testa na koronavirus.",
    "since": "2026-12-29T15:21:48.418Z"
   },
   {
@@ -43,7 +33,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 6,
-   "note": "Igrač nije igrao u 18. i 19. kolu zbog povrede palca na nozi.",
+   "note": "Nije igrao od 18. do 20. kola zbog povrede palca na nozi.",
    "since": "2026-12-29T15:21:48.418Z"
   },
   {
@@ -77,26 +67,6 @@
    "since": null
   },
   {
-   "id": 3947,
-   "name": "Bryant Dunston",
-   "club": "OLY",
-   "pos": "C",
-   "chance": 0,
-   "popularity": 4,
-   "note": "Nije bio registrovan za 20. kolo, a propustio je i utakmicu u domaćoj ligi.",
-   "since": "2026-12-31T06:44:43.359Z"
-  },
-  {
-   "id": 12517,
-   "name": "Abdu Kone",
-   "club": "BAR",
-   "pos": "C",
-   "chance": 0,
-   "popularity": 4,
-   "note": "Nije igrao u 18. i 19. kolu odlukom trenera, a propustio je i meč domaćeg prvenstva.",
-   "since": "2026-12-31T06:44:43.359Z"
-  },
-  {
    "id": 4252,
    "name": "Jean Montero",
    "club": "OLY",
@@ -113,7 +83,7 @@
    "pos": "F",
    "chance": 0,
    "popularity": 3,
-   "note": "Našao se u sastavu za 20. kolo nakon oporavka od povrede zadnje lože iz 16. kola.",
+   "note": "Bio je u sastavu za 20. kolo ali nije igrao zbog povrede zadnje lože.",
    "since": null
   },
   {
@@ -121,10 +91,10 @@
    "name": "Bruno Fernando",
    "club": "EFS",
    "pos": "C",
-   "chance": 0,
+   "chance": 0.6,
    "popularity": 3,
-   "note": "Razlog odsustva nije saopšten.",
-   "since": "2026-12-31T06:44:43.359Z"
+   "note": "Nije igrao u 20. kolu iz nepoznatih razloga.",
+   "since": "2026-12-31T08:43:03.095Z"
   },
   {
    "id": 3787,
@@ -161,10 +131,10 @@
    "name": "Kilian Fischer",
    "club": "BAY",
    "pos": "F",
-   "chance": 0,
+   "chance": 0.25,
    "popularity": 3,
-   "note": "Nije igrao od 2. do 19. kola odlukom trenera.",
-   "since": "2026-12-31T06:44:43.359Z"
+   "note": "Nije igrao od 2. do 20. kola odlukom trenera.",
+   "since": "2026-12-31T08:43:03.095Z"
   },
   {
    "id": 7209,
@@ -187,23 +157,13 @@
    "since": null
   },
   {
-   "id": 4688,
-   "name": "Lonnie Walker IV",
-   "club": "BJK",
-   "pos": "G",
-   "chance": 0.6,
-   "popularity": 1,
-   "note": "Vratio se u sastav posle pauze, a propustio je i utakmicu u domaćoj ligi.",
-   "since": "2026-12-29T02:55:36.705Z"
-  },
-  {
    "id": 3874,
    "name": "Tyler Dorsey",
    "club": "OLY",
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Nije putovao za 20. kolo nakon što je zbog suspenzije i odluke trenera propustio mečeve od 13. do 19. kola.",
+   "note": "Nije igrao od 13. do 20. kola zbog suspenzije i odluke trenera.",
    "since": null
   },
   {
@@ -233,7 +193,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Kao novo pojačanje se uklapa u tim i nije putovao, ali se prema rečima Barcokasa očekuje u 20. kolu.",
+   "note": "Nije igrao u 20. kolu jer se uklapa u tim, a očekuje se u 21. kolu.",
    "since": "2026-12-28T09:08:11.063Z"
   },
   {
@@ -243,7 +203,7 @@
    "pos": "G",
    "chance": 0,
    "popularity": 1,
-   "note": "Propustio je 20. kolo pošto je iznet sa terena u prošlom kolu nakon strašnog pada.",
+   "note": "Nije igrao u 20. kolu nakon što je iznet sa terena zbog strašnog pada.",
    "since": "2026-12-31T06:44:43.359Z"
   },
   {
@@ -255,16 +215,6 @@
    "popularity": 1,
    "note": "Nije igrao u 19. i 20. kolu zbog oporavka, propustivši takođe meč u domaćoj ligi.",
    "since": "2026-12-29T17:23:14.254Z"
-  },
-  {
-   "id": 8762,
-   "name": "Jared Rhoden",
-   "club": "PBB",
-   "pos": "G",
-   "chance": 0.6,
-   "popularity": 1,
-   "note": "Propustio je 17. do 19. kolo iz nepoznatih razloga, ali je igrao u domaćoj ligi.",
-   "since": null
   },
   {
    "id": 3917,
@@ -293,7 +243,7 @@
    "pos": "F",
    "chance": 0.6,
    "popularity": 1,
-   "note": "Našao se u timu za 20. kolo uprkos ranijoj povredi desne ruke i pauzi u domaćoj ligi.",
+   "note": "Igrao je osam minuta u 20. kolu nakon povrede desne ruke.",
    "since": "2026-12-29T02:55:36.705Z"
   },
   {
@@ -666,6 +616,29 @@
      "sphere": false
     },
     {
+     "id": 3834,
+     "name": "Nadir Hifi",
+     "pos": "G",
+     "club": "PBB",
+     "price": 16.7,
+     "day": 2,
+     "popularity": 9,
+     "number": "2",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/PBB.png?v=5",
+     "color": "#FFFFFF",
+     "season": 20.3,
+     "last10": 19.1,
+     "last5": 18,
+     "games": 17,
+     "chance": 1,
+     "points": 17.7,
+     "opponent": "ZAL",
+     "home": false,
+     "win": 0.35,
+     "real": false,
+     "sphere": false
+    },
+    {
      "id": 3795,
      "name": "TJ Shorts",
      "pos": "G",
@@ -685,29 +658,6 @@
      "opponent": "PAR",
      "home": true,
      "win": 0.73,
-     "real": false,
-     "sphere": false
-    },
-    {
-     "id": 7217,
-     "name": "Tyson Carter",
-     "pos": "G",
-     "club": "CZV",
-     "price": 9.7,
-     "day": 3,
-     "popularity": 11,
-     "number": "11",
-     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/CZV.png?v=5",
-     "color": "#997838",
-     "season": 12,
-     "last10": 15.1,
-     "last5": 17.2,
-     "games": 20,
-     "chance": 1,
-     "points": 16.4,
-     "opponent": "ASV",
-     "home": true,
-     "win": 0.9,
      "real": false,
      "sphere": false
     }
@@ -1020,25 +970,25 @@
      "sphere": false
     },
     {
-     "id": 4246,
-     "name": "Semi Ojeleye",
+     "id": 11502,
+     "name": "Olivier Nkamhoua",
      "pos": "F",
-     "club": "CZV",
-     "price": 7.4,
-     "day": 3,
-     "popularity": 3,
-     "number": "37",
-     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/CZV.png?v=5",
-     "color": "#997838",
-     "season": 8.8,
-     "last10": 6.3,
-     "last5": 10.3,
+     "club": "BAR",
+     "price": 7.1,
+     "day": 1,
+     "popularity": 1,
+     "number": "13",
+     "jersey": "https://fantaking-assets.dunkest.com/euroleague-fantasy-challenge/images/jerseys/players/euroleague/BAR.png?v=5",
+     "color": "#F4AA00",
+     "season": 7.7,
+     "last10": 9.1,
+     "last5": 10.5,
      "games": 18,
      "chance": 1,
-     "points": 9.1,
-     "opponent": "ASV",
+     "points": 9.6,
+     "opponent": "BJK",
      "home": true,
-     "win": 0.9,
+     "win": 0.73,
      "real": false,
      "sphere": false
     }
@@ -1832,8 +1782,8 @@
     "last10": 19.1,
     "last5": 18,
     "games": 17,
-    "chance": 0.6,
-    "points": 10.6,
+    "chance": 1,
+    "points": 17.7,
     "opponent": "ZAL",
     "home": false,
     "win": 0.35,
