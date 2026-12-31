@@ -1,0 +1,1189 @@
+{
+  "season": "2026-27",
+  "gw": 19,
+  "deadline": "2027-01-01T18:30:00Z",
+  "late": false,
+  "video": {
+    "id": "utqKTA-Hpo0",
+    "title": "FPL GW19 EXPERT Transfer Trends & Free Hit Team! 🧠 100 Experts Reveal Gameweek 19 Team Plans",
+    "publishedAt": "2026-12-31T20:36:04+00:00",
+    "gw": 19,
+    "kind": "long"
+  },
+  "createdAt": "2026-12-31T20:47:57.780Z",
+  "in": [
+    {
+      "player": {
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "pos": "FWD",
+        "price": 7.8,
+        "form": 3.8,
+        "points": 70,
+        "ownership": 38.7,
+        "status": "a",
+        "news": ""
+      },
+      "count": 15,
+      "percent": 37
+    },
+    {
+      "player": {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
+        "pos": "MID",
+        "price": 8,
+        "form": 6.3,
+        "points": 105,
+        "ownership": 37.4,
+        "status": "a",
+        "news": ""
+      },
+      "count": 14,
+      "percent": 76
+    },
+    {
+      "player": {
+        "id": 362,
+        "name": "Jacquet",
+        "club": "LIV",
+        "pos": "DEF",
+        "price": 5.3,
+        "form": 3.2,
+        "points": 73,
+        "ownership": 11.1,
+        "status": "a",
+        "news": ""
+      },
+      "count": 11,
+      "percent": 49
+    },
+    {
+      "player": {
+        "id": 368,
+        "name": "Szoboszlai",
+        "club": "LIV",
+        "pos": "MID",
+        "price": 6.9,
+        "form": 5,
+        "points": 78,
+        "ownership": 17.3,
+        "status": "a",
+        "news": ""
+      },
+      "count": 7,
+      "percent": 18
+    },
+    {
+      "player": {
+        "id": 453,
+        "name": "Barnes",
+        "club": "NEW",
+        "pos": "MID",
+        "price": 6.8,
+        "form": 9.2,
+        "points": 115,
+        "ownership": 30.2,
+        "status": "a",
+        "news": ""
+      },
+      "count": 5,
+      "percent": 49
+    },
+    {
+      "player": {
+        "id": 480,
+        "name": "Gibbs-White",
+        "club": "NFO",
+        "pos": "MID",
+        "price": 7.9,
+        "form": 4.3,
+        "points": 80,
+        "ownership": 12.8,
+        "status": "a",
+        "news": ""
+      },
+      "count": 3,
+      "percent": 37
+    },
+    {
+      "player": {
+        "id": 40,
+        "name": "Rogers",
+        "club": "CHE",
+        "pos": "MID",
+        "price": 8.1,
+        "form": 6.3,
+        "points": 97,
+        "ownership": 44.6,
+        "status": "a",
+        "news": ""
+      },
+      "count": 2,
+      "percent": 75
+    },
+    {
+      "player": {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "club": "LEE",
+        "pos": "FWD",
+        "price": 6.6,
+        "form": 6,
+        "points": 91,
+        "ownership": 32.3,
+        "status": "a",
+        "news": ""
+      },
+      "count": 2,
+      "percent": 55
+    },
+    {
+      "player": {
+        "id": 277,
+        "name": "Egan",
+        "club": "HUL",
+        "pos": "DEF",
+        "price": 3.9,
+        "form": 4,
+        "points": 62,
+        "ownership": 5.4,
+        "status": "a",
+        "news": ""
+      },
+      "count": 2,
+      "percent": 16
+    },
+    {
+      "player": {
+        "id": 53,
+        "name": "Manzambi",
+        "club": "AVL",
+        "pos": "MID",
+        "price": 6.4,
+        "form": 6.2,
+        "points": 87,
+        "ownership": 12.8,
+        "status": "a",
+        "news": ""
+      },
+      "count": 2,
+      "percent": 13
+    }
+  ],
+  "out": [
+    {
+      "player": {
+        "id": 68,
+        "name": "Tavernier",
+        "club": "BOU",
+        "pos": "MID",
+        "price": 6.6,
+        "form": 1.8,
+        "points": 87,
+        "ownership": 24.1,
+        "status": "a",
+        "news": ""
+      },
+      "count": 15,
+      "percent": 45
+    },
+    {
+      "player": {
+        "id": 154,
+        "name": "Palmer",
+        "club": "CHE",
+        "pos": "MID",
+        "price": 9.5,
+        "form": 4,
+        "points": 75,
+        "ownership": 16.2,
+        "status": "a",
+        "news": ""
+      },
+      "count": 9,
+      "percent": 29
+    },
+    {
+      "player": {
+        "id": 249,
+        "name": "Barry",
+        "club": "EVE",
+        "pos": "FWD",
+        "price": 5.6,
+        "form": 3.3,
+        "points": 79,
+        "ownership": 8.9,
+        "status": "a",
+        "news": ""
+      },
+      "count": 5,
+      "percent": 38
+    },
+    {
+      "player": {
+        "id": 166,
+        "name": "N.Jackson",
+        "club": "AVL",
+        "pos": "FWD",
+        "price": 7,
+        "form": 6,
+        "points": 94,
+        "ownership": 29.2,
+        "status": "a",
+        "news": ""
+      },
+      "count": 5,
+      "percent": 28
+    },
+    {
+      "player": {
+        "id": 60,
+        "name": "Hill",
+        "club": "BOU",
+        "pos": "DEF",
+        "price": 6,
+        "form": 4.3,
+        "points": 86,
+        "ownership": 11.8,
+        "status": "d",
+        "news": "Head injury - 75% chance of playing"
+      },
+      "count": 4,
+      "percent": 33
+    },
+    {
+      "player": {
+        "id": 426,
+        "name": "B.Fernandes",
+        "club": "MUN",
+        "pos": "MID",
+        "price": 11.8,
+        "form": 8.2,
+        "points": 100,
+        "ownership": 22,
+        "status": "a",
+        "news": ""
+      },
+      "count": 3,
+      "percent": 10
+    },
+    {
+      "player": {
+        "id": 504,
+        "name": "Vuskovic",
+        "club": "BHA",
+        "pos": "DEF",
+        "price": 5.7,
+        "form": 6,
+        "points": 107,
+        "ownership": 15.6,
+        "status": "a",
+        "news": ""
+      },
+      "count": 3,
+      "percent": 9
+    },
+    {
+      "player": {
+        "id": 106,
+        "name": "Thiago",
+        "club": "BRE",
+        "pos": "FWD",
+        "price": 8,
+        "form": 5.5,
+        "points": 63,
+        "ownership": 13.4,
+        "status": "a",
+        "news": ""
+      },
+      "count": 3,
+      "percent": 5
+    },
+    {
+      "player": {
+        "id": 379,
+        "name": "Isak",
+        "club": "LIV",
+        "pos": "FWD",
+        "price": 9.1,
+        "form": 2,
+        "points": 80,
+        "ownership": 17.7,
+        "status": "a",
+        "news": ""
+      },
+      "count": 2,
+      "percent": 15
+    },
+    {
+      "player": {
+        "id": 1,
+        "name": "Raya",
+        "club": "ARS",
+        "pos": "GK",
+        "price": 6.2,
+        "form": 2.2,
+        "points": 76,
+        "ownership": 42.8,
+        "status": "a",
+        "news": ""
+      },
+      "count": 2,
+      "percent": 4
+    }
+  ],
+  "template": [
+    {
+      "player": {
+        "id": 411,
+        "name": "Haaland",
+        "club": "MCI",
+        "pos": "FWD",
+        "price": 15.9,
+        "form": 7.8,
+        "points": 128,
+        "ownership": 78.9,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 93
+    },
+    {
+      "player": {
+        "id": 115,
+        "name": "De Cuyper",
+        "club": "BHA",
+        "pos": "DEF",
+        "price": 5.9,
+        "form": 6.5,
+        "points": 117,
+        "ownership": 56.8,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 85
+    },
+    {
+      "player": {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
+        "pos": "MID",
+        "price": 8,
+        "form": 6.3,
+        "points": 105,
+        "ownership": 37.4,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 76
+    },
+    {
+      "player": {
+        "id": 40,
+        "name": "Rogers",
+        "club": "CHE",
+        "pos": "MID",
+        "price": 8.1,
+        "form": 6.3,
+        "points": 97,
+        "ownership": 44.6,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 75
+    },
+    {
+      "player": {
+        "id": 124,
+        "name": "Groß",
+        "club": "BHA",
+        "pos": "MID",
+        "price": 6.4,
+        "form": 5.3,
+        "points": 108,
+        "ownership": 49.3,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 70
+    },
+    {
+      "player": {
+        "id": 334,
+        "name": "Muharemović",
+        "club": "LEE",
+        "pos": "DEF",
+        "price": 5.5,
+        "form": 4.3,
+        "points": 92,
+        "ownership": 17.5,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 62
+    },
+    {
+      "player": {
+        "id": 106,
+        "name": "Thiago",
+        "club": "BRE",
+        "pos": "FWD",
+        "price": 8,
+        "form": 5.5,
+        "points": 63,
+        "ownership": 13.4,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 59
+    },
+    {
+      "player": {
+        "id": 566,
+        "name": "Silva",
+        "club": "BOU",
+        "pos": "DEF",
+        "price": 5.3,
+        "form": 5.5,
+        "points": 85,
+        "ownership": 8,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 56
+    },
+    {
+      "player": {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "club": "LEE",
+        "pos": "FWD",
+        "price": 6.6,
+        "form": 6,
+        "points": 91,
+        "ownership": 32.3,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 55
+    },
+    {
+      "player": {
+        "id": 362,
+        "name": "Jacquet",
+        "club": "LIV",
+        "pos": "DEF",
+        "price": 5.3,
+        "form": 3.2,
+        "points": 73,
+        "ownership": 11.1,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 49
+    },
+    {
+      "player": {
+        "id": 453,
+        "name": "Barnes",
+        "club": "NEW",
+        "pos": "MID",
+        "price": 6.8,
+        "form": 9.2,
+        "points": 115,
+        "ownership": 30.2,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 49
+    },
+    {
+      "player": {
+        "id": 1,
+        "name": "Raya",
+        "club": "ARS",
+        "pos": "GK",
+        "price": 6.2,
+        "form": 2.2,
+        "points": 76,
+        "ownership": 42.8,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 43
+    },
+    {
+      "player": {
+        "id": 496,
+        "name": "Kinsky",
+        "club": "TOT",
+        "pos": "GK",
+        "price": 4.5,
+        "form": 3.5,
+        "points": 74,
+        "ownership": 16,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 43
+    },
+    {
+      "player": {
+        "id": 480,
+        "name": "Gibbs-White",
+        "club": "NFO",
+        "pos": "MID",
+        "price": 7.9,
+        "form": 4.3,
+        "points": 80,
+        "ownership": 12.8,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 37
+    },
+    {
+      "player": {
+        "id": 504,
+        "name": "Vuskovic",
+        "club": "BHA",
+        "pos": "DEF",
+        "price": 5.7,
+        "form": 6,
+        "points": 107,
+        "ownership": 15.6,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 30
+    }
+  ],
+  "captains": [
+    {
+      "player": {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
+        "pos": "MID",
+        "price": 8,
+        "form": 6.3,
+        "points": 105,
+        "ownership": 37.4,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 49
+    },
+    {
+      "player": {
+        "id": 411,
+        "name": "Haaland",
+        "club": "MCI",
+        "pos": "FWD",
+        "price": 15.9,
+        "form": 7.8,
+        "points": 128,
+        "ownership": 78.9,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 38
+    },
+    {
+      "player": {
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "pos": "FWD",
+        "price": 7.8,
+        "form": 3.8,
+        "points": 70,
+        "ownership": 38.7,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 4
+    },
+    {
+      "player": {
+        "id": 106,
+        "name": "Thiago",
+        "club": "BRE",
+        "pos": "FWD",
+        "price": 8,
+        "form": 5.5,
+        "points": 63,
+        "ownership": 13.4,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 4
+    },
+    {
+      "player": {
+        "id": 379,
+        "name": "Isak",
+        "club": "LIV",
+        "pos": "FWD",
+        "price": 9.1,
+        "form": 2,
+        "points": 80,
+        "ownership": 17.7,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 2
+    },
+    {
+      "player": {
+        "id": 26,
+        "name": "Havertz",
+        "club": "ARS",
+        "pos": "FWD",
+        "price": 7.6,
+        "form": 5.2,
+        "points": 79,
+        "ownership": 9.3,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 1
+    },
+    {
+      "player": {
+        "id": 480,
+        "name": "Gibbs-White",
+        "club": "NFO",
+        "pos": "MID",
+        "price": 7.9,
+        "form": 4.3,
+        "points": 80,
+        "ownership": 12.8,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 1
+    },
+    {
+      "player": {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "club": "LEE",
+        "pos": "FWD",
+        "price": 6.6,
+        "form": 6,
+        "points": 91,
+        "ownership": 32.3,
+        "status": "a",
+        "news": ""
+      },
+      "percent": 1
+    }
+  ],
+  "chips": [
+    {
+      "chip": "Bench Boost",
+      "percent": 1
+    },
+    {
+      "chip": "Triple Captain",
+      "percent": 1
+    },
+    {
+      "chip": "Free Hit",
+      "percent": 15
+    },
+    {
+      "chip": "Wildcard",
+      "percent": 3
+    }
+  ],
+  "chipPlans": [],
+  "recommended": [
+    {
+      "out": {
+        "id": 68,
+        "name": "Tavernier",
+        "club": "BOU",
+        "pos": "MID",
+        "price": 6.6,
+        "form": 1.8,
+        "points": 87,
+        "ownership": 24.1,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
+        "pos": "MID",
+        "price": 8,
+        "form": 6.3,
+        "points": 105,
+        "ownership": 37.4,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "HIGH"
+    },
+    {
+      "out": {
+        "id": 249,
+        "name": "Barry",
+        "club": "EVE",
+        "pos": "FWD",
+        "price": 5.6,
+        "form": 3.3,
+        "points": 79,
+        "ownership": 8.9,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "pos": "FWD",
+        "price": 7.8,
+        "form": 3.8,
+        "points": 70,
+        "ownership": 38.7,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "HIGH"
+    },
+    {
+      "out": {
+        "id": 68,
+        "name": "Tavernier",
+        "club": "BOU",
+        "pos": "MID",
+        "price": 6.6,
+        "form": 1.8,
+        "points": 87,
+        "ownership": 24.1,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 453,
+        "name": "Barnes",
+        "club": "NEW",
+        "pos": "MID",
+        "price": 6.8,
+        "form": 9.2,
+        "points": 115,
+        "ownership": 30.2,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "MEDIUM"
+    },
+    {
+      "out": {
+        "id": 68,
+        "name": "Tavernier",
+        "club": "BOU",
+        "pos": "MID",
+        "price": 6.6,
+        "form": 1.8,
+        "points": 87,
+        "ownership": 24.1,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 368,
+        "name": "Szoboszlai",
+        "club": "LIV",
+        "pos": "MID",
+        "price": 6.9,
+        "form": 5,
+        "points": 78,
+        "ownership": 17.3,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "MEDIUM"
+    },
+    {
+      "out": {
+        "id": 60,
+        "name": "Hill",
+        "club": "BOU",
+        "pos": "DEF",
+        "price": 6,
+        "form": 4.3,
+        "points": 86,
+        "ownership": 11.8,
+        "status": "d",
+        "news": "Head injury - 75% chance of playing"
+      },
+      "in": {
+        "id": 362,
+        "name": "Jacquet",
+        "club": "LIV",
+        "pos": "DEF",
+        "price": 5.3,
+        "form": 3.2,
+        "points": 73,
+        "ownership": 11.1,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "MEDIUM"
+    },
+    {
+      "out": {
+        "id": 154,
+        "name": "Palmer",
+        "club": "CHE",
+        "pos": "MID",
+        "price": 9.5,
+        "form": 4,
+        "points": 75,
+        "ownership": 16.2,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 366,
+        "name": "Wirtz",
+        "club": "LIV",
+        "pos": "MID",
+        "price": 8,
+        "form": 6.3,
+        "points": 105,
+        "ownership": 37.4,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "MEDIUM"
+    },
+    {
+      "out": {
+        "id": 166,
+        "name": "N.Jackson",
+        "club": "AVL",
+        "pos": "FWD",
+        "price": 7,
+        "form": 6,
+        "points": 94,
+        "ownership": 29.2,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "pos": "FWD",
+        "price": 7.8,
+        "form": 3.8,
+        "points": 70,
+        "ownership": 38.7,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "MEDIUM"
+    },
+    {
+      "out": {
+        "id": 379,
+        "name": "Isak",
+        "club": "LIV",
+        "pos": "FWD",
+        "price": 9.1,
+        "form": 2,
+        "points": 80,
+        "ownership": 17.7,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "pos": "FWD",
+        "price": 7.8,
+        "form": 3.8,
+        "points": 70,
+        "ownership": 38.7,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "LOW"
+    },
+    {
+      "out": {
+        "id": 504,
+        "name": "Vuskovic",
+        "club": "BHA",
+        "pos": "DEF",
+        "price": 5.7,
+        "form": 6,
+        "points": 107,
+        "ownership": 15.6,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 362,
+        "name": "Jacquet",
+        "club": "LIV",
+        "pos": "DEF",
+        "price": 5.3,
+        "form": 3.2,
+        "points": 73,
+        "ownership": 11.1,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "LOW"
+    },
+    {
+      "out": {
+        "id": 106,
+        "name": "Thiago",
+        "club": "BRE",
+        "pos": "FWD",
+        "price": 8,
+        "form": 5.5,
+        "points": 63,
+        "ownership": 13.4,
+        "status": "a",
+        "news": ""
+      },
+      "in": {
+        "id": 165,
+        "name": "João Pedro",
+        "club": "CHE",
+        "pos": "FWD",
+        "price": 7.8,
+        "form": 3.8,
+        "points": 70,
+        "ownership": 38.7,
+        "status": "a",
+        "news": ""
+      },
+      "priority": "LOW"
+    }
+  ],
+  "deadlines": [
+    {
+      "gw": 1,
+      "at": "2026-08-21T17:30:00Z"
+    },
+    {
+      "gw": 2,
+      "at": "2026-08-28T17:30:00Z"
+    },
+    {
+      "gw": 3,
+      "at": "2026-09-04T17:30:00Z"
+    },
+    {
+      "gw": 4,
+      "at": "2026-09-12T12:30:00Z"
+    },
+    {
+      "gw": 5,
+      "at": "2026-09-18T17:30:00Z"
+    },
+    {
+      "gw": 6,
+      "at": "2026-10-10T10:00:00Z"
+    },
+    {
+      "gw": 7,
+      "at": "2026-10-17T10:00:00Z"
+    },
+    {
+      "gw": 8,
+      "at": "2026-10-23T17:30:00Z"
+    },
+    {
+      "gw": 9,
+      "at": "2026-10-31T11:00:00Z"
+    },
+    {
+      "gw": 10,
+      "at": "2026-11-06T18:30:00Z"
+    },
+    {
+      "gw": 11,
+      "at": "2026-11-21T11:00:00Z"
+    },
+    {
+      "gw": 12,
+      "at": "2026-11-27T18:30:00Z"
+    },
+    {
+      "gw": 13,
+      "at": "2026-12-01T18:30:00Z"
+    },
+    {
+      "gw": 14,
+      "at": "2026-12-05T11:00:00Z"
+    },
+    {
+      "gw": 15,
+      "at": "2026-12-12T13:30:00Z"
+    },
+    {
+      "gw": 16,
+      "at": "2026-12-19T11:00:00Z"
+    },
+    {
+      "gw": 17,
+      "at": "2026-12-26T11:00:00Z"
+    },
+    {
+      "gw": 18,
+      "at": "2026-12-29T18:00:00Z"
+    },
+    {
+      "gw": 19,
+      "at": "2027-01-01T18:30:00Z"
+    },
+    {
+      "gw": 20,
+      "at": "2027-01-05T18:00:00Z"
+    },
+    {
+      "gw": 21,
+      "at": "2027-01-16T11:00:00Z"
+    },
+    {
+      "gw": 22,
+      "at": "2027-01-23T13:30:00Z"
+    },
+    {
+      "gw": 23,
+      "at": "2027-01-30T11:00:00Z"
+    },
+    {
+      "gw": 24,
+      "at": "2027-02-05T18:30:00Z"
+    },
+    {
+      "gw": 25,
+      "at": "2027-02-09T18:00:00Z"
+    },
+    {
+      "gw": 26,
+      "at": "2027-02-20T11:00:00Z"
+    },
+    {
+      "gw": 27,
+      "at": "2027-02-26T18:30:00Z"
+    },
+    {
+      "gw": 28,
+      "at": "2027-03-03T18:30:00Z"
+    },
+    {
+      "gw": 29,
+      "at": "2027-03-13T13:30:00Z"
+    },
+    {
+      "gw": 30,
+      "at": "2027-03-20T13:30:00Z"
+    },
+    {
+      "gw": 31,
+      "at": "2027-04-10T12:30:00Z"
+    },
+    {
+      "gw": 32,
+      "at": "2027-04-17T12:30:00Z"
+    },
+    {
+      "gw": 33,
+      "at": "2027-04-24T12:30:00Z"
+    },
+    {
+      "gw": 34,
+      "at": "2027-05-01T12:30:00Z"
+    },
+    {
+      "gw": 35,
+      "at": "2027-05-08T12:30:00Z"
+    },
+    {
+      "gw": 36,
+      "at": "2027-05-15T12:30:00Z"
+    },
+    {
+      "gw": 37,
+      "at": "2027-05-23T12:30:00Z"
+    },
+    {
+      "gw": 38,
+      "at": "2027-05-30T13:30:00Z"
+    }
+  ],
+  "unmatched": [],
+  "chipAdvice": {
+    "gw": 19,
+    "expertsGw": 19,
+    "personal": true,
+    "now": [
+      {
+        "name": "3xc",
+        "until": 19,
+        "verdict": "play",
+        "gw": 19,
+        "reason": "expires",
+        "experts": 1,
+        "missing": 0,
+        "close": false,
+        "options": [
+          {
+            "gw": 19,
+            "points": 5.7,
+            "player": {
+              "id": 411,
+              "name": "Haaland",
+              "club": "MCI",
+              "pos": "FWD",
+              "price": 15.9,
+              "form": 7.8,
+              "points": 128,
+              "ownership": 78.9,
+              "status": "a",
+              "news": ""
+            },
+            "matches": [
+              {
+                "gw": 19,
+                "opponent": "TOT",
+                "home": true,
+                "difficulty": 3
+              }
+            ],
+            "captain": 38,
+            "doubles": 0,
+            "missing": 0
+          }
+        ],
+        "plans": []
+      }
+    ],
+    "next": {
+      "from": 20,
+      "names": [
+        "3xc",
+        "bboost",
+        "freehit",
+        "wildcard"
+      ]
+    }
+  }
+}

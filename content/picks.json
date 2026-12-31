@@ -1,12 +1,12 @@
 {
   "gw": 19,
   "deadline": "2027-01-01T18:30:00Z",
-  "createdAt": "2026-12-31T18:47:04.083Z",
-  "expertsGw": 18,
-  "source": "2026-27-gw18-long",
+  "createdAt": "2026-12-31T20:59:02.345Z",
+  "expertsGw": 19,
+  "source": "2026-27-gw19-long",
   "chips": {
     "gw": 19,
-    "expertsGw": 18,
+    "expertsGw": 19,
     "personal": true,
     "now": [
       {
@@ -15,7 +15,7 @@
         "verdict": "play",
         "gw": 19,
         "reason": "expires",
-        "experts": 0,
+        "experts": 1,
         "missing": 0,
         "close": false,
         "options": [
@@ -30,7 +30,7 @@
               "price": 15.9,
               "form": 7.8,
               "points": 128,
-              "ownership": 79,
+              "ownership": 78.9,
               "status": "a",
               "news": ""
             },
@@ -42,7 +42,7 @@
                 "difficulty": 3
               }
             ],
-            "captain": 84,
+            "captain": 38,
             "doubles": 0,
             "missing": 0
           }
@@ -103,8 +103,8 @@
               "difficulty": 3
             }
           ],
-          "experts": 48,
-          "sold": null,
+          "experts": 43,
+          "sold": 2,
           "beats": 1
         },
         {
@@ -116,7 +116,7 @@
             "price": 4.5,
             "form": 3.5,
             "points": 74,
-            "ownership": 16.1,
+            "ownership": 16,
             "status": "a",
             "news": ""
           },
@@ -146,7 +146,7 @@
               "difficulty": 3
             }
           ],
-          "experts": 47,
+          "experts": 43,
           "sold": null,
           "beats": 0
         }
@@ -192,7 +192,7 @@
             }
           ],
           "experts": null,
-          "sold": 2,
+          "sold": null,
           "beats": 2
         },
         {
@@ -411,7 +411,7 @@
               "difficulty": 2
             }
           ],
-          "experts": 62,
+          "experts": 56,
           "sold": null,
           "beats": 4
         },
@@ -454,7 +454,7 @@
               "difficulty": 3
             }
           ],
-          "experts": 68,
+          "experts": 62,
           "sold": null,
           "beats": 3
         },
@@ -467,7 +467,7 @@
             "price": 5.3,
             "form": 3.2,
             "points": 73,
-            "ownership": 10.9,
+            "ownership": 11.1,
             "status": "a",
             "news": ""
           },
@@ -497,7 +497,7 @@
               "difficulty": 2
             }
           ],
-          "experts": 45,
+          "experts": 49,
           "sold": null,
           "beats": 2
         },
@@ -510,7 +510,7 @@
             "price": 5.9,
             "form": 6.5,
             "points": 117,
-            "ownership": 56.9,
+            "ownership": 56.8,
             "status": "a",
             "news": ""
           },
@@ -540,7 +540,7 @@
               "difficulty": 4
             }
           ],
-          "experts": 86,
+          "experts": 85,
           "sold": null,
           "beats": 1
         },
@@ -583,8 +583,8 @@
               "difficulty": 4
             }
           ],
-          "experts": 38,
-          "sold": 1,
+          "experts": 30,
+          "sold": 3,
           "beats": 0
         }
       ],
@@ -641,7 +641,7 @@
             "price": 4.9,
             "form": 4,
             "points": 91,
-            "ownership": 13.1,
+            "ownership": 13.2,
             "status": "a",
             "news": ""
           },
@@ -684,7 +684,7 @@
             "price": 4.5,
             "form": 6.2,
             "points": 75,
-            "ownership": 1.9,
+            "ownership": 2,
             "status": "a",
             "news": ""
           },
@@ -727,7 +727,7 @@
             "price": 3.9,
             "form": 5,
             "points": 59,
-            "ownership": 3.5,
+            "ownership": 3.6,
             "status": "a",
             "news": ""
           },
@@ -848,9 +848,9 @@
               "difficulty": 5
             }
           ],
-          "experts": 50,
-          "sold": 1,
-          "beats": 5
+          "experts": 37,
+          "sold": null,
+          "beats": 4
         },
         {
           "player": {
@@ -891,9 +891,9 @@
               "difficulty": 4
             }
           ],
-          "experts": 75,
+          "experts": 70,
           "sold": null,
-          "beats": 4
+          "beats": 3
         },
         {
           "player": {
@@ -904,7 +904,7 @@
             "price": 8,
             "form": 6.3,
             "points": 105,
-            "ownership": 37.2,
+            "ownership": 37.4,
             "status": "a",
             "news": ""
           },
@@ -934,9 +934,9 @@
               "difficulty": 2
             }
           ],
-          "experts": 74,
-          "sold": 1,
-          "beats": 3
+          "experts": 76,
+          "sold": null,
+          "beats": 2
         },
         {
           "player": {
@@ -977,9 +977,9 @@
               "difficulty": 2
             }
           ],
-          "experts": 32,
+          "experts": 49,
           "sold": null,
-          "beats": 2
+          "beats": 1
         },
         {
           "player": {
@@ -1020,51 +1020,8 @@
               "difficulty": 2
             }
           ],
-          "experts": 67,
+          "experts": 75,
           "sold": null,
-          "beats": 1
-        },
-        {
-          "player": {
-            "id": 68,
-            "name": "Tavernier",
-            "club": "BOU",
-            "pos": "MID",
-            "price": 6.6,
-            "form": 1.8,
-            "points": 87,
-            "ownership": 24.3,
-            "status": "a",
-            "news": ""
-          },
-          "points": 3.7,
-          "xg": 0.18,
-          "xa": 0.19,
-          "cleanSheet": 24,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "AVL",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "BHA",
-              "home": false,
-              "difficulty": 4
-            },
-            {
-              "gw": 21,
-              "opponent": "IPS",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "experts": 53,
-          "sold": 3,
           "beats": 0
         }
       ],
@@ -1078,7 +1035,7 @@
             "price": 6.9,
             "form": 5,
             "points": 78,
-            "ownership": 17.2,
+            "ownership": 17.3,
             "status": "a",
             "news": ""
           },
@@ -1108,9 +1065,9 @@
               "difficulty": 2
             }
           ],
-          "experts": null,
+          "experts": 18,
           "sold": null,
-          "beats": 5
+          "beats": 4
         },
         {
           "player": {
@@ -1152,8 +1109,8 @@
             }
           ],
           "experts": null,
-          "sold": null,
-          "beats": 4
+          "sold": 3,
+          "beats": 3
         },
         {
           "player": {
@@ -1164,7 +1121,7 @@
             "price": 6.9,
             "form": 5.2,
             "points": 87,
-            "ownership": 22.7,
+            "ownership": 22.8,
             "status": "a",
             "news": ""
           },
@@ -1194,9 +1151,9 @@
               "difficulty": 3
             }
           ],
-          "experts": 14,
+          "experts": null,
           "sold": null,
-          "beats": 3
+          "beats": 2
         },
         {
           "player": {
@@ -1239,7 +1196,7 @@
           ],
           "experts": null,
           "sold": null,
-          "beats": 2
+          "beats": 1
         },
         {
           "player": {
@@ -1282,7 +1239,7 @@
           ],
           "experts": null,
           "sold": null,
-          "beats": 2
+          "beats": 1
         }
       ]
     },
@@ -1328,9 +1285,9 @@
               "difficulty": 4
             }
           ],
-          "experts": 53,
-          "sold": 1,
-          "beats": 2
+          "experts": 59,
+          "sold": 3,
+          "beats": 3
         },
         {
           "player": {
@@ -1341,7 +1298,7 @@
             "price": 15.9,
             "form": 7.8,
             "points": 128,
-            "ownership": 79,
+            "ownership": 78.9,
             "status": "a",
             "news": ""
           },
@@ -1371,9 +1328,9 @@
               "difficulty": 2
             }
           ],
-          "experts": 97,
+          "experts": 93,
           "sold": null,
-          "beats": 1
+          "beats": 2
         },
         {
           "player": {
@@ -1414,7 +1371,50 @@
               "difficulty": 3
             }
           ],
-          "experts": 56,
+          "experts": 55,
+          "sold": null,
+          "beats": 1
+        },
+        {
+          "player": {
+            "id": 165,
+            "name": "João Pedro",
+            "club": "CHE",
+            "pos": "FWD",
+            "price": 7.8,
+            "form": 3.8,
+            "points": 70,
+            "ownership": 38.8,
+            "status": "a",
+            "news": ""
+          },
+          "points": 1.6,
+          "xg": 0.2,
+          "xa": 0.02,
+          "cleanSheet": 31,
+          "matches": [
+            {
+              "gw": 19,
+              "opponent": "NEW",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 20,
+              "opponent": "CRY",
+              "home": false,
+              "difficulty": 2
+            },
+            {
+              "gw": 21,
+              "opponent": "SUN",
+              "home": true,
+              "difficulty": 2
+            }
+          ],
+          "experts": 37,
           "sold": null,
           "beats": 0
         }
@@ -1460,8 +1460,8 @@
             }
           ],
           "experts": null,
-          "sold": null,
-          "beats": 1
+          "sold": 2,
+          "beats": 2
         },
         {
           "player": {
@@ -1472,7 +1472,7 @@
             "price": 7.6,
             "form": 5.2,
             "points": 79,
-            "ownership": 9.2,
+            "ownership": 9.3,
             "status": "a",
             "news": ""
           },
@@ -1504,7 +1504,7 @@
           ],
           "experts": null,
           "sold": null,
-          "beats": 0
+          "beats": 1
         },
         {
           "player": {
@@ -1547,7 +1547,7 @@
           ],
           "experts": null,
           "sold": null,
-          "beats": 0
+          "beats": 1
         },
         {
           "player": {
@@ -1589,8 +1589,8 @@
             }
           ],
           "experts": null,
-          "sold": 3,
-          "beats": 0
+          "sold": 5,
+          "beats": 1
         },
         {
           "player": {
@@ -1633,7 +1633,7 @@
           ],
           "experts": null,
           "sold": null,
-          "beats": 0
+          "beats": 1
         }
       ]
     }
