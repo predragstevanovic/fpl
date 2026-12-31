@@ -1,7 +1,7 @@
 {
   "gw": 19,
   "deadline": "2027-01-01T18:30:00Z",
-  "createdAt": "2026-12-31T06:44:41.534Z",
+  "createdAt": "2026-12-31T12:44:51.173Z",
   "expertsGw": 18,
   "source": "2026-27-gw18-long",
   "chips": {
@@ -30,7 +30,7 @@
               "price": 15.9,
               "form": 7.8,
               "points": 128,
-              "ownership": 79.1,
+              "ownership": 79,
               "status": "a",
               "news": ""
             },
@@ -116,7 +116,7 @@
             "price": 4.5,
             "form": 3.5,
             "points": 74,
-            "ownership": 16.2,
+            "ownership": 16.1,
             "status": "a",
             "news": ""
           },
@@ -161,7 +161,7 @@
             "price": 5.3,
             "form": 4.7,
             "points": 91,
-            "ownership": 11.9,
+            "ownership": 12,
             "status": "a",
             "news": ""
           },
@@ -333,7 +333,7 @@
             "price": 5,
             "form": 6.3,
             "points": 99,
-            "ownership": 29.4,
+            "ownership": 29.3,
             "status": "a",
             "news": ""
           },
@@ -424,7 +424,7 @@
             "price": 5.5,
             "form": 4.3,
             "points": 92,
-            "ownership": 17.1,
+            "ownership": 17.3,
             "status": "a",
             "news": ""
           },
@@ -467,7 +467,7 @@
             "price": 5.3,
             "form": 3.2,
             "points": 73,
-            "ownership": 10.3,
+            "ownership": 10.6,
             "status": "a",
             "news": ""
           },
@@ -598,7 +598,7 @@
             "price": 4.2,
             "form": 6,
             "points": 68,
-            "ownership": 3.8,
+            "ownership": 3.9,
             "status": "a",
             "news": ""
           },
@@ -641,7 +641,7 @@
             "price": 4.9,
             "form": 4,
             "points": 91,
-            "ownership": 13,
+            "ownership": 13.1,
             "status": "a",
             "news": ""
           },
@@ -684,7 +684,7 @@
             "price": 4.5,
             "form": 6.2,
             "points": 75,
-            "ownership": 1.5,
+            "ownership": 1.7,
             "status": "a",
             "news": ""
           },
@@ -818,7 +818,7 @@
             "price": 7.9,
             "form": 4.3,
             "points": 80,
-            "ownership": 12.5,
+            "ownership": 12.6,
             "status": "a",
             "news": ""
           },
@@ -861,7 +861,7 @@
             "price": 6.4,
             "form": 5.3,
             "points": 108,
-            "ownership": 49.6,
+            "ownership": 49.5,
             "status": "a",
             "news": ""
           },
@@ -904,7 +904,7 @@
             "price": 8,
             "form": 6.3,
             "points": 105,
-            "ownership": 36.1,
+            "ownership": 36.7,
             "status": "a",
             "news": ""
           },
@@ -947,7 +947,7 @@
             "price": 6.8,
             "form": 9.2,
             "points": 115,
-            "ownership": 29.8,
+            "ownership": 30,
             "status": "a",
             "news": ""
           },
@@ -990,7 +990,7 @@
             "price": 8.1,
             "form": 6.3,
             "points": 97,
-            "ownership": 44.2,
+            "ownership": 44.4,
             "status": "a",
             "news": ""
           },
@@ -1033,7 +1033,7 @@
             "price": 6.6,
             "form": 1.8,
             "points": 87,
-            "ownership": 25.7,
+            "ownership": 24.9,
             "status": "a",
             "news": ""
           },
@@ -1078,7 +1078,7 @@
             "price": 6.9,
             "form": 5,
             "points": 78,
-            "ownership": 16.7,
+            "ownership": 17,
             "status": "a",
             "news": ""
           },
@@ -1164,7 +1164,7 @@
             "price": 6.9,
             "form": 5.2,
             "points": 87,
-            "ownership": 22.5,
+            "ownership": 22.6,
             "status": "a",
             "news": ""
           },
@@ -1207,7 +1207,7 @@
             "price": 6.6,
             "form": 4.5,
             "points": 78,
-            "ownership": 5.7,
+            "ownership": 5.6,
             "status": "a",
             "news": ""
           },
@@ -1298,7 +1298,7 @@
             "price": 8,
             "form": 5.5,
             "points": 63,
-            "ownership": 13.2,
+            "ownership": 13.3,
             "status": "a",
             "news": ""
           },
@@ -1341,7 +1341,7 @@
             "price": 15.9,
             "form": 7.8,
             "points": 128,
-            "ownership": 79.1,
+            "ownership": 79,
             "status": "a",
             "news": ""
           },
@@ -1384,7 +1384,7 @@
             "price": 6.6,
             "form": 6,
             "points": 91,
-            "ownership": 31.9,
+            "ownership": 32.1,
             "status": "a",
             "news": ""
           },
@@ -1429,7 +1429,7 @@
             "price": 9.1,
             "form": 2,
             "points": 80,
-            "ownership": 17.8,
+            "ownership": 17.7,
             "status": "a",
             "news": ""
           },
@@ -1472,7 +1472,7 @@
             "price": 7.6,
             "form": 5.2,
             "points": 79,
-            "ownership": 9,
+            "ownership": 9.1,
             "status": "a",
             "news": ""
           },
@@ -1515,7 +1515,7 @@
             "price": 5.3,
             "form": 4.7,
             "points": 63,
-            "ownership": 2.5,
+            "ownership": 2.6,
             "status": "a",
             "news": ""
           },
@@ -1558,7 +1558,7 @@
             "price": 7,
             "form": 6,
             "points": 94,
-            "ownership": 29.7,
+            "ownership": 29.4,
             "status": "a",
             "news": ""
           },
