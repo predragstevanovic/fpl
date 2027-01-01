@@ -1,7 +1,7 @@
 {
   "gw": 19,
   "deadline": "2027-01-01T18:30:00Z",
-  "createdAt": "2026-12-31T20:59:02.345Z",
+  "createdAt": "2027-01-01T03:00:25.980Z",
   "expertsGw": 19,
   "source": "2026-27-gw19-long",
   "chips": {
@@ -247,7 +247,7 @@
             "price": 4.8,
             "form": 4.7,
             "points": 88,
-            "ownership": 15.4,
+            "ownership": 15.3,
             "status": "a",
             "news": ""
           },
@@ -333,7 +333,7 @@
             "price": 5,
             "form": 6.3,
             "points": 99,
-            "ownership": 29.2,
+            "ownership": 29.1,
             "status": "a",
             "news": ""
           },
@@ -421,10 +421,10 @@
             "name": "Muharemović",
             "club": "LEE",
             "pos": "DEF",
-            "price": 5.5,
+            "price": 5.6,
             "form": 4.3,
             "points": 92,
-            "ownership": 17.5,
+            "ownership": 17.6,
             "status": "a",
             "news": ""
           },
@@ -464,10 +464,10 @@
             "name": "Jacquet",
             "club": "LIV",
             "pos": "DEF",
-            "price": 5.3,
+            "price": 5.4,
             "form": 3.2,
             "points": 73,
-            "ownership": 11.1,
+            "ownership": 11.3,
             "status": "a",
             "news": ""
           },
@@ -598,7 +598,7 @@
             "price": 4.2,
             "form": 6,
             "points": 68,
-            "ownership": 4,
+            "ownership": 4.1,
             "status": "a",
             "news": ""
           },
@@ -638,7 +638,7 @@
             "name": "Bogle",
             "club": "LEE",
             "pos": "DEF",
-            "price": 4.9,
+            "price": 5,
             "form": 4,
             "points": 91,
             "ownership": 13.2,
@@ -681,10 +681,10 @@
             "name": "Elvedi",
             "club": "LEE",
             "pos": "DEF",
-            "price": 4.5,
+            "price": 4.6,
             "form": 6.2,
             "points": 75,
-            "ownership": 2,
+            "ownership": 2.1,
             "status": "a",
             "news": ""
           },
@@ -770,7 +770,7 @@
             "price": 5.3,
             "form": 4.8,
             "points": 67,
-            "ownership": 1.7,
+            "ownership": 1.8,
             "status": "a",
             "news": ""
           },
@@ -818,7 +818,7 @@
             "price": 7.9,
             "form": 4.3,
             "points": 80,
-            "ownership": 12.8,
+            "ownership": 12.9,
             "status": "a",
             "news": ""
           },
@@ -861,7 +861,7 @@
             "price": 6.4,
             "form": 5.3,
             "points": 108,
-            "ownership": 49.3,
+            "ownership": 49.2,
             "status": "a",
             "news": ""
           },
@@ -901,10 +901,10 @@
             "name": "Wirtz",
             "club": "LIV",
             "pos": "MID",
-            "price": 8,
+            "price": 8.1,
             "form": 6.3,
             "points": 105,
-            "ownership": 37.4,
+            "ownership": 37.7,
             "status": "a",
             "news": ""
           },
@@ -987,10 +987,10 @@
             "name": "Rogers",
             "club": "CHE",
             "pos": "MID",
-            "price": 8.1,
+            "price": 8.2,
             "form": 6.3,
             "points": 97,
-            "ownership": 44.6,
+            "ownership": 44.7,
             "status": "a",
             "news": ""
           },
@@ -1035,7 +1035,7 @@
             "price": 6.9,
             "form": 5,
             "points": 78,
-            "ownership": 17.3,
+            "ownership": 17.5,
             "status": "a",
             "news": ""
           },
@@ -1121,7 +1121,7 @@
             "price": 6.9,
             "form": 5.2,
             "points": 87,
-            "ownership": 22.8,
+            "ownership": 22.9,
             "status": "a",
             "news": ""
           },
@@ -1255,7 +1255,7 @@
             "price": 8,
             "form": 5.5,
             "points": 63,
-            "ownership": 13.4,
+            "ownership": 13.5,
             "status": "a",
             "news": ""
           },
@@ -1341,7 +1341,7 @@
             "price": 6.6,
             "form": 6,
             "points": 91,
-            "ownership": 32.3,
+            "ownership": 32.4,
             "status": "a",
             "news": ""
           },
@@ -1384,7 +1384,7 @@
             "price": 7.8,
             "form": 3.8,
             "points": 70,
-            "ownership": 38.8,
+            "ownership": 39,
             "status": "a",
             "news": ""
           },
@@ -1426,7 +1426,7 @@
             "name": "Isak",
             "club": "LIV",
             "pos": "FWD",
-            "price": 9.1,
+            "price": 9,
             "form": 2,
             "points": 80,
             "ownership": 17.7,
@@ -1515,7 +1515,7 @@
             "price": 5.3,
             "form": 4.7,
             "points": 63,
-            "ownership": 2.6,
+            "ownership": 2.7,
             "status": "a",
             "news": ""
           },
@@ -1558,7 +1558,7 @@
             "price": 7,
             "form": 6,
             "points": 94,
-            "ownership": 29.2,
+            "ownership": 29,
             "status": "a",
             "news": ""
           },
