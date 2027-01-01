@@ -1,27 +1,27 @@
 {
-  "gw": 19,
-  "deadline": "2027-01-01T18:30:00Z",
-  "createdAt": "2027-01-01T15:24:55.472Z",
+  "gw": 20,
+  "deadline": "2027-01-05T18:00:00Z",
+  "createdAt": "2027-01-01T18:50:02.516Z",
   "expertsGw": 19,
   "source": "2026-27-gw19-long",
   "chips": {
-    "gw": 19,
+    "gw": 20,
     "expertsGw": 19,
-    "personal": true,
+    "personal": false,
     "now": [
       {
         "name": "3xc",
-        "until": 19,
-        "verdict": "play",
-        "gw": 19,
-        "reason": "expires",
+        "until": 38,
+        "verdict": "keep",
+        "gw": null,
+        "reason": null,
         "experts": 1,
         "missing": 0,
         "close": false,
         "options": [
           {
-            "gw": 19,
-            "points": 5.7,
+            "gw": 20,
+            "points": 5,
             "player": {
               "id": 411,
               "name": "Haaland",
@@ -30,19 +30,319 @@
               "price": 15.9,
               "form": 7.8,
               "points": 128,
-              "ownership": 78.6,
+              "ownership": 78.4,
               "status": "a",
               "news": ""
             },
             "matches": [
               {
-                "gw": 19,
-                "opponent": "TOT",
-                "home": true,
-                "difficulty": 3
+                "gw": 20,
+                "opponent": "LEE",
+                "home": false,
+                "difficulty": 4
               }
             ],
             "captain": 38,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 21,
+            "points": 6,
+            "player": {
+              "id": 411,
+              "name": "Haaland",
+              "club": "MCI",
+              "pos": "FWD",
+              "price": 15.9,
+              "form": 7.8,
+              "points": 128,
+              "ownership": 78.4,
+              "status": "a",
+              "news": ""
+            },
+            "matches": [
+              {
+                "gw": 21,
+                "opponent": "NFO",
+                "home": true,
+                "difficulty": 2
+              }
+            ],
+            "captain": 38,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 22,
+            "points": 5.4,
+            "player": {
+              "id": 411,
+              "name": "Haaland",
+              "club": "MCI",
+              "pos": "FWD",
+              "price": 15.9,
+              "form": 7.8,
+              "points": 128,
+              "ownership": 78.4,
+              "status": "a",
+              "news": ""
+            },
+            "matches": [
+              {
+                "gw": 22,
+                "opponent": "BHA",
+                "home": false,
+                "difficulty": 4
+              }
+            ],
+            "captain": 38,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 23,
+            "points": 5.8,
+            "player": {
+              "id": 411,
+              "name": "Haaland",
+              "club": "MCI",
+              "pos": "FWD",
+              "price": 15.9,
+              "form": 7.8,
+              "points": 128,
+              "ownership": 78.4,
+              "status": "a",
+              "news": ""
+            },
+            "matches": [
+              {
+                "gw": 23,
+                "opponent": "ARS",
+                "home": true,
+                "difficulty": 4
+              }
+            ],
+            "captain": 38,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 24,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 25,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          }
+        ],
+        "plans": []
+      },
+      {
+        "name": "bboost",
+        "until": 38,
+        "verdict": "keep",
+        "gw": null,
+        "reason": null,
+        "experts": 1,
+        "missing": 0,
+        "close": false,
+        "options": [
+          {
+            "gw": 20,
+            "points": 15.7,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 21,
+            "points": 15.5,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 22,
+            "points": 14.1,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 23,
+            "points": 15,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 24,
+            "points": 0,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 25,
+            "points": 0,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          }
+        ],
+        "plans": []
+      },
+      {
+        "name": "freehit",
+        "until": 38,
+        "verdict": "keep",
+        "gw": null,
+        "reason": null,
+        "experts": 15,
+        "missing": 0,
+        "close": false,
+        "options": [
+          {
+            "gw": 20,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 21,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 22,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 23,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 24,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 25,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          }
+        ],
+        "plans": []
+      },
+      {
+        "name": "wildcard",
+        "until": 38,
+        "verdict": "keep",
+        "gw": null,
+        "reason": null,
+        "experts": 3,
+        "missing": 0,
+        "close": false,
+        "options": [
+          {
+            "gw": 20,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 21,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 22,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 23,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 24,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
+            "doubles": 0,
+            "missing": 0
+          },
+          {
+            "gw": 25,
+            "points": null,
+            "player": null,
+            "matches": [],
+            "captain": null,
             "doubles": 0,
             "missing": 0
           }
@@ -50,63 +350,12 @@
         "plans": []
       }
     ],
-    "next": {
-      "from": 20,
-      "names": [
-        "3xc",
-        "bboost",
-        "freehit",
-        "wildcard"
-      ]
-    }
+    "next": null
   },
   "positions": [
     {
       "pos": "GK",
       "experts": [
-        {
-          "player": {
-            "id": 1,
-            "name": "Raya",
-            "club": "ARS",
-            "pos": "GK",
-            "price": 6.2,
-            "form": 2.2,
-            "points": 76,
-            "ownership": 43,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4,
-          "xg": 0,
-          "xa": 0,
-          "cleanSheet": 42,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "IPS",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "BRE",
-              "home": true,
-              "difficulty": 3
-            },
-            {
-              "gw": 21,
-              "opponent": "HUL",
-              "home": false,
-              "difficulty": 3
-            }
-          ],
-          "experts": 43,
-          "sold": 2,
-          "beats": 1
-        },
         {
           "player": {
             "id": 496,
@@ -116,38 +365,81 @@
             "price": 4.5,
             "form": 3.5,
             "points": 74,
-            "ownership": 15.8,
+            "ownership": 15.6,
             "status": "a",
             "news": ""
           },
-          "points": 3.7,
+          "points": 4.1,
           "xg": 0,
           "xa": 0,
-          "cleanSheet": 21,
+          "cleanSheet": 33,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "MCI",
-              "home": false,
-              "difficulty": 5
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "FUL",
               "home": false,
               "difficulty": 2
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "LEE",
               "home": true,
               "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "CRY",
+              "home": false,
+              "difficulty": 2
             }
           ],
           "experts": 43,
           "sold": null,
+          "beats": 1
+        },
+        {
+          "player": {
+            "id": 1,
+            "name": "Raya",
+            "club": "ARS",
+            "pos": "GK",
+            "price": 6.2,
+            "form": 2.2,
+            "points": 76,
+            "ownership": 43.1,
+            "status": "a",
+            "news": ""
+          },
+          "points": 3.5,
+          "xg": 0,
+          "xa": 0,
+          "cleanSheet": 26,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "BRE",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "HUL",
+              "home": false,
+              "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "NEW",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "experts": 43,
+          "sold": 2,
           "beats": 0
         }
       ],
@@ -161,77 +453,34 @@
             "price": 5.3,
             "form": 4.7,
             "points": 91,
-            "ownership": 12.4,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4.5,
-          "xg": 0,
-          "xa": 0,
-          "cleanSheet": 42,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "EVE",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "MCI",
-              "home": true,
-              "difficulty": 4
-            },
-            {
-              "gw": 21,
-              "opponent": "TOT",
-              "home": false,
-              "difficulty": 3
-            }
-          ],
-          "experts": null,
-          "sold": null,
-          "beats": 2
-        },
-        {
-          "player": {
-            "id": 529,
-            "name": "Roefs",
-            "club": "SUN",
-            "pos": "GK",
-            "price": 4.8,
-            "form": 4.2,
-            "points": 70,
-            "ownership": 2.2,
+            "ownership": 12.7,
             "status": "a",
             "news": ""
           },
           "points": 4.2,
           "xg": 0,
           "xa": 0,
-          "cleanSheet": 37,
+          "cleanSheet": 31,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "HUL",
+              "gw": 20,
+              "opponent": "MCI",
               "home": true,
-              "difficulty": 3
+              "difficulty": 4
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "LIV",
-              "home": true,
-              "difficulty": 4
+              "gw": 21,
+              "opponent": "TOT",
+              "home": false,
+              "difficulty": 3
             },
             {
-              "gw": 21,
+              "gw": 22,
               "opponent": "CHE",
-              "home": false,
-              "difficulty": 4
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": null,
@@ -247,77 +496,77 @@
             "price": 4.8,
             "form": 4.7,
             "points": 88,
-            "ownership": 15.3,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4.2,
-          "xg": 0,
-          "xa": 0,
-          "cleanSheet": 20,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "SUN",
-              "home": false,
-              "difficulty": 3
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "NFO",
-              "home": false,
-              "difficulty": 3
-            },
-            {
-              "gw": 21,
-              "opponent": "ARS",
-              "home": true,
-              "difficulty": 4
-            }
-          ],
-          "experts": null,
-          "sold": null,
-          "beats": 2
-        },
-        {
-          "player": {
-            "id": 350,
-            "name": "A.Becker",
-            "club": "LIV",
-            "pos": "GK",
-            "price": 5.5,
-            "form": 3.2,
-            "points": 71,
-            "ownership": 5.2,
+            "ownership": 15.2,
             "status": "a",
             "news": ""
           },
           "points": 4,
           "xg": 0,
           "xa": 0,
-          "cleanSheet": 34,
+          "cleanSheet": 11,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "COV",
-              "home": true,
-              "difficulty": 2
+              "gw": 20,
+              "opponent": "NFO",
+              "home": false,
+              "difficulty": 3
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "SUN",
-              "home": false,
-              "difficulty": 3
+              "gw": 21,
+              "opponent": "ARS",
+              "home": true,
+              "difficulty": 4
             },
             {
-              "gw": 21,
-              "opponent": "CRY",
-              "home": true,
+              "gw": 22,
+              "opponent": "IPS",
+              "home": false,
               "difficulty": 2
+            }
+          ],
+          "experts": null,
+          "sold": null,
+          "beats": 1
+        },
+        {
+          "player": {
+            "id": 467,
+            "name": "Sels",
+            "club": "NFO",
+            "pos": "GK",
+            "price": 4.9,
+            "form": 2.5,
+            "points": 41,
+            "ownership": 1.2,
+            "status": "a",
+            "news": ""
+          },
+          "points": 3.9,
+          "xg": 0,
+          "xa": 0,
+          "cleanSheet": 39,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "HUL",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "MCI",
+              "home": false,
+              "difficulty": 5
+            },
+            {
+              "gw": 22,
+              "opponent": "BOU",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": null,
@@ -333,34 +582,77 @@
             "price": 5,
             "form": 6.3,
             "points": 99,
-            "ownership": 28.8,
+            "ownership": 28.5,
             "status": "a",
             "news": ""
           },
-          "points": 4,
+          "points": 3.9,
           "xg": 0,
-          "xa": 0.01,
-          "cleanSheet": 25,
+          "xa": 0,
+          "cleanSheet": 23,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "MUN",
+              "gw": 20,
+              "opponent": "BOU",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "BRE",
+              "home": false,
+              "difficulty": 4
+            },
+            {
+              "gw": 22,
+              "opponent": "MCI",
+              "home": true,
+              "difficulty": 4
+            }
+          ],
+          "experts": null,
+          "sold": null,
+          "beats": 1
+        },
+        {
+          "player": {
+            "id": 300,
+            "name": "Walton",
+            "club": "IPS",
+            "pos": "GK",
+            "price": 4.4,
+            "form": 2.2,
+            "points": 32,
+            "ownership": 0.5,
+            "status": "a",
+            "news": ""
+          },
+          "points": 3.9,
+          "xg": 0,
+          "xa": 0,
+          "cleanSheet": 27,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "COV",
               "home": true,
               "difficulty": 2
             }
           ],
           "later": [
             {
-              "gw": 20,
+              "gw": 21,
               "opponent": "BOU",
-              "home": true,
+              "home": false,
               "difficulty": 3
             },
             {
-              "gw": 21,
-              "opponent": "BRE",
-              "home": false,
-              "difficulty": 4
+              "gw": 22,
+              "opponent": "HUL",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": null,
@@ -374,49 +666,6 @@
       "experts": [
         {
           "player": {
-            "id": 566,
-            "name": "Silva",
-            "club": "BOU",
-            "pos": "DEF",
-            "price": 5.3,
-            "form": 5.5,
-            "points": 85,
-            "ownership": 8,
-            "status": "a",
-            "news": ""
-          },
-          "points": 5,
-          "xg": 0.16,
-          "xa": 0.05,
-          "cleanSheet": 24,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "AVL",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "BHA",
-              "home": false,
-              "difficulty": 4
-            },
-            {
-              "gw": 21,
-              "opponent": "IPS",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "experts": 56,
-          "sold": null,
-          "beats": 4
-        },
-        {
-          "player": {
             "id": 334,
             "name": "Muharemović",
             "club": "LEE",
@@ -424,82 +673,82 @@
             "price": 5.6,
             "form": 4.3,
             "points": 92,
-            "ownership": 17.9,
+            "ownership": 18.1,
             "status": "a",
             "news": ""
           },
-          "points": 4.9,
-          "xg": 0.07,
-          "xa": 0.04,
-          "cleanSheet": 42,
+          "points": 4.3,
+          "xg": 0.06,
+          "xa": 0.03,
+          "cleanSheet": 31,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "EVE",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "MCI",
               "home": true,
               "difficulty": 4
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "TOT",
               "home": false,
               "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "CHE",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": 62,
           "sold": null,
-          "beats": 3
+          "beats": 4
         },
         {
           "player": {
-            "id": 362,
-            "name": "Jacquet",
-            "club": "LIV",
+            "id": 504,
+            "name": "Vuskovic",
+            "club": "BHA",
             "pos": "DEF",
-            "price": 5.4,
-            "form": 3.2,
-            "points": 73,
-            "ownership": 12.4,
+            "price": 5.7,
+            "form": 6,
+            "points": 107,
+            "ownership": 15.4,
             "status": "a",
             "news": ""
           },
-          "points": 4.7,
-          "xg": 0.09,
+          "points": 4.2,
+          "xg": 0.08,
           "xa": 0.04,
-          "cleanSheet": 34,
+          "cleanSheet": 23,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "COV",
+              "gw": 20,
+              "opponent": "BOU",
               "home": true,
-              "difficulty": 2
+              "difficulty": 3
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "SUN",
+              "gw": 21,
+              "opponent": "BRE",
               "home": false,
-              "difficulty": 3
+              "difficulty": 4
             },
             {
-              "gw": 21,
-              "opponent": "CRY",
+              "gw": 22,
+              "opponent": "MCI",
               "home": true,
-              "difficulty": 2
+              "difficulty": 4
             }
           ],
-          "experts": 49,
-          "sold": null,
-          "beats": 2
+          "experts": 30,
+          "sold": 3,
+          "beats": 3
         },
         {
           "player": {
@@ -514,118 +763,161 @@
             "status": "a",
             "news": ""
           },
-          "points": 4.4,
-          "xg": 0.17,
-          "xa": 0.21,
-          "cleanSheet": 25,
+          "points": 4.2,
+          "xg": 0.15,
+          "xa": 0.18,
+          "cleanSheet": 23,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "MUN",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "BOU",
               "home": true,
               "difficulty": 3
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "BRE",
               "home": false,
+              "difficulty": 4
+            },
+            {
+              "gw": 22,
+              "opponent": "MCI",
+              "home": true,
               "difficulty": 4
             }
           ],
           "experts": 85,
           "sold": null,
-          "beats": 1
+          "beats": 2
         },
         {
           "player": {
-            "id": 504,
-            "name": "Vuskovic",
-            "club": "BHA",
+            "id": 566,
+            "name": "Silva",
+            "club": "BOU",
             "pos": "DEF",
-            "price": 5.7,
-            "form": 6,
-            "points": 107,
-            "ownership": 15.5,
+            "price": 5.3,
+            "form": 5.5,
+            "points": 85,
+            "ownership": 7.9,
             "status": "a",
             "news": ""
           },
-          "points": 4.4,
-          "xg": 0.09,
+          "points": 4,
+          "xg": 0.11,
           "xa": 0.04,
-          "cleanSheet": 25,
+          "cleanSheet": 14,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "MUN",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
-            {
               "gw": 20,
-              "opponent": "BOU",
-              "home": true,
-              "difficulty": 3
-            },
-            {
-              "gw": 21,
-              "opponent": "BRE",
+              "opponent": "BHA",
               "home": false,
               "difficulty": 4
             }
           ],
-          "experts": 30,
-          "sold": 3,
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "IPS",
+              "home": true,
+              "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "NFO",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "experts": 56,
+          "sold": null,
+          "beats": 1
+        },
+        {
+          "player": {
+            "id": 362,
+            "name": "Jacquet",
+            "club": "LIV",
+            "pos": "DEF",
+            "price": 5.4,
+            "form": 3.2,
+            "points": 73,
+            "ownership": 13.2,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4,
+          "xg": 0.06,
+          "xa": 0.03,
+          "cleanSheet": 26,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "SUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "CRY",
+              "home": true,
+              "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "MUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "experts": 49,
+          "sold": null,
           "beats": 0
         }
       ],
       "challengers": [
         {
           "player": {
-            "id": 534,
-            "name": "Hume",
-            "club": "SUN",
+            "id": 499,
+            "name": "Pedro Porro",
+            "club": "TOT",
             "pos": "DEF",
-            "price": 4.2,
-            "form": 6,
-            "points": 68,
-            "ownership": 4.6,
+            "price": 5.3,
+            "form": 1.7,
+            "points": 37,
+            "ownership": 4.9,
             "status": "a",
             "news": ""
           },
-          "points": 5.2,
-          "xg": 0.16,
-          "xa": 0.18,
-          "cleanSheet": 37,
+          "points": 4.9,
+          "xg": 0.15,
+          "xa": 0.21,
+          "cleanSheet": 33,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "HUL",
-              "home": true,
-              "difficulty": 3
+              "gw": 20,
+              "opponent": "FUL",
+              "home": false,
+              "difficulty": 2
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "LIV",
+              "gw": 21,
+              "opponent": "LEE",
               "home": true,
-              "difficulty": 4
+              "difficulty": 3
             },
             {
-              "gw": 21,
-              "opponent": "CHE",
+              "gw": 22,
+              "opponent": "CRY",
               "home": false,
-              "difficulty": 4
+              "difficulty": 2
             }
           ],
           "experts": null,
@@ -641,33 +933,33 @@
             "price": 5,
             "form": 4,
             "points": 91,
-            "ownership": 13.3,
+            "ownership": 13.4,
             "status": "a",
             "news": ""
           },
-          "points": 5.1,
-          "xg": 0.13,
-          "xa": 0.09,
-          "cleanSheet": 42,
+          "points": 4.4,
+          "xg": 0.11,
+          "xa": 0.07,
+          "cleanSheet": 31,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "EVE",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "MCI",
               "home": true,
               "difficulty": 4
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "TOT",
               "home": false,
+              "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "CHE",
+              "home": true,
               "difficulty": 3
             }
           ],
@@ -684,34 +976,34 @@
             "price": 4.6,
             "form": 6.2,
             "points": 75,
-            "ownership": 2.5,
+            "ownership": 2.8,
             "status": "a",
             "news": ""
           },
-          "points": 5,
-          "xg": 0.08,
-          "xa": 0.05,
-          "cleanSheet": 42,
+          "points": 4.4,
+          "xg": 0.07,
+          "xa": 0.04,
+          "cleanSheet": 31,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "EVE",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "MCI",
               "home": true,
               "difficulty": 4
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "TOT",
               "home": false,
               "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "CHE",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": null,
@@ -720,41 +1012,41 @@
         },
         {
           "player": {
-            "id": 539,
-            "name": "O'Nien",
-            "club": "SUN",
+            "id": 230,
+            "name": "Branthwaite",
+            "club": "EVE",
             "pos": "DEF",
-            "price": 3.9,
-            "form": 5,
-            "points": 59,
-            "ownership": 3.7,
+            "price": 5.5,
+            "form": 4,
+            "points": 73,
+            "ownership": 2.2,
             "status": "a",
             "news": ""
           },
-          "points": 5,
-          "xg": 0.13,
-          "xa": 0.05,
-          "cleanSheet": 37,
+          "points": 4.3,
+          "xg": 0.1,
+          "xa": 0.04,
+          "cleanSheet": 21,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "HUL",
+              "gw": 20,
+              "opponent": "AVL",
               "home": true,
               "difficulty": 3
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "LIV",
-              "home": true,
-              "difficulty": 4
+              "gw": 21,
+              "opponent": "COV",
+              "home": false,
+              "difficulty": 2
             },
             {
-              "gw": 21,
-              "opponent": "CHE",
-              "home": false,
-              "difficulty": 4
+              "gw": 22,
+              "opponent": "BRE",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": null,
@@ -763,46 +1055,46 @@
         },
         {
           "player": {
-            "id": 533,
-            "name": "Mukiele",
-            "club": "SUN",
+            "id": 418,
+            "name": "Maguire",
+            "club": "MUN",
             "pos": "DEF",
-            "price": 5.3,
-            "form": 4.8,
-            "points": 67,
-            "ownership": 1.8,
+            "price": 4.5,
+            "form": 3.7,
+            "points": 40,
+            "ownership": 4,
             "status": "a",
             "news": ""
           },
-          "points": 5,
-          "xg": 0.11,
-          "xa": 0.09,
-          "cleanSheet": 37,
+          "points": 4.3,
+          "xg": 0.12,
+          "xa": 0.04,
+          "cleanSheet": 27,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "HUL",
+              "gw": 20,
+              "opponent": "NEW",
               "home": true,
               "difficulty": 3
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "LIV",
-              "home": true,
-              "difficulty": 4
+              "gw": 21,
+              "opponent": "AVL",
+              "home": false,
+              "difficulty": 3
             },
             {
-              "gw": 21,
-              "opponent": "CHE",
-              "home": false,
+              "gw": 22,
+              "opponent": "LIV",
+              "home": true,
               "difficulty": 4
             }
           ],
           "experts": null,
           "sold": null,
-          "beats": 4
+          "beats": 5
         }
       ]
     },
@@ -818,34 +1110,34 @@
             "price": 7.9,
             "form": 4.3,
             "points": 80,
-            "ownership": 13.4,
+            "ownership": 13.9,
             "status": "a",
             "news": ""
           },
-          "points": 6.4,
-          "xg": 0.49,
-          "xa": 0.29,
-          "cleanSheet": 36,
+          "points": 5.9,
+          "xg": 0.42,
+          "xa": 0.25,
+          "cleanSheet": 39,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "FUL",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "HUL",
               "home": true,
               "difficulty": 3
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "MCI",
               "home": false,
               "difficulty": 5
+            },
+            {
+              "gw": 22,
+              "opponent": "BOU",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": 37,
@@ -861,82 +1153,39 @@
             "price": 6.4,
             "form": 5.3,
             "points": 108,
-            "ownership": 48.8,
+            "ownership": 48.5,
             "status": "a",
             "news": ""
           },
-          "points": 5.5,
-          "xg": 0.33,
-          "xa": 0.29,
-          "cleanSheet": 25,
+          "points": 5.1,
+          "xg": 0.28,
+          "xa": 0.25,
+          "cleanSheet": 23,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "MUN",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "BOU",
               "home": true,
               "difficulty": 3
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "BRE",
               "home": false,
+              "difficulty": 4
+            },
+            {
+              "gw": 22,
+              "opponent": "MCI",
+              "home": true,
               "difficulty": 4
             }
           ],
           "experts": 70,
           "sold": null,
           "beats": 3
-        },
-        {
-          "player": {
-            "id": 366,
-            "name": "Wirtz",
-            "club": "LIV",
-            "pos": "MID",
-            "price": 8.1,
-            "form": 6.3,
-            "points": 105,
-            "ownership": 39.1,
-            "status": "a",
-            "news": ""
-          },
-          "points": 5.3,
-          "xg": 0.29,
-          "xa": 0.34,
-          "cleanSheet": 34,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "COV",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "SUN",
-              "home": false,
-              "difficulty": 3
-            },
-            {
-              "gw": 21,
-              "opponent": "CRY",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "experts": 76,
-          "sold": null,
-          "beats": 2
         },
         {
           "player": {
@@ -947,39 +1196,39 @@
             "price": 6.8,
             "form": 9.2,
             "points": 115,
-            "ownership": 30.4,
+            "ownership": 30.5,
             "status": "a",
             "news": ""
           },
-          "points": 4.8,
-          "xg": 0.27,
-          "xa": 0.15,
-          "cleanSheet": 15,
+          "points": 4.9,
+          "xg": 0.3,
+          "xa": 0.16,
+          "cleanSheet": 14,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "CHE",
-              "home": false,
-              "difficulty": 4
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "MUN",
               "home": false,
               "difficulty": 3
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "FUL",
               "home": true,
               "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "ARS",
+              "home": false,
+              "difficulty": 5
             }
           ],
           "experts": 49,
           "sold": null,
-          "beats": 1
+          "beats": 2
         },
         {
           "player": {
@@ -990,85 +1239,85 @@
             "price": 8.2,
             "form": 6.3,
             "points": 97,
-            "ownership": 45,
+            "ownership": 45.2,
             "status": "a",
             "news": ""
           },
           "points": 4.4,
           "xg": 0.2,
-          "xa": 0.15,
-          "cleanSheet": 31,
+          "xa": 0.14,
+          "cleanSheet": 28,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "NEW",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "CRY",
               "home": false,
               "difficulty": 2
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "SUN",
               "home": true,
               "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "LEE",
+              "home": false,
+              "difficulty": 4
             }
           ],
           "experts": 75,
+          "sold": null,
+          "beats": 1
+        },
+        {
+          "player": {
+            "id": 366,
+            "name": "Wirtz",
+            "club": "LIV",
+            "pos": "MID",
+            "price": 8.1,
+            "form": 6.3,
+            "points": 105,
+            "ownership": 40.2,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.2,
+          "xg": 0.18,
+          "xa": 0.21,
+          "cleanSheet": 26,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "SUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "CRY",
+              "home": true,
+              "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "MUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "experts": 76,
           "sold": null,
           "beats": 0
         }
       ],
       "challengers": [
-        {
-          "player": {
-            "id": 368,
-            "name": "Szoboszlai",
-            "club": "LIV",
-            "pos": "MID",
-            "price": 6.9,
-            "form": 5,
-            "points": 78,
-            "ownership": 18.3,
-            "status": "a",
-            "news": ""
-          },
-          "points": 5.9,
-          "xg": 0.27,
-          "xa": 0.35,
-          "cleanSheet": 34,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "COV",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "SUN",
-              "home": false,
-              "difficulty": 3
-            },
-            {
-              "gw": 21,
-              "opponent": "CRY",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "experts": 18,
-          "sold": null,
-          "beats": 4
-        },
         {
           "player": {
             "id": 426,
@@ -1078,39 +1327,39 @@
             "price": 11.8,
             "form": 8.2,
             "points": 100,
-            "ownership": 21.8,
+            "ownership": 21.7,
             "status": "a",
             "news": ""
           },
-          "points": 5.3,
-          "xg": 0.31,
-          "xa": 0.2,
-          "cleanSheet": 10,
+          "points": 6.4,
+          "xg": 0.44,
+          "xa": 0.28,
+          "cleanSheet": 27,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "BHA",
-              "home": false,
-              "difficulty": 4
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "NEW",
               "home": true,
               "difficulty": 3
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "AVL",
               "home": false,
               "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "LIV",
+              "home": true,
+              "difficulty": 4
             }
           ],
           "experts": null,
           "sold": 3,
-          "beats": 3
+          "beats": 5
         },
         {
           "player": {
@@ -1121,34 +1370,120 @@
             "price": 6.9,
             "form": 5.2,
             "points": 87,
-            "ownership": 23.4,
+            "ownership": 23.7,
             "status": "a",
             "news": ""
           },
-          "points": 5.1,
-          "xg": 0.24,
-          "xa": 0.26,
-          "cleanSheet": 42,
+          "points": 4.9,
+          "xg": 0.22,
+          "xa": 0.24,
+          "cleanSheet": 26,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "IPS",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "BRE",
               "home": true,
               "difficulty": 3
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "HUL",
               "home": false,
               "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "NEW",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "experts": null,
+          "sold": null,
+          "beats": 2
+        },
+        {
+          "player": {
+            "id": 368,
+            "name": "Szoboszlai",
+            "club": "LIV",
+            "pos": "MID",
+            "price": 6.9,
+            "form": 5,
+            "points": 78,
+            "ownership": 18.9,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.9,
+          "xg": 0.17,
+          "xa": 0.22,
+          "cleanSheet": 26,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "SUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "CRY",
+              "home": true,
+              "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "MUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "experts": 18,
+          "sold": null,
+          "beats": 2
+        },
+        {
+          "player": {
+            "id": 429,
+            "name": "Rashford",
+            "club": "MUN",
+            "pos": "MID",
+            "price": 6.9,
+            "form": 5.5,
+            "points": 44,
+            "ownership": 4,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.8,
+          "xg": 0.23,
+          "xa": 0.21,
+          "cleanSheet": 27,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "NEW",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "AVL",
+              "home": false,
+              "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "LIV",
+              "home": true,
+              "difficulty": 4
             }
           ],
           "experts": null,
@@ -1164,131 +1499,45 @@
             "price": 6.6,
             "form": 4.5,
             "points": 78,
-            "ownership": 5.2,
+            "ownership": 5.1,
             "status": "a",
             "news": ""
           },
           "points": 4.7,
-          "xg": 0.24,
-          "xa": 0.22,
-          "cleanSheet": 31,
+          "xg": 0.23,
+          "xa": 0.21,
+          "cleanSheet": 28,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "NEW",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "CRY",
               "home": false,
               "difficulty": 2
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "SUN",
               "home": true,
               "difficulty": 2
-            }
-          ],
-          "experts": null,
-          "sold": null,
-          "beats": 1
-        },
-        {
-          "player": {
-            "id": 70,
-            "name": "Kluivert",
-            "club": "BOU",
-            "pos": "MID",
-            "price": 5.9,
-            "form": 4.2,
-            "points": 68,
-            "ownership": 1.2,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4.7,
-          "xg": 0.29,
-          "xa": 0.22,
-          "cleanSheet": 24,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "AVL",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "BHA",
-              "home": false,
-              "difficulty": 4
             },
             {
-              "gw": 21,
-              "opponent": "IPS",
-              "home": true,
-              "difficulty": 2
+              "gw": 22,
+              "opponent": "LEE",
+              "home": false,
+              "difficulty": 4
             }
           ],
           "experts": null,
           "sold": null,
-          "beats": 1
+          "beats": 2
         }
       ]
     },
     {
       "pos": "FWD",
       "experts": [
-        {
-          "player": {
-            "id": 106,
-            "name": "Thiago",
-            "club": "BRE",
-            "pos": "FWD",
-            "price": 8,
-            "form": 5.5,
-            "points": 63,
-            "ownership": 13.9,
-            "status": "a",
-            "news": ""
-          },
-          "points": 6.3,
-          "xg": 0.79,
-          "xa": 0.12,
-          "cleanSheet": 32,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "CRY",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
-            {
-              "gw": 20,
-              "opponent": "ARS",
-              "home": false,
-              "difficulty": 5
-            },
-            {
-              "gw": 21,
-              "opponent": "BHA",
-              "home": true,
-              "difficulty": 4
-            }
-          ],
-          "experts": 59,
-          "sold": 3,
-          "beats": 3
-        },
         {
           "player": {
             "id": 411,
@@ -1298,39 +1547,39 @@
             "price": 15.9,
             "form": 7.8,
             "points": 128,
-            "ownership": 78.6,
+            "ownership": 78.4,
             "status": "a",
             "news": ""
           },
-          "points": 5.7,
-          "xg": 0.59,
-          "xa": 0.05,
-          "cleanSheet": 33,
+          "points": 5,
+          "xg": 0.44,
+          "xa": 0.04,
+          "cleanSheet": 22,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "TOT",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "LEE",
               "home": false,
               "difficulty": 4
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "NFO",
               "home": true,
               "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "BHA",
+              "home": false,
+              "difficulty": 4
             }
           ],
           "experts": 93,
           "sold": null,
-          "beats": 2
+          "beats": 3
         },
         {
           "player": {
@@ -1341,38 +1590,81 @@
             "price": 6.6,
             "form": 6,
             "points": 91,
-            "ownership": 32.9,
+            "ownership": 33.2,
             "status": "a",
             "news": ""
           },
-          "points": 5.5,
-          "xg": 0.68,
-          "xa": 0.05,
-          "cleanSheet": 42,
+          "points": 4.9,
+          "xg": 0.55,
+          "xa": 0.04,
+          "cleanSheet": 31,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "EVE",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "MCI",
               "home": true,
               "difficulty": 4
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "TOT",
               "home": false,
               "difficulty": 3
+            },
+            {
+              "gw": 22,
+              "opponent": "CHE",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": 55,
           "sold": null,
+          "beats": 2
+        },
+        {
+          "player": {
+            "id": 106,
+            "name": "Thiago",
+            "club": "BRE",
+            "pos": "FWD",
+            "price": 8,
+            "form": 5.5,
+            "points": 63,
+            "ownership": 14.1,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.8,
+          "xg": 0.44,
+          "xa": 0.07,
+          "cleanSheet": 12,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "ARS",
+              "home": false,
+              "difficulty": 5
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "BHA",
+              "home": true,
+              "difficulty": 4
+            },
+            {
+              "gw": 22,
+              "opponent": "EVE",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "experts": 59,
+          "sold": 3,
           "beats": 1
         },
         {
@@ -1384,34 +1676,34 @@
             "price": 7.8,
             "form": 3.8,
             "points": 70,
-            "ownership": 40.5,
+            "ownership": 41.5,
             "status": "a",
             "news": ""
           },
-          "points": 1.6,
-          "xg": 0.2,
+          "points": 1.9,
+          "xg": 0.22,
           "xa": 0.02,
-          "cleanSheet": 31,
+          "cleanSheet": 28,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "NEW",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "CRY",
               "home": false,
               "difficulty": 2
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "SUN",
               "home": true,
               "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "LEE",
+              "home": false,
+              "difficulty": 4
             }
           ],
           "experts": 37,
@@ -1422,46 +1714,46 @@
       "challengers": [
         {
           "player": {
-            "id": 379,
-            "name": "Isak",
-            "club": "LIV",
+            "id": 167,
+            "name": "Delap",
+            "club": "NFO",
             "pos": "FWD",
-            "price": 9,
-            "form": 2,
-            "points": 80,
-            "ownership": 18,
+            "price": 5.3,
+            "form": 4.7,
+            "points": 63,
+            "ownership": 3,
             "status": "a",
             "news": ""
           },
-          "points": 5.5,
-          "xg": 0.73,
-          "xa": 0.08,
-          "cleanSheet": 34,
+          "points": 5,
+          "xg": 0.5,
+          "xa": 0.07,
+          "cleanSheet": 39,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "COV",
+              "gw": 20,
+              "opponent": "HUL",
               "home": true,
-              "difficulty": 2
+              "difficulty": 3
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "SUN",
+              "gw": 21,
+              "opponent": "MCI",
               "home": false,
-              "difficulty": 3
+              "difficulty": 5
             },
             {
-              "gw": 21,
-              "opponent": "CRY",
+              "gw": 22,
+              "opponent": "BOU",
               "home": true,
-              "difficulty": 2
+              "difficulty": 3
             }
           ],
           "experts": null,
-          "sold": 2,
-          "beats": 2
+          "sold": null,
+          "beats": 3
         },
         {
           "player": {
@@ -1472,82 +1764,39 @@
             "price": 7.6,
             "form": 5.2,
             "points": 79,
-            "ownership": 9.6,
+            "ownership": 9.7,
             "status": "a",
             "news": ""
           },
-          "points": 4.9,
-          "xg": 0.47,
-          "xa": 0.13,
-          "cleanSheet": 42,
+          "points": 4.8,
+          "xg": 0.44,
+          "xa": 0.12,
+          "cleanSheet": 26,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "IPS",
-              "home": true,
-              "difficulty": 2
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "BRE",
               "home": true,
               "difficulty": 3
-            },
-            {
-              "gw": 21,
-              "opponent": "HUL",
-              "home": false,
-              "difficulty": 3
-            }
-          ],
-          "experts": null,
-          "sold": null,
-          "beats": 1
-        },
-        {
-          "player": {
-            "id": 167,
-            "name": "Delap",
-            "club": "NFO",
-            "pos": "FWD",
-            "price": 5.3,
-            "form": 4.7,
-            "points": 63,
-            "ownership": 2.8,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4.5,
-          "xg": 0.49,
-          "xa": 0.07,
-          "cleanSheet": 36,
-          "matches": [
-            {
-              "gw": 19,
-              "opponent": "FUL",
-              "home": true,
-              "difficulty": 2
             }
           ],
           "later": [
             {
-              "gw": 20,
+              "gw": 21,
               "opponent": "HUL",
-              "home": true,
+              "home": false,
               "difficulty": 3
             },
             {
-              "gw": 21,
-              "opponent": "MCI",
-              "home": false,
-              "difficulty": 5
+              "gw": 22,
+              "opponent": "NEW",
+              "home": true,
+              "difficulty": 3
             }
           ],
           "experts": null,
           "sold": null,
-          "beats": 1
+          "beats": 2
         },
         {
           "player": {
@@ -1558,38 +1807,81 @@
             "price": 7,
             "form": 6,
             "points": 94,
-            "ownership": 28.3,
+            "ownership": 27.7,
             "status": "a",
             "news": ""
           },
-          "points": 4.4,
-          "xg": 0.39,
-          "xa": 0.06,
-          "cleanSheet": 12,
+          "points": 4.8,
+          "xg": 0.44,
+          "xa": 0.07,
+          "cleanSheet": 22,
           "matches": [
             {
-              "gw": 19,
-              "opponent": "BOU",
+              "gw": 20,
+              "opponent": "EVE",
               "home": false,
               "difficulty": 3
             }
           ],
           "later": [
             {
-              "gw": 20,
-              "opponent": "EVE",
-              "home": false,
-              "difficulty": 3
-            },
-            {
               "gw": 21,
               "opponent": "MUN",
               "home": true,
+              "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "FUL",
+              "home": false,
               "difficulty": 2
             }
           ],
           "experts": null,
           "sold": 5,
+          "beats": 2
+        },
+        {
+          "player": {
+            "id": 379,
+            "name": "Isak",
+            "club": "LIV",
+            "pos": "FWD",
+            "price": 9,
+            "form": 2,
+            "points": 80,
+            "ownership": 18.2,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.5,
+          "xg": 0.48,
+          "xa": 0.05,
+          "cleanSheet": 26,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "SUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "CRY",
+              "home": true,
+              "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "MUN",
+              "home": false,
+              "difficulty": 3
+            }
+          ],
+          "experts": null,
+          "sold": 2,
           "beats": 1
         },
         {
@@ -1606,29 +1898,29 @@
             "news": ""
           },
           "points": 4.4,
-          "xg": 0.5,
+          "xg": 0.49,
           "xa": 0.06,
-          "cleanSheet": 31,
+          "cleanSheet": 28,
           "matches": [
-            {
-              "gw": 19,
-              "opponent": "NEW",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
             {
               "gw": 20,
               "opponent": "CRY",
               "home": false,
               "difficulty": 2
-            },
+            }
+          ],
+          "later": [
             {
               "gw": 21,
               "opponent": "SUN",
               "home": true,
               "difficulty": 2
+            },
+            {
+              "gw": 22,
+              "opponent": "LEE",
+              "home": false,
+              "difficulty": 4
             }
           ],
           "experts": null,
