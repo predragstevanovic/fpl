@@ -1,7 +1,7 @@
 {
   "gw": 20,
   "deadline": "2027-01-05T18:00:00Z",
-  "createdAt": "2027-01-02T00:58:08.403Z",
+  "createdAt": "2027-01-02T07:02:52.025Z",
   "expertsGw": 19,
   "source": "2026-27-gw19-long",
   "chips": {
@@ -933,7 +933,7 @@
             "price": 5,
             "form": 4.7,
             "points": 95,
-            "ownership": 13.4,
+            "ownership": 13.5,
             "status": "a",
             "news": ""
           },
