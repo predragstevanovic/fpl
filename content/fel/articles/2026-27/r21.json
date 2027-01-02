@@ -2,9 +2,9 @@
  "season": "2026-27",
  "round": 21,
  "deadline": "2027-01-06T19:29:00.000Z",
- "updated": "2027-01-02T01:58:25.719Z",
+ "updated": "2027-01-02T04:02:10.156Z",
  "trades": 4,
- "reportAt": "2027-01-02T01:58:25.719Z",
+ "reportAt": "2027-01-02T04:02:10.156Z",
  "injuries": [
   {
    "id": 3984,
@@ -45,16 +45,6 @@
    "popularity": 5,
    "note": "Nije igrao u 19. i 20. kolu zbog bolova u kolenu.",
    "since": "2026-12-28T13:40:26.343Z"
-  },
-  {
-   "id": 3930,
-   "name": "Yam Madar",
-   "club": "MTA",
-   "pos": "G",
-   "chance": 0.6,
-   "popularity": 4,
-   "note": "Našao se u sastavu za 20. kolo uprkos povredi skočnog zgloba i pauzi u predhodnom kolu.",
-   "since": "2026-12-29T10:22:36.710Z"
   },
   {
    "id": 3836,
