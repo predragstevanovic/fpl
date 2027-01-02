@@ -1,13 +1,13 @@
 {
   "gw": 20,
   "deadline": "2027-01-05T18:00:00Z",
-  "createdAt": "2027-01-01T18:50:02.516Z",
+  "createdAt": "2027-01-02T00:58:08.403Z",
   "expertsGw": 19,
   "source": "2026-27-gw19-long",
   "chips": {
     "gw": 20,
     "expertsGw": 19,
-    "personal": false,
+    "personal": true,
     "now": [
       {
         "name": "3xc",
@@ -28,9 +28,9 @@
               "club": "MCI",
               "pos": "FWD",
               "price": 15.9,
-              "form": 7.8,
+              "form": 6.5,
               "points": 128,
-              "ownership": 78.4,
+              "ownership": 78.9,
               "status": "a",
               "news": ""
             },
@@ -55,9 +55,9 @@
               "club": "MCI",
               "pos": "FWD",
               "price": 15.9,
-              "form": 7.8,
+              "form": 6.5,
               "points": 128,
-              "ownership": 78.4,
+              "ownership": 78.9,
               "status": "a",
               "news": ""
             },
@@ -82,9 +82,9 @@
               "club": "MCI",
               "pos": "FWD",
               "price": 15.9,
-              "form": 7.8,
+              "form": 6.5,
               "points": 128,
-              "ownership": 78.4,
+              "ownership": 78.9,
               "status": "a",
               "news": ""
             },
@@ -109,9 +109,9 @@
               "club": "MCI",
               "pos": "FWD",
               "price": 15.9,
-              "form": 7.8,
+              "form": 6.5,
               "points": 128,
-              "ownership": 78.4,
+              "ownership": 78.9,
               "status": "a",
               "news": ""
             },
@@ -363,9 +363,9 @@
             "club": "TOT",
             "pos": "GK",
             "price": 4.5,
-            "form": 3.5,
+            "form": 3,
             "points": 74,
-            "ownership": 15.6,
+            "ownership": 16.3,
             "status": "a",
             "news": ""
           },
@@ -406,9 +406,9 @@
             "club": "ARS",
             "pos": "GK",
             "price": 6.2,
-            "form": 2.2,
+            "form": 1.8,
             "points": 76,
-            "ownership": 43.1,
+            "ownership": 42.5,
             "status": "a",
             "news": ""
           },
@@ -451,9 +451,9 @@
             "club": "LEE",
             "pos": "GK",
             "price": 5.3,
-            "form": 4.7,
-            "points": 91,
-            "ownership": 12.7,
+            "form": 4.8,
+            "points": 93,
+            "ownership": 12.3,
             "status": "a",
             "news": ""
           },
@@ -494,9 +494,9 @@
             "club": "HUL",
             "pos": "GK",
             "price": 4.8,
-            "form": 4.7,
+            "form": 4.2,
             "points": 88,
-            "ownership": 15.2,
+            "ownership": 15.5,
             "status": "a",
             "news": ""
           },
@@ -537,7 +537,7 @@
             "club": "NFO",
             "pos": "GK",
             "price": 4.9,
-            "form": 2.5,
+            "form": 2,
             "points": 41,
             "ownership": 1.2,
             "status": "a",
@@ -580,9 +580,9 @@
             "club": "BHA",
             "pos": "GK",
             "price": 5,
-            "form": 6.3,
+            "form": 4.7,
             "points": 99,
-            "ownership": 28.5,
+            "ownership": 29.6,
             "status": "a",
             "news": ""
           },
@@ -623,7 +623,7 @@
             "club": "IPS",
             "pos": "GK",
             "price": 4.4,
-            "form": 2.2,
+            "form": 1.8,
             "points": 32,
             "ownership": 0.5,
             "status": "a",
@@ -671,8 +671,8 @@
             "club": "LEE",
             "pos": "DEF",
             "price": 5.6,
-            "form": 4.3,
-            "points": 92,
+            "form": 4.5,
+            "points": 94,
             "ownership": 18.1,
             "status": "a",
             "news": ""
@@ -714,9 +714,9 @@
             "club": "BHA",
             "pos": "DEF",
             "price": 5.7,
-            "form": 6,
+            "form": 5.2,
             "points": 107,
-            "ownership": 15.4,
+            "ownership": 15.8,
             "status": "a",
             "news": ""
           },
@@ -757,9 +757,9 @@
             "club": "BHA",
             "pos": "DEF",
             "price": 5.9,
-            "form": 6.5,
+            "form": 5.7,
             "points": 117,
-            "ownership": 56.7,
+            "ownership": 57.4,
             "status": "a",
             "news": ""
           },
@@ -800,9 +800,9 @@
             "club": "BOU",
             "pos": "DEF",
             "price": 5.3,
-            "form": 5.5,
+            "form": 4,
             "points": 85,
-            "ownership": 7.9,
+            "ownership": 8.5,
             "status": "a",
             "news": ""
           },
@@ -843,9 +843,9 @@
             "club": "LIV",
             "pos": "DEF",
             "price": 5.4,
-            "form": 3.2,
+            "form": 2.5,
             "points": 73,
-            "ownership": 13.2,
+            "ownership": 12.3,
             "status": "a",
             "news": ""
           },
@@ -888,9 +888,9 @@
             "club": "TOT",
             "pos": "DEF",
             "price": 5.3,
-            "form": 1.7,
+            "form": 1.4,
             "points": 37,
-            "ownership": 4.9,
+            "ownership": 5,
             "status": "a",
             "news": ""
           },
@@ -931,8 +931,8 @@
             "club": "LEE",
             "pos": "DEF",
             "price": 5,
-            "form": 4,
-            "points": 91,
+            "form": 4.7,
+            "points": 95,
             "ownership": 13.4,
             "status": "a",
             "news": ""
@@ -974,9 +974,9 @@
             "club": "LEE",
             "pos": "DEF",
             "price": 4.6,
-            "form": 6.2,
-            "points": 75,
-            "ownership": 2.8,
+            "form": 6.3,
+            "points": 77,
+            "ownership": 2.4,
             "status": "a",
             "news": ""
           },
@@ -1002,49 +1002,6 @@
             {
               "gw": 22,
               "opponent": "CHE",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "experts": null,
-          "sold": null,
-          "beats": 5
-        },
-        {
-          "player": {
-            "id": 230,
-            "name": "Branthwaite",
-            "club": "EVE",
-            "pos": "DEF",
-            "price": 5.5,
-            "form": 4,
-            "points": 73,
-            "ownership": 2.2,
-            "status": "a",
-            "news": ""
-          },
-          "points": 4.3,
-          "xg": 0.1,
-          "xa": 0.04,
-          "cleanSheet": 21,
-          "matches": [
-            {
-              "gw": 20,
-              "opponent": "AVL",
-              "home": true,
-              "difficulty": 3
-            }
-          ],
-          "later": [
-            {
-              "gw": 21,
-              "opponent": "COV",
-              "home": false,
-              "difficulty": 2
-            },
-            {
-              "gw": 22,
-              "opponent": "BRE",
               "home": true,
               "difficulty": 3
             }
@@ -1095,6 +1052,49 @@
           "experts": null,
           "sold": null,
           "beats": 5
+        },
+        {
+          "player": {
+            "id": 474,
+            "name": "Jair Cunha",
+            "club": "NFO",
+            "pos": "DEF",
+            "price": 4.4,
+            "form": 1.8,
+            "points": 42,
+            "ownership": 0.3,
+            "status": "a",
+            "news": ""
+          },
+          "points": 4.1,
+          "xg": 0.09,
+          "xa": 0.04,
+          "cleanSheet": 39,
+          "matches": [
+            {
+              "gw": 20,
+              "opponent": "HUL",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "later": [
+            {
+              "gw": 21,
+              "opponent": "MCI",
+              "home": false,
+              "difficulty": 5
+            },
+            {
+              "gw": 22,
+              "opponent": "BOU",
+              "home": true,
+              "difficulty": 3
+            }
+          ],
+          "experts": null,
+          "sold": null,
+          "beats": 2
         }
       ]
     },
@@ -1108,9 +1108,9 @@
             "club": "NFO",
             "pos": "MID",
             "price": 7.9,
-            "form": 4.3,
+            "form": 3,
             "points": 80,
-            "ownership": 13.9,
+            "ownership": 12.8,
             "status": "a",
             "news": ""
           },
@@ -1151,9 +1151,9 @@
             "club": "BHA",
             "pos": "MID",
             "price": 6.4,
-            "form": 5.3,
+            "form": 4.8,
             "points": 108,
-            "ownership": 48.5,
+            "ownership": 49.5,
             "status": "a",
             "news": ""
           },
@@ -1194,9 +1194,9 @@
             "club": "NEW",
             "pos": "MID",
             "price": 6.8,
-            "form": 9.2,
+            "form": 6.7,
             "points": 115,
-            "ownership": 30.5,
+            "ownership": 31.4,
             "status": "a",
             "news": ""
           },
@@ -1237,9 +1237,9 @@
             "club": "CHE",
             "pos": "MID",
             "price": 8.2,
-            "form": 6.3,
+            "form": 6,
             "points": 97,
-            "ownership": 45.2,
+            "ownership": 45.5,
             "status": "a",
             "news": ""
           },
@@ -1279,10 +1279,10 @@
             "name": "Wirtz",
             "club": "LIV",
             "pos": "MID",
-            "price": 8.1,
-            "form": 6.3,
+            "price": 8.2,
+            "form": 4.7,
             "points": 105,
-            "ownership": 40.2,
+            "ownership": 39.2,
             "status": "a",
             "news": ""
           },
@@ -1325,9 +1325,9 @@
             "club": "MUN",
             "pos": "MID",
             "price": 11.8,
-            "form": 8.2,
+            "form": 8,
             "points": 100,
-            "ownership": 21.7,
+            "ownership": 21.8,
             "status": "a",
             "news": ""
           },
@@ -1368,9 +1368,9 @@
             "club": "ARS",
             "pos": "MID",
             "price": 6.9,
-            "form": 5.2,
+            "form": 4.8,
             "points": 87,
-            "ownership": 23.7,
+            "ownership": 22.9,
             "status": "a",
             "news": ""
           },
@@ -1411,9 +1411,9 @@
             "club": "LIV",
             "pos": "MID",
             "price": 6.9,
-            "form": 5,
+            "form": 4.7,
             "points": 78,
-            "ownership": 18.9,
+            "ownership": 17.9,
             "status": "a",
             "news": ""
           },
@@ -1456,7 +1456,7 @@
             "price": 6.9,
             "form": 5.5,
             "points": 44,
-            "ownership": 4,
+            "ownership": 3.9,
             "status": "a",
             "news": ""
           },
@@ -1497,9 +1497,9 @@
             "club": "CHE",
             "pos": "MID",
             "price": 6.6,
-            "form": 4.5,
+            "form": 3.8,
             "points": 78,
-            "ownership": 5.1,
+            "ownership": 5.3,
             "status": "a",
             "news": ""
           },
@@ -1545,9 +1545,9 @@
             "club": "MCI",
             "pos": "FWD",
             "price": 15.9,
-            "form": 7.8,
+            "form": 6.5,
             "points": 128,
-            "ownership": 78.4,
+            "ownership": 78.9,
             "status": "a",
             "news": ""
           },
@@ -1588,9 +1588,9 @@
             "club": "LEE",
             "pos": "FWD",
             "price": 6.6,
-            "form": 6,
-            "points": 91,
-            "ownership": 33.2,
+            "form": 7.7,
+            "points": 103,
+            "ownership": 33.5,
             "status": "a",
             "news": ""
           },
@@ -1633,7 +1633,7 @@
             "price": 8,
             "form": 5.5,
             "points": 63,
-            "ownership": 14.1,
+            "ownership": 13.1,
             "status": "a",
             "news": ""
           },
@@ -1673,10 +1673,10 @@
             "name": "João Pedro",
             "club": "CHE",
             "pos": "FWD",
-            "price": 7.8,
+            "price": 7.9,
             "form": 3.8,
             "points": 70,
-            "ownership": 41.5,
+            "ownership": 41.4,
             "status": "a",
             "news": ""
           },
@@ -1718,10 +1718,10 @@
             "name": "Delap",
             "club": "NFO",
             "pos": "FWD",
-            "price": 5.3,
+            "price": 5.4,
             "form": 4.7,
             "points": 63,
-            "ownership": 3,
+            "ownership": 2.9,
             "status": "a",
             "news": ""
           },
@@ -1762,9 +1762,9 @@
             "club": "ARS",
             "pos": "FWD",
             "price": 7.6,
-            "form": 5.2,
+            "form": 5,
             "points": 79,
-            "ownership": 9.7,
+            "ownership": 9.3,
             "status": "a",
             "news": ""
           },
@@ -1805,9 +1805,9 @@
             "club": "AVL",
             "pos": "FWD",
             "price": 7,
-            "form": 6,
+            "form": 5.7,
             "points": 94,
-            "ownership": 27.7,
+            "ownership": 28.7,
             "status": "a",
             "news": ""
           },
@@ -1848,9 +1848,9 @@
             "club": "LIV",
             "pos": "FWD",
             "price": 9,
-            "form": 2,
+            "form": 1.7,
             "points": 80,
-            "ownership": 18.2,
+            "ownership": 17.4,
             "status": "a",
             "news": ""
           },
@@ -1891,7 +1891,7 @@
             "club": "CHE",
             "pos": "FWD",
             "price": 4.5,
-            "form": 2,
+            "form": 1,
             "points": 2,
             "ownership": 0,
             "status": "a",
