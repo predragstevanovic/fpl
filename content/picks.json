@@ -1,7 +1,7 @@
 {
   "gw": 20,
   "deadline": "2027-01-05T18:00:00Z",
-  "createdAt": "2027-01-02T07:02:52.025Z",
+  "createdAt": "2027-01-02T13:31:55.712Z",
   "expertsGw": 19,
   "source": "2026-27-gw19-long",
   "chips": {
@@ -580,9 +580,9 @@
             "club": "BHA",
             "pos": "GK",
             "price": 5,
-            "form": 4.7,
-            "points": 99,
-            "ownership": 29.6,
+            "form": 5,
+            "points": 101,
+            "ownership": 29.7,
             "status": "a",
             "news": ""
           },
@@ -714,9 +714,9 @@
             "club": "BHA",
             "pos": "DEF",
             "price": 5.7,
-            "form": 5.2,
-            "points": 107,
-            "ownership": 15.8,
+            "form": 5.3,
+            "points": 108,
+            "ownership": 15.9,
             "status": "a",
             "news": ""
           },
@@ -757,8 +757,8 @@
             "club": "BHA",
             "pos": "DEF",
             "price": 5.9,
-            "form": 5.7,
-            "points": 117,
+            "form": 7.3,
+            "points": 127,
             "ownership": 57.4,
             "status": "a",
             "news": ""
@@ -1017,8 +1017,8 @@
             "club": "MUN",
             "pos": "DEF",
             "price": 4.5,
-            "form": 3.7,
-            "points": 40,
+            "form": 3.8,
+            "points": 41,
             "ownership": 4,
             "status": "a",
             "news": ""
@@ -1151,8 +1151,8 @@
             "club": "BHA",
             "pos": "MID",
             "price": 6.4,
-            "form": 4.8,
-            "points": 108,
+            "form": 5,
+            "points": 109,
             "ownership": 49.5,
             "status": "a",
             "news": ""
@@ -1196,7 +1196,7 @@
             "price": 6.8,
             "form": 6.7,
             "points": 115,
-            "ownership": 31.4,
+            "ownership": 31.5,
             "status": "a",
             "news": ""
           },
@@ -1239,7 +1239,7 @@
             "price": 8.2,
             "form": 6,
             "points": 97,
-            "ownership": 45.5,
+            "ownership": 45.6,
             "status": "a",
             "news": ""
           },
@@ -1282,7 +1282,7 @@
             "price": 8.2,
             "form": 4.7,
             "points": 105,
-            "ownership": 39.2,
+            "ownership": 39.3,
             "status": "a",
             "news": ""
           },
@@ -1325,9 +1325,9 @@
             "club": "MUN",
             "pos": "MID",
             "price": 11.8,
-            "form": 8,
-            "points": 100,
-            "ownership": 21.8,
+            "form": 8.2,
+            "points": 101,
+            "ownership": 21.9,
             "status": "a",
             "news": ""
           },
@@ -1454,9 +1454,9 @@
             "club": "MUN",
             "pos": "MID",
             "price": 6.9,
-            "form": 5.5,
-            "points": 44,
-            "ownership": 3.9,
+            "form": 5.7,
+            "points": 45,
+            "ownership": 4,
             "status": "a",
             "news": ""
           },
@@ -1590,7 +1590,7 @@
             "price": 6.6,
             "form": 7.7,
             "points": 103,
-            "ownership": 33.5,
+            "ownership": 33.6,
             "status": "a",
             "news": ""
           },
@@ -1633,7 +1633,7 @@
             "price": 8,
             "form": 5.5,
             "points": 63,
-            "ownership": 13.1,
+            "ownership": 13,
             "status": "a",
             "news": ""
           },
@@ -1676,7 +1676,7 @@
             "price": 7.9,
             "form": 3.8,
             "points": 70,
-            "ownership": 41.4,
+            "ownership": 41.5,
             "status": "a",
             "news": ""
           },
@@ -1850,7 +1850,7 @@
             "price": 9,
             "form": 1.7,
             "points": 80,
-            "ownership": 17.4,
+            "ownership": 17.3,
             "status": "a",
             "news": ""
           },
